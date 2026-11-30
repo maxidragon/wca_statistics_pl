@@ -19,7 +19,7 @@ class HighestPossibleNumberOfSolvesAtOneCompetition < Statistic
         -- deduplicating the results of every competitor in the round.
         SELECT DISTINCT competition_id, event_id, round_type_id, format_id
         FROM results
-        WHERE pos = 1
+        WHERE global_pos = 1
       ) AS competition_rounds
       JOIN formats format
         ON format.id = competition_rounds.format_id

@@ -18,7 +18,7 @@ class MedalsCompetitionsRatio < Statistic
       FROM (
         SELECT
           r.person_id,
-          SUM(IF(r.pos IN (1,2,3) AND r.best > 0 AND r.round_type_id IN ('c', 'f'), 1, 0)) AS medals,
+          SUM(IF(r.global_pos IN (1,2,3) AND r.best > 0 AND r.round_type_id IN ('c', 'f'), 1, 0)) AS medals,
           COUNT(DISTINCT r.competition_id) AS competitions
         FROM results r
         JOIN persons person ON person.wca_id = r.person_id AND person.sub_id = 1 AND person.country_id = 'Poland'

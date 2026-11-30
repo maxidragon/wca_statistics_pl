@@ -19,7 +19,7 @@ class HighestPercentageOfCompetitionsWithMedal < Statistic
         SELECT
           results.person_id,
           COUNT(DISTINCT results.competition_id) competitions,
-          COUNT(DISTINCT CASE WHEN results.pos IN (1, 2, 3) AND results.best > 0 AND results.round_type_id IN ('c', 'f') THEN results.competition_id END) competitions_with_medal
+          COUNT(DISTINCT CASE WHEN results.global_pos IN (1, 2, 3) AND results.best > 0 AND results.round_type_id IN ('c', 'f') THEN results.competition_id END) competitions_with_medal
         FROM results
         JOIN persons person ON person.wca_id = results.person_id AND person.sub_id = 1 AND person.country_id = 'Poland'
         GROUP BY results.person_id

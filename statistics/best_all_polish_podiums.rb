@@ -12,7 +12,7 @@ class BestAllPolishPodiums < BestPodiums
           WHERE r3.competition_id = results.competition_id
             AND r3.event_id = results.event_id
             AND r3.round_type_id = results.round_type_id
-            AND r3.pos IN (1, 2, 3)
+            AND r3.global_pos IN (1, 2, 3)
             AND r3.best > 0
             AND r3.country_id != 'Poland'
         )

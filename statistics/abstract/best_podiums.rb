@@ -35,7 +35,7 @@ class BestPodiums < GroupedStatistic
         competition.cell_name competition_name,
         results.person_id,
         results.person_name,
-        results.pos,
+        results.global_pos,
         results.best,
         results.average,
         COALESCE(fm_format.sort_by, result_format.sort_by) AS sort_by,
@@ -47,7 +47,7 @@ class BestPodiums < GroupedStatistic
         AND frf.round_type_id = results.round_type_id
         AND results.event_id = '333fm'
       LEFT JOIN formats fm_format ON fm_format.id = frf.actual_format_id
-      WHERE results.pos IN (1, 2, 3)
+      WHERE results.global_pos IN (1, 2, 3)
         AND results.round_type_id IN ('c', 'f')
         AND NOT (results.round_type_id = 'c' AND EXISTS (
           SELECT 1 FROM results r2
@@ -114,7 +114,7 @@ class BestPodiums < GroupedStatistic
     use_average = rows.first["sort_by"] == "average"
     sorted_rows = rows
       .uniq { |r| r["person_id"] }
-      .sort_by { |r| [r["pos"], use_average ? r["average"].to_i : r["best"].to_i] }
+      .sort_by { |r| [r["global_pos"], use_average ? r["average"].to_i : r["best"].to_i] }
     return nil if sorted_rows.size < 3
 
     comp_link = "[#{podium_data[:name]}](https://www.worldcubeassociation.org/competitions/#{rows.first["competition_id"]})"

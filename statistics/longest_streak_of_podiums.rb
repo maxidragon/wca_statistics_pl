@@ -27,8 +27,8 @@ class LongestStreakOfPodiums < Statistic
           results.competition_id,
           MAX(round_type.final) AS is_final,
           COALESCE(
-            MAX(CASE WHEN results.round_type_id = 'f' THEN results.pos  ELSE NULL END),
-            MAX(CASE WHEN round_type.final = 1      THEN results.pos  ELSE NULL END)
+            MAX(CASE WHEN results.round_type_id = 'f' THEN results.global_pos  ELSE NULL END),
+            MAX(CASE WHEN round_type.final = 1      THEN results.global_pos  ELSE NULL END)
           ) AS place,
           COALESCE(
             MAX(CASE WHEN results.round_type_id = 'f' THEN results.best ELSE NULL END),

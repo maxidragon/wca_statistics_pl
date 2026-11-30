@@ -48,7 +48,7 @@ class WorstQualifyingResults < GroupedStatistic
         results.average,
         CONCAT('[', results.person_name, '](https://www.worldcubeassociation.org/persons/', results.person_id, ')') person_link,
         CONCAT('[', competition.cell_name, '](https://www.worldcubeassociation.org/competitions/', competition.id, '/results/podiums#e', results.event_id, ')') podium_link,
-        results.pos place
+        results.global_pos place
       FROM results
       JOIN competitions competition ON competition.id = results.competition_id
       JOIN preferred_formats preferred_format ON preferred_format.event_id = results.event_id AND preferred_format.ranking = 1
@@ -58,7 +58,7 @@ class WorstQualifyingResults < GroupedStatistic
         AND results.event_id = '333fm'
       LEFT JOIN formats fm_format ON fm_format.id = frf.actual_format_id
       #{@joins}
-      WHERE results.round_type_id IN ('c', 'f') AND results.pos <= #{@max_position}
+      WHERE results.round_type_id IN ('c', 'f') AND results.global_pos <= #{@max_position}
         AND NOT (results.round_type_id = 'c' AND EXISTS (
           SELECT 1 FROM results r2
           WHERE r2.competition_id = results.competition_id

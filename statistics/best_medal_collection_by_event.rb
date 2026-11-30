@@ -22,14 +22,14 @@ class BestMedalCollectionByEvent < GroupedStatistic
         SELECT
           person_id,
           event_id,
-          SUM(IF(pos = 1, 1, 0)) gold_medals,
-          SUM(IF(pos = 2, 1, 0)) silver_medals,
-          SUM(IF(pos = 3, 1, 0)) bronze_medals
+          SUM(IF(global_pos = 1, 1, 0)) gold_medals,
+          SUM(IF(global_pos = 2, 1, 0)) silver_medals,
+          SUM(IF(global_pos = 3, 1, 0)) bronze_medals
         FROM results result
         WHERE 1
           AND round_type_id IN ('c', 'f')
           AND best > 0
-          AND pos IN (1, 2, 3)
+          AND global_pos IN (1, 2, 3)
           AND result.country_id = 'Poland'
         GROUP BY person_id, event_id
       ) AS medals_by_event

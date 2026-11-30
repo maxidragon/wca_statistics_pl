@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -218,11 +218,11 @@
 
 | Person | Result | Competition | Details |
 | :--- | ---: | :--- | :--- |
-| [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | **18** | [FMC Norway 2026](https://www.worldcubeassociation.org/competitions/FMCNorway2026) | 23, 18, 21 |
+| [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | **17** | [Europe FMC Friends Autumn 2026](https://www.worldcubeassociation.org/competitions/EuropeFMCFriendsAutumn2026) | 17, 22, 23 |
+| [Marcin Chmielewski](https://www.worldcubeassociation.org/persons/2023CHMI01) | **17** | [Europe FMC Friends Autumn 2026](https://www.worldcubeassociation.org/competitions/EuropeFMCFriendsAutumn2026) | 17, 23, 23 |
 | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) | **19** | [CF Goes Crazy II Brzeziny 2026](https://www.worldcubeassociation.org/competitions/CFGoesCrazyIIBrzeziny2026) | 24, 20, 19 |
 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | **19** | [Fun with FM in Warsaw 2026](https://www.worldcubeassociation.org/competitions/FunwithFMinWarsaw2026) | 19, 28, 29 |
 | [Krzysztof Pietrusiak](https://www.worldcubeassociation.org/persons/2019PIET01) | **19** | [FMC Warszawa 2026](https://www.worldcubeassociation.org/competitions/FMCWarszawa2026) | 23, 21, 19 |
-| [Marcin Chmielewski](https://www.worldcubeassociation.org/persons/2023CHMI01) | **19** | [Slovak Championship 2026](https://www.worldcubeassociation.org/competitions/SlovakChampionship2026) | 22, 20, 19 |
 | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) | **20** | [PSS Side Day Gdańsk 2026](https://www.worldcubeassociation.org/competitions/PSSSideDayGdansk2026) | 20, 24, DNF |
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | **21** | [Silesian Minx Fest 2026](https://www.worldcubeassociation.org/competitions/SilesianMinxFest2026) | 21, 27, 30 |
 | [Emi Wójcik](https://www.worldcubeassociation.org/persons/2016WOJC04) | **22** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 23, 23, 22 |

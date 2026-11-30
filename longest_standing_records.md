@@ -1,7 +1,7 @@
 ## Longest standing records
 
 *Note: Polish national records, sorted by how long they stood. Continental and world records set by Poles count as national records as well. A record with no end date still stands, and its days are counted up to today.*
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 | Person | Event | Type | Result | Start date | End date | Days | Competition |
 | :--- | :--- | :--- | ---: | :--- | :--- | ---: | :--- |
@@ -49,8 +49,8 @@
 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | Square-1 | Average | 5.73 | 16&nbsp;Sep&nbsp;2023 | 16&nbsp;Jul&nbsp;2026 | **1034** | [Cube4fun Siedlce Autumn 2023](https://www.worldcubeassociation.org/competitions/Cube4funSiedlceAutumn2023/results/by_person#2013KRAS02) |
 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) | 3x3x3 Fewest Moves | Single | 19 |  9&nbsp;Apr&nbsp;2022 |  1&nbsp;Feb&nbsp;2025 | **1029** | [Fast Minds in Poznań 2022](https://www.worldcubeassociation.org/competitions/FastMindsinPoznan2022/results/by_person#2019KARP03) |
 | [Adrian Dębski](https://www.worldcubeassociation.org/persons/2017DEBS01) | 4x4x4 Blindfolded | Single | 1:36.14 | 11&nbsp;Mar&nbsp;2023 |  2&nbsp;Jan&nbsp;2026 | **1028** | [Bishop's Stortford Spring 2023](https://www.worldcubeassociation.org/competitions/BishopsStortfordSpringBBO2023/results/by_person#2017DEBS01) |
-| [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | 3x3x3 Fewest Moves | Single | 19 | 28&nbsp;May&nbsp;2022 |  1&nbsp;Feb&nbsp;2025 | **980** | [UPP Poznań Cubing 2022](https://www.worldcubeassociation.org/competitions/UPPPoznanCubing2022/results/by_person#2020BARA02) |
 | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) | 3x3x3 Cube | Average | 7.13 | 24&nbsp;Oct&nbsp;2015 | 30&nbsp;Jun&nbsp;2018 | **980** | [Nancy Open 2015](https://www.worldcubeassociation.org/competitions/NancyOpen2015/results/by_person#2009PLES01) |
+| [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | 3x3x3 Fewest Moves | Single | 19 | 28&nbsp;May&nbsp;2022 |  1&nbsp;Feb&nbsp;2025 | **980** | [UPP Poznań Cubing 2022](https://www.worldcubeassociation.org/competitions/UPPPoznanCubing2022/results/by_person#2020BARA02) |
 | [Adrian Dębski](https://www.worldcubeassociation.org/persons/2017DEBS01) | 4x4x4 Blindfolded | Single | 1:56.49 | 11&nbsp;Oct&nbsp;2019 | 11&nbsp;Jun&nbsp;2022 | **974** | [Polish Championship 2019](https://www.worldcubeassociation.org/competitions/PolishChampionship2019/results/by_person#2017DEBS01) |
 | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) | 3x3x3 One-Handed | Single | 9.53 | 17&nbsp;Dec&nbsp;2011 |  8&nbsp;Aug&nbsp;2014 | **965** | [Kociewie Open 2011](https://www.worldcubeassociation.org/competitions/KociewieOpen2011/results/by_person#2009PLES01) |
 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) | Megaminx | Average | 37.96 |  8&nbsp;Dec&nbsp;2018 |  3&nbsp;Jul&nbsp;2021 | **938** | [Polish Open 2018](https://www.worldcubeassociation.org/competitions/PolishOpen2018/results/by_person#2014ZYCH01) |

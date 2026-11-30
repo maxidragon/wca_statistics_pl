@@ -1,7 +1,7 @@
 ## Most attended competitions in a city
 
 *Note: Only Polish persons and Polish competitions with posted results are included.*
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 
 ### Gdańsk

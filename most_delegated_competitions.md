@@ -1,11 +1,11 @@
 ## Most delegated competitions
 
 *Note: Trainee, Junior and Full count competitions by the status the delegate held on the competition's first day; Regional and Senior Delegates count as Full. The WCA keeps status history only since 2024, so delegates appointed earlier count as Full for all their competitions, and competitions delegated without a recorded role count as Unknown.*
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 | Delegated | Person | Trainee | Junior | Full | Unknown | List on WCA |
 | ---: | :--- | ---: | ---: | ---: | ---: | :--: |
-| 215 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 0 | 0 | 215 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=1686) |
+| 216 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 0 | 0 | 216 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=1686) |
 | 143 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 0 | 0 | 143 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=15338) |
 | 143 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 0 | 0 | 143 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=81510) |
 | 78 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | 0 | 0 | 0 | 78 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=293) |
@@ -13,7 +13,7 @@
 | 72 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 0 | 0 | 72 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=337) |
 | 65 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) | 0 | 0 | 65 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=382) |
 | 59 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | 20 | 39 | 0 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=259132) |
-| 47 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 20 | 27 | 0 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=14759) |
+| 48 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 20 | 28 | 0 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=14759) |
 | 37 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 15 | 22 | 0 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=228972) |
 | 32 | [Piotr Trząski](https://www.worldcubeassociation.org/persons/2012TRZA01) | 0 | 0 | 0 | 32 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=14631) |
 | 32 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) | 15 | 17 | 0 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=17351) |

@@ -1,6 +1,6 @@
 ## Average results submission time by Polish delegates each year
 
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 
 ### 2026
@@ -16,7 +16,7 @@
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 3.24h | 5 |
 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | 3.29h | 4 |
 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) | 7.42h | 1 |
-| [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 8.99h | 20 |
+| [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 8.54h | 21 |
 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) | 12.65h | 11 |
 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 16.55h | 15 |
 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 1d 5.10h | 22 |

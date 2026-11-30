@@ -1,7 +1,7 @@
 ## Best medal collection by event
 
 *Note: All medals are taken into account, no matter where the competition was held.*
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 
 ### 3x3x3 Cube
@@ -113,16 +113,16 @@
 
 | Total | Person | Gold | Silver | Bronze |
 | :--: | :--- | :--: | :--: | :--: |
-| **65** | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | 48 | 12 | 5 |
-| **55** | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) | 20 | 26 | 9 |
+| **67** | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | 51 | 12 | 4 |
+| **54** | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) | 20 | 25 | 9 |
 | **30** | [Marcin Stachura](https://www.worldcubeassociation.org/persons/2011STAC01) | 17 | 10 | 3 |
 | **28** | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 17 | 6 | 5 |
 | **24** | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 9 | 5 | 10 |
 | **21** | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 7 | 6 | 8 |
 | **21** | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 7 | 5 | 9 |
+| **21** | [Krzysztof Pietrusiak](https://www.worldcubeassociation.org/persons/2019PIET01) | 4 | 7 | 10 |
 | **20** | [Piotr Kuchta](https://www.worldcubeassociation.org/persons/2012KUCH01) | 4 | 9 | 7 |
-| **19** | [Krzysztof Pietrusiak](https://www.worldcubeassociation.org/persons/2019PIET01) | 4 | 5 | 10 |
-| **19** | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) | 1 | 8 | 10 |
+| **18** | [Piotr Kózka](https://www.worldcubeassociation.org/persons/2005KOZK01) | 3 | 10 | 5 |
 
 ### 3x3x3 One-Handed
 

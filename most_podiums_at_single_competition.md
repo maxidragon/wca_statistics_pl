@@ -1,6 +1,6 @@
 ## Most podiums at a single competition
 
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 | Podiums | Person |
 | ---: | :--- |

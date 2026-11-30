@@ -1,7 +1,7 @@
 ## Most solves in an event
 
 *Note: Counts completed solves (not DNF) across all competitions. Attempts include completed solves and DNFs, DNS are excluded.*
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 
 ### 3x3x3 Cube
@@ -11,7 +11,7 @@
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | **3424** | 3465 |
 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **3360** | 3380 |
 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | **3057** | 3115 |
-| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **3026** | 3050 |
+| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **3041** | 3065 |
 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | **2515** | 2540 |
 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | **2500** | 2515 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **2293** | 2340 |
@@ -183,13 +183,13 @@
 
 | Person | Solves | Attempts |
 | :--- | ---: | ---: |
-| [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | **317** | 317 |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **286** | 320 |
+| [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | **323** | 323 |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **292** | 326 |
 | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) | **277** | 283 |
-| [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) | **231** | 277 |
-| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **223** | 249 |
-| [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | **181** | 194 |
-| [Krzysztof Pietrusiak](https://www.worldcubeassociation.org/persons/2019PIET01) | **174** | 189 |
+| [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) | **237** | 283 |
+| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **226** | 252 |
+| [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | **182** | 195 |
+| [Krzysztof Pietrusiak](https://www.worldcubeassociation.org/persons/2019PIET01) | **180** | 195 |
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | **165** | 184 |
 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | **120** | 147 |
 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) | **115** | 125 |
@@ -223,8 +223,8 @@
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **867** | 872 |
 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) | **812** | 815 |
 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | **773** | 793 |
+| [Arkadiusz Abramowski](https://www.worldcubeassociation.org/persons/2014ABRA01) | **755** | 757 |
 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | **755** | 770 |
-| [Arkadiusz Abramowski](https://www.worldcubeassociation.org/persons/2014ABRA01) | **750** | 752 |
 | [Marcin Jakubowski](https://www.worldcubeassociation.org/persons/2007JAKU01) | **683** | 691 |
 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | **677** | 685 |
 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | **673** | 680 |
@@ -252,7 +252,7 @@
 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | **665** | 673 |
 | [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) | **630** | 634 |
 | [Sebastian Nowicki](https://www.worldcubeassociation.org/persons/2014NOWI01) | **594** | 596 |
-| [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | **574** | 593 |
+| [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | **579** | 598 |
 
 ### Pyraminx
 

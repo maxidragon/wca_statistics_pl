@@ -1,6 +1,6 @@
 ## World records count by person
 
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 | WRs | Person |
 | ---: | :--- |

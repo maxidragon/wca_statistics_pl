@@ -1,7 +1,7 @@
 ## Worst result providing a podium by year at Polish competitions
 
 *Note: Only finals at competitions held in Poland are taken into account, regardless of the podium members' countries. Results where the main statistic is DNF are ignored. Each year is considered separately.*
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 
 ### 2026
@@ -123,8 +123,8 @@
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 25 | **28.00** | [WIW at Opole 2026](https://www.worldcubeassociation.org/competitions/WIWatOpole2026/results/podiums#e333fm) | 3 |
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 26 | **27.67** | [Silesian Minx Fest 2026](https://www.worldcubeassociation.org/competitions/SilesianMinxFest2026/results/podiums#e333fm) | 1 |
 | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 26 | **27.67** | [GLS Side Challenge Gdańsk 2026](https://www.worldcubeassociation.org/competitions/GLSSideChallengeGdansk2026/results/podiums#e333fm) | 1 |
-| [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) | 24 | **25.33** | [Poznań Mental Breakdown 2026](https://www.worldcubeassociation.org/competitions/PoznanMentalBreakdown2026/results/podiums#e333fm) | 3 |
 | [Emi Wójcik](https://www.worldcubeassociation.org/persons/2016WOJC04) | 24 | **24.33** | [WIW at Opole 2026](https://www.worldcubeassociation.org/competitions/WIWatOpole2026/results/podiums#e333fm) | 2 |
+| [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) | 21 | **23.67** | [FMC Warszawa 2026](https://www.worldcubeassociation.org/competitions/FMCWarszawa2026/results/podiums#e333fm) | 3 |
 
 #### 3x3x3 Fewest Moves (Best of 1)
 

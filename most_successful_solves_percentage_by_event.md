@@ -1,7 +1,7 @@
 ## Most % of successful solves in each event
 
 *Note: Counts individual attempt values. A successful attempt has value > 0 (not DNF). DNS attempts are excluded. Minimum 10 attempts required.*
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 
 ### 3x3x3 Cube
@@ -183,7 +183,7 @@
 
 | % | Successful | Total | Person |
 | ---: | ---: | ---: | :--- |
-| 100.00% | 317 | 317 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
+| 100.00% | 323 | 323 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
 | 100.00% | 56 | 56 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) |
 | 100.00% | 23 | 23 | [Wojciech Piórczyński](https://www.worldcubeassociation.org/persons/2021PIOR01) |
 | 100.00% | 15 | 15 | [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) |
@@ -198,8 +198,8 @@
 | 94.59% | 70 | 74 | [Emi Wójcik](https://www.worldcubeassociation.org/persons/2016WOJC04) |
 | 94.12% | 16 | 17 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) |
 | 94.12% | 16 | 17 | [Marcin Wawiórko](https://www.worldcubeassociation.org/persons/2023WAWI01) |
+| 93.33% | 182 | 195 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
 | 93.33% | 84 | 90 | [Piotr Kózka](https://www.worldcubeassociation.org/persons/2005KOZK01) |
-| 93.30% | 181 | 194 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
 | 92.96% | 66 | 71 | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) |
 | 92.94% | 79 | 85 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 92.59% | 25 | 27 | [Michał Wojcieszek](https://www.worldcubeassociation.org/persons/2015WOJC02) |

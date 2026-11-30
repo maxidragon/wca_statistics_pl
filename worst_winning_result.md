@@ -1,7 +1,7 @@
 ## Worst result providing a win
 
 *Note: Only finals are taken into account. Results where the main statistic is DNF are ignored.*
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 
 ### 3x3x3 Cube
@@ -122,7 +122,7 @@
 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 28 | **31.33** | [Poznań Side Challenge 2017](https://www.worldcubeassociation.org/competitions/PoznanSideChallenge2017/results/podiums#e333fm) |
 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 29 | **31.00** | [Gdańsk Rubik's Cube Day 2015](https://www.worldcubeassociation.org/competitions/GdanskRubiksCubeDay2015/results/podiums#e333fm) |
 | [Piotr Kuchta](https://www.worldcubeassociation.org/persons/2012KUCH01) | 28 | **30.67** | [GLS Cup III 2017](https://www.worldcubeassociation.org/competitions/GLSCupIII2017/results/podiums#e333fm) |
-| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 26 | **30.67** | [VERK XX 2026](https://www.worldcubeassociation.org/competitions/VERKXX2026/results/podiums#e333fm) |
+| [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 25 | **30.67** | [Polish Open 2015](https://www.worldcubeassociation.org/competitions/PolishOpen2015/results/podiums#e333fm) |
 
 ### 3x3x3 Fewest Moves (Best of 2)
 

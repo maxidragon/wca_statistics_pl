@@ -1,10 +1,10 @@
 ## Most finals
 
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 | Finals | Person |
 | ---: | :--- |
-| 1780 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
+| 1781 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | 1568 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
 | 1510 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
 | 1300 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |

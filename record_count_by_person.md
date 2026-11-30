@@ -1,7 +1,7 @@
 ## Record count by person
 
 *Note: Each record is counted once, at its highest level: a world record is not counted again as a European or national record.*
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 | Person | Total | WR | ER | NR |
 | :--- | ---: | ---: | ---: | ---: |
@@ -14,10 +14,10 @@
 | [Piotr Kózka](https://www.worldcubeassociation.org/persons/2005KOZK01) | 27 | 3 | 0 | 24 |
 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 27 | 1 | 6 | 20 |
 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) | 25 | 0 | 0 | 25 |
+| [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | 19 | 2 | 6 | 11 |
 | [Przemysław Kaleta](https://www.worldcubeassociation.org/persons/2012KALE01) | 19 | 1 | 4 | 14 |
 | [Marcin Jakubowski](https://www.worldcubeassociation.org/persons/2007JAKU01) | 19 | 0 | 2 | 17 |
 | [Piotr Michał Padlewski](https://www.worldcubeassociation.org/persons/2008PADL01) | 18 | 4 | 8 | 6 |
-| [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | 18 | 2 | 6 | 10 |
 | [Rafał Guzewicz](https://www.worldcubeassociation.org/persons/2006GUZE01) | 17 | 3 | 7 | 7 |
 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 17 | 0 | 7 | 10 |
 | [Adrian Dębski](https://www.worldcubeassociation.org/persons/2017DEBS01) | 17 | 0 | 3 | 14 |
@@ -101,6 +101,7 @@
 | [Maciej Mancewicz](https://www.worldcubeassociation.org/persons/2010MANC01) | 1 | 0 | 0 | 1 |
 | [Maksym Wingert](https://www.worldcubeassociation.org/persons/2024WING02) | 1 | 0 | 0 | 1 |
 | [Marcin Bloch](https://www.worldcubeassociation.org/persons/2013BLOC01) | 1 | 0 | 0 | 1 |
+| [Marcin Chmielewski](https://www.worldcubeassociation.org/persons/2023CHMI01) | 1 | 0 | 0 | 1 |
 | [Marek Pepke](https://www.worldcubeassociation.org/persons/2008PEPK01) | 1 | 0 | 0 | 1 |
 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 1 | 0 | 0 | 1 |
 | [Piotr Kuchta](https://www.worldcubeassociation.org/persons/2012KUCH01) | 1 | 0 | 0 | 1 |

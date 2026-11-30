@@ -1,7 +1,7 @@
 ## Most sub-X results by event
 
 *Note: Counts competition averages below the threshold for speed events, singles for BLD events. For Multi-BLD, counts results with strictly more than the given number of points.*
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 
 ### 3x3x3 Cube
@@ -12,7 +12,7 @@
 | ---: | :--- |
 | 574 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
 | 553 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
-| 534 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
+| 537 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 333 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) |
 | 308 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) |
 | 291 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) |
@@ -25,7 +25,7 @@
 
 | Count | Person |
 | ---: | :--- |
-| 510 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
+| 513 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 476 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
 | 324 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) |
 | 306 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
@@ -40,7 +40,7 @@
 
 | Count | Person |
 | ---: | :--- |
-| 475 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
+| 478 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 302 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) |
 | 267 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
 | 212 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) |
@@ -55,7 +55,7 @@
 
 | Count | Person |
 | ---: | :--- |
-| 442 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
+| 445 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 224 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) |
 | 177 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) |
 | 142 | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) |
@@ -70,7 +70,7 @@
 
 | Count | Person |
 | ---: | :--- |
-| 349 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
+| 352 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 117 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) |
 | 81 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) |
 | 29 | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) |
@@ -83,7 +83,7 @@
 
 | Count | Person |
 | ---: | :--- |
-| 48 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
+| 51 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 14 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) |
 | 1 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) |
 
@@ -664,12 +664,12 @@
 
 | Count | Person |
 | ---: | :--- |
-| 96 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
+| 98 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
 | 73 | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) |
-| 39 | [Krzysztof Pietrusiak](https://www.worldcubeassociation.org/persons/2019PIET01) |
-| 18 | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) |
+| 41 | [Krzysztof Pietrusiak](https://www.worldcubeassociation.org/persons/2019PIET01) |
+| 20 | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) |
+| 12 | [Marcin Chmielewski](https://www.worldcubeassociation.org/persons/2023CHMI01) |
 | 11 | [Emi Wójcik](https://www.worldcubeassociation.org/persons/2016WOJC04) |
-| 10 | [Marcin Chmielewski](https://www.worldcubeassociation.org/persons/2023CHMI01) |
 | 9 | [Cyprian Kalbarczyk](https://www.worldcubeassociation.org/persons/2016KALB01) |
 | 2 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) |
 | 2 | [Anonymous](https://www.worldcubeassociation.org/persons/2017ANON13) |
@@ -679,10 +679,10 @@
 
 | Count | Person |
 | ---: | :--- |
-| 71 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
+| 73 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
 | 38 | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) |
-| 16 | [Krzysztof Pietrusiak](https://www.worldcubeassociation.org/persons/2019PIET01) |
-| 7 | [Marcin Chmielewski](https://www.worldcubeassociation.org/persons/2023CHMI01) |
+| 18 | [Krzysztof Pietrusiak](https://www.worldcubeassociation.org/persons/2019PIET01) |
+| 9 | [Marcin Chmielewski](https://www.worldcubeassociation.org/persons/2023CHMI01) |
 | 3 | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) |
 | 2 | [Emi Wójcik](https://www.worldcubeassociation.org/persons/2016WOJC04) |
 | 1 | [Cyprian Kalbarczyk](https://www.worldcubeassociation.org/persons/2016KALB01) |

@@ -1,7 +1,7 @@
 ## Best first average
 
 *Note: In other words, it's the best average done when participating for the first time in the given event.*
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 
 ### 3x3x3 Cube
@@ -31,8 +31,8 @@
 | 3.54 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) |
 | 3.60 | [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) |
 | 3.65 | [Miłosz Jaśkiewicz](https://www.worldcubeassociation.org/persons/2022JASK01) |
-| 3.68 | [Ksawier Kozak](https://www.worldcubeassociation.org/persons/2023KOZA02) |
 | 3.68 | [Matviy Berestovskyy](https://www.worldcubeassociation.org/persons/2022BERE02) |
+| 3.68 | [Ksawier Kozak](https://www.worldcubeassociation.org/persons/2023KOZA02) |
 
 ### 4x4x4 Cube
 
@@ -147,9 +147,9 @@
 | 1:13.24 | [Olaf Niechciał](https://www.worldcubeassociation.org/persons/2022NIEC01) |
 | 1:14.87 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
 | 1:15.14 | [Igor Kamiński](https://www.worldcubeassociation.org/persons/2023KAMI04) |
+| 1:15.29 | [Lena Dyrka](https://www.worldcubeassociation.org/persons/2023DYRK01) |
 | 1:15.80 | [Grzegorz Chudzik](https://www.worldcubeassociation.org/persons/2018CHUD02) |
 | 1:16.99 | [Krzysztof Natusiewicz](https://www.worldcubeassociation.org/persons/2011NATU01) |
-| 1:17.31 | [Krzysztof Buganiuk](https://www.worldcubeassociation.org/persons/2026BUGA01) |
 
 ### Pyraminx
 
@@ -160,8 +160,8 @@
 | 5.26 | [Mateusz Tobiasz](https://www.worldcubeassociation.org/persons/2016TOBI02) |
 | 5.34 | [Andrzej Jędrzejak](https://www.worldcubeassociation.org/persons/2021JEDR01) |
 | 5.60 | [Adam Bors](https://www.worldcubeassociation.org/persons/2023BORS03) |
-| 5.66 | [Dawid Wójcik](https://www.worldcubeassociation.org/persons/2022WOJC02) |
 | 5.66 | [Dawid Jasiński](https://www.worldcubeassociation.org/persons/2014JASI01) |
+| 5.66 | [Dawid Wójcik](https://www.worldcubeassociation.org/persons/2022WOJC02) |
 | 5.78 | [Maciej Skowroński](https://www.worldcubeassociation.org/persons/2021SKOW01) |
 | 5.79 | [Kajetan Stefanek](https://www.worldcubeassociation.org/persons/2025STEF01) |
 | 5.87 | [Dominik Podolak](https://www.worldcubeassociation.org/persons/2023PODO02) |

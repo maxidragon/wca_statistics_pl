@@ -1,13 +1,13 @@
 ## Most unique people met at competitions
 
 *Note: Treats two people as having met when both recorded at least one result at the same competition. Co-competitors of any nationality are included and each is counted once, regardless of how many competitions they shared.*
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 | People met | Competitions | Person |
 | ---: | ---: | :--- |
-| 15048 | 205 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
-| 11857 | 424 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
-| 11190 | 422 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
+| 15195 | 206 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
+| 11865 | 425 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
+| 11208 | 423 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | 9866 | 233 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
 | 8616 | 204 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 8452 | 277 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
@@ -18,7 +18,7 @@
 | 7583 | 285 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
 | 7004 | 99 | [Jakub Hibszer](https://www.worldcubeassociation.org/persons/2018HIBS01) |
 | 6615 | 148 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) |
-| 6547 | 237 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
+| 6566 | 238 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
 | 6323 | 116 | [Adam Chodyniecki](https://www.worldcubeassociation.org/persons/2017CHOD02) |
 | 6192 | 56 | [Jakub Turczyk](https://www.worldcubeassociation.org/persons/2022TURC02) |
 | 6173 | 58 | [Joanna Dubicka](https://www.worldcubeassociation.org/persons/2018DUBI04) |
@@ -29,12 +29,12 @@
 | 5812 | 91 | [Oskar Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2018HANU02) |
 | 5757 | 97 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) |
 | 5714 | 87 | [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) |
+| 5668 | 141 | [Arkadiusz Abramowski](https://www.worldcubeassociation.org/persons/2014ABRA01) |
 | 5632 | 99 | [Kacper Górecki](https://www.worldcubeassociation.org/persons/2021GORE01) |
 | 5620 | 90 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) |
-| 5597 | 140 | [Arkadiusz Abramowski](https://www.worldcubeassociation.org/persons/2014ABRA01) |
 | 5581 | 114 | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) |
 | 5474 | 74 | [Jakub Kipa](https://www.worldcubeassociation.org/persons/2010KIPA01) |
-| 5417 | 126 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
+| 5458 | 127 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
 | 5388 | 173 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) |
 | 5339 | 85 | [Ignacy Malinowski](https://www.worldcubeassociation.org/persons/2021MALI02) |
 | 5255 | 121 | [Moli Spirydowicz](https://www.worldcubeassociation.org/persons/2020SPIR01) |
@@ -48,9 +48,9 @@
 | 4948 | 154 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
 | 4840 | 71 | [Eryk Kasperek](https://www.worldcubeassociation.org/persons/2021KASP01) |
 | 4838 | 119 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) |
+| 4704 | 138 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) |
 | 4693 | 90 | [Michał Rzewuski](https://www.worldcubeassociation.org/persons/2014RZEW01) |
 | 4674 | 57 | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) |
-| 4672 | 137 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) |
 | 4655 | 121 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) |
 | 4579 | 81 | [Michał Denkiewicz](https://www.worldcubeassociation.org/persons/2021DENK01) |
 | 4516 | 144 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) |
@@ -62,9 +62,9 @@
 | 4321 | 43 | [Adrian Dębski](https://www.worldcubeassociation.org/persons/2017DEBS01) |
 | 4301 | 75 | [Aleksander Arefiew](https://www.worldcubeassociation.org/persons/2016AREF01) |
 | 4176 | 58 | [Kamil Michalak](https://www.worldcubeassociation.org/persons/2016MICH01) |
+| 4173 | 113 | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) |
 | 4171 | 103 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) |
 | 4161 | 50 | [Maciej Jabłoński](https://www.worldcubeassociation.org/persons/2017JABL01) |
-| 4156 | 112 | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) |
 | 4151 | 117 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) |
 | 4138 | 77 | [Marek Pepke](https://www.worldcubeassociation.org/persons/2008PEPK01) |
 | 4126 | 112 | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) |
@@ -72,8 +72,8 @@
 | 4074 | 154 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) |
 | 4073 | 201 | [Maksymilian Majcher](https://www.worldcubeassociation.org/persons/2011MAJC01) |
 | 4043 | 98 | [Przemysław Kaleta](https://www.worldcubeassociation.org/persons/2012KALE01) |
+| 4031 | 110 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
 | 4021 | 91 | [Bartosz Łebkowski](https://www.worldcubeassociation.org/persons/2021LEBK01) |
-| 4015 | 109 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
 | 4012 | 63 | [Cezary Mach](https://www.worldcubeassociation.org/persons/2018MACH04) |
 | 4007 | 93 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) |
 | 3986 | 93 | [Igor Ośmiałowski](https://www.worldcubeassociation.org/persons/2014OMIA01) |
@@ -96,8 +96,8 @@
 | 3572 | 86 | [Jonatan Kłosko](https://www.worldcubeassociation.org/persons/2013KOSK01) |
 | 3507 | 75 | [Piotr Trząski](https://www.worldcubeassociation.org/persons/2012TRZA01) |
 | 3490 | 75 | [Igor Gładysz](https://www.worldcubeassociation.org/persons/2022GLAD01) |
+| 3455 | 54 | [Ernest Zakrzewski](https://www.worldcubeassociation.org/persons/2011ZAKR01) |
 | 3449 | 68 | [Michał Mlostek](https://www.worldcubeassociation.org/persons/2015MLOS01) |
-| 3408 | 53 | [Ernest Zakrzewski](https://www.worldcubeassociation.org/persons/2011ZAKR01) |
 | 3396 | 114 | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) |
 | 3396 | 12 | [Dawid Pelko](https://www.worldcubeassociation.org/persons/2024PELK01) |
 | 3371 | 95 | [Aleksander Sołonczak](https://www.worldcubeassociation.org/persons/2022SOLO01) |

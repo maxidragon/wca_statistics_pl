@@ -1,7 +1,7 @@
 ## Longest time holding a national record
 
 *Note: How long a person held a Polish national record without a break. Improving on your own record keeps the streak going, a record from someone else ends it. Continental and world records set by Poles count as national records as well. A streak with no end date is still going, and its days are counted up to today.*
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 | Person | Event | Type | Records | Best result | Start date | End date | Days |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- | ---: |
@@ -53,7 +53,7 @@
 | [Grzegorz Jałocha](https://www.worldcubeassociation.org/persons/2012JALO01) | 5x5x5 Blindfolded | Single | 4 | 5:39.10 | 14&nbsp;Sep&nbsp;2013 | 19&nbsp;Jul&nbsp;2018 | **1769** |
 | [Łukasz Ciałoń](https://www.worldcubeassociation.org/persons/2005CIAL02) | 2x2x2 Cube | Average | 9 | 3.28 | 18&nbsp;Sep&nbsp;2005 | 29&nbsp;May&nbsp;2010 | **1714** |
 | [Rafał Guzewicz](https://www.worldcubeassociation.org/persons/2006GUZE01) | 3x3x3 Multi-Blind | Single | 3 | 11/11 55:10 |  5&nbsp;Oct&nbsp;2007 | 21&nbsp;Apr&nbsp;2012 | **1660** |
-| [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | 3x3x3 Fewest Moves | Single | 7 | 17 | 28&nbsp;May&nbsp;2022 |  | **1647** |
+| [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | 3x3x3 Fewest Moves | Single | 8 | 17 | 28&nbsp;May&nbsp;2022 |  | **1647** |
 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 3x3x3 Fewest Moves | Single | 2 | 26 | 27&nbsp;Feb&nbsp;2010 | 30&nbsp;Aug&nbsp;2014 | **1645** |
 
 

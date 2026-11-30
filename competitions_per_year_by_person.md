@@ -1,14 +1,14 @@
 ## Competitions per year by person
 
-*Updated on 28 November 2026*
+*Updated on 30 November 2026*
 
 | Competitions per year | Competitions | Years | Person |
 | ---: | ---: | ---: | :--- |
-| 67.60 | 424 | 6.27 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
-| 32.56 | 422 | 12.96 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
-| 29.02 | 137 | 4.72 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) |
+| 67.76 | 425 | 6.27 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
+| 32.64 | 423 | 12.96 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
+| 29.24 | 138 | 4.72 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) |
+| 26.75 | 95 | 3.55 | [Antoni Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ04) |
 | 26.62 | 144 | 5.41 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) |
-| 26.47 | 94 | 3.55 | [Antoni Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ04) |
 | 24.62 | 204 | 8.28 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 24.04 | 107 | 4.45 | [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) |
 | 22.37 | 97 | 4.34 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) |
@@ -17,16 +17,16 @@
 | 21.75 | 76 | 3.49 | [Hubert Darłak](https://www.worldcubeassociation.org/persons/2023DARL03) |
 | 21.65 | 103 | 4.76 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) |
 | 21.61 | 90 | 4.16 | [Tomasz Szubert](https://www.worldcubeassociation.org/persons/2022SZUB02) |
+| 21.14 | 86 | 4.07 | [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) |
 | 20.90 | 59 | 2.82 | [Henryk Gabor](https://www.worldcubeassociation.org/persons/2024GABO02) |
-| 20.89 | 85 | 4.07 | [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) |
 | 20.76 | 277 | 13.34 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
 | 20.62 | 59 | 2.86 | [Mateusz Zajder](https://www.worldcubeassociation.org/persons/2024ZAJD01) |
 | 20.23 | 85 | 4.20 | [Szymon Ciepiela](https://www.worldcubeassociation.org/persons/2022CIEP01) |
 | 19.96 | 95 | 4.76 | [Aleksander Sołonczak](https://www.worldcubeassociation.org/persons/2022SOLO01) |
 | 19.78 | 93 | 4.70 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) |
-| 19.41 | 205 | 10.56 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
+| 19.50 | 206 | 10.56 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 19.36 | 68 | 3.51 | [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) |
-| 18.97 | 59 | 3.11 | [Marta Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ07) |
+| 19.29 | 60 | 3.11 | [Marta Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ07) |
 | 18.92 | 98 | 5.18 | [Szymon Jaworski](https://www.worldcubeassociation.org/persons/2021JAWO01) |
 | 18.30 | 99 | 5.41 | [Kacper Górecki](https://www.worldcubeassociation.org/persons/2021GORE01) |
 | 18.23 | 63 | 3.46 | [Szymon Gabara](https://www.worldcubeassociation.org/persons/2023GABA01) |
@@ -36,14 +36,14 @@
 | 17.54 | 231 | 13.17 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
 | 17.52 | 121 | 6.90 | [Moli Spirydowicz](https://www.worldcubeassociation.org/persons/2020SPIR01) |
 | 17.51 | 135 | 7.71 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) |
+| 17.43 | 110 | 6.31 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
 | 17.37 | 75 | 4.32 | [Igor Gładysz](https://www.worldcubeassociation.org/persons/2022GLAD01) |
-| 17.27 | 109 | 6.31 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
 | 17.12 | 90 | 5.26 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) |
 | 16.94 | 90 | 5.31 | [Tomasz Stawowy](https://www.worldcubeassociation.org/persons/2021STAW01) |
+| 16.89 | 59 | 3.49 | [Marcin Chmielewski](https://www.worldcubeassociation.org/persons/2023CHMI01) |
 | 16.88 | 91 | 5.39 | [Bartosz Łebkowski](https://www.worldcubeassociation.org/persons/2021LEBK01) |
 | 16.66 | 40 | 2.40 | [Tobiasz Gładysz](https://www.worldcubeassociation.org/persons/2024GLAD02) |
 | 16.63 | 75 | 4.51 | [Stanisław Ożyński](https://www.worldcubeassociation.org/persons/2022OZYN01) |
-| 16.60 | 58 | 3.49 | [Marcin Chmielewski](https://www.worldcubeassociation.org/persons/2023CHMI01) |
 | 16.55 | 87 | 5.26 | [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) |
 | 16.41 | 85 | 5.18 | [Ignacy Malinowski](https://www.worldcubeassociation.org/persons/2021MALI02) |
 | 16.36 | 81 | 4.95 | [Michał Denkiewicz](https://www.worldcubeassociation.org/persons/2021DENK01) |
@@ -58,8 +58,8 @@
 | 15.33 | 18 | 1.17 | [Mikołaj Czubak](https://www.worldcubeassociation.org/persons/2025CZUB01) |
 | 15.15 | 95 | 6.27 | [Gabriel Rejdych](https://www.worldcubeassociation.org/persons/2020REJD01) |
 | 15.11 | 69 | 4.57 | [Joanna Kierznikiewicz](https://www.worldcubeassociation.org/persons/2022KIER01) |
+| 15.07 | 238 | 15.80 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
 | 15.04 | 41 | 2.73 | [Tomasz Darłak](https://www.worldcubeassociation.org/persons/2024DARL01) |
-| 15.00 | 237 | 15.80 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
 | 14.99 | 38 | 2.54 | [Mateusz Korolkiewicz](https://www.worldcubeassociation.org/persons/2024KORO03) |
 | 14.97 | 52 | 3.47 | [Sebastian Kierznikiewicz](https://www.worldcubeassociation.org/persons/2023KIER02) |
 | 14.93 | 53 | 3.55 | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) |

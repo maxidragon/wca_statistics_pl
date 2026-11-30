@@ -17,12 +17,12 @@
 | 3 | Katowice |
 | 3 | Opole |
 | 2 | Barcin |
+| 2 | Bełchatów |
 | 2 | Nowa Sarzyna |
 | 2 | Olsztyn |
 | 2 | Rybnik |
 | 2 | Szczecin |
 | 1 | Aleksandrów Łódzki |
-| 1 | Bełchatów |
 | 1 | Biała Rawska |
 | 1 | Białystok |
 | 1 | Bielsko-Biała |

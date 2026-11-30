@@ -8,7 +8,7 @@
 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 61 |
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 55 |
 | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) | 43 |
-| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 35 |
+| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 36 |
 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | 31 |
 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 27 |
 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) | 27 |
@@ -29,9 +29,9 @@
 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | 4 |
 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | 4 |
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | 3 |
+| [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) | 3 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 3 |
 | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) | 2 |
-| [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) | 2 |
 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) | 2 |
 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) | 1 |
 

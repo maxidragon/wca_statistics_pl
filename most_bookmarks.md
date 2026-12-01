@@ -1,10 +1,10 @@
 ## Most bookmarks compared to competitor limit
 
-*Updated on 30 November 2026*
+*Updated on  1 December 2026*
 
 | Competition | Bookmarks | Competitor limit | Ratio |
 | ---: | :--- | :--- | :--- |
-| [Góraszka FMC Sunday 2024](https://www.worldcubeassociation.org/competitions/GoraszkaFMCSunday2024) | 12 | 10 | 1.2 |
+| [Góraszka FMC Sunday 2024](https://www.worldcubeassociation.org/competitions/GoraszkaFMCSunday2024) | 13 | 10 | 1.3 |
 | [Warsaw FMC Tour Saturday 2024](https://www.worldcubeassociation.org/competitions/WarsawFMCTourSaturday2024) | 12 | 10 | 1.2 |
 | [Cube Zone Katowice 2025](https://www.worldcubeassociation.org/competitions/CubeZoneKatowice2025) | 57 | 50 | 1.14 |
 | [BrizZon Sylwester Open 2023](https://www.worldcubeassociation.org/competitions/BrizZonSylwesterOpen2023) | 38 | 35 | 1.08571 |

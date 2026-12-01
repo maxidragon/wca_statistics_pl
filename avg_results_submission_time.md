@@ -1,6 +1,6 @@
 ## Average results submission time by Polish delegates
 
-*Updated on 30 November 2026*
+*Updated on  1 December 2026*
 
 | Delegate | Average time | Total delegated |
 | ---: | :--- | ---: |

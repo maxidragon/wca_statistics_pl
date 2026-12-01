@@ -1,7 +1,7 @@
 ## Most solves per year
 
 *Note: Only the 25 competitors with the most solves are listed for each year.*
-*Updated on 30 November 2026*
+*Updated on  1 December 2026*
 
 
 ### 2026

@@ -33,6 +33,7 @@ class BestPodiums < GroupedStatistic
         results.event_id,
         results.competition_id,
         competition.cell_name competition_name,
+        competition.start_date competition_start_date,
         results.person_id,
         results.person_name,
         results.global_pos,
@@ -89,7 +90,7 @@ class BestPodiums < GroupedStatistic
             .values
             .map { |podium_data| build_podium_row(event_id, podium_data) }
             .compact
-            .sort_by { |_, _, _, total_raw| total_raw }
+            .sort_by { |_, _, _, total_raw, tie_breaker| [total_raw, *tie_breaker] }
             .first(10)
             .map { |comp_link, people, total_display, _| [comp_link, people, total_display] }
           result << ["#{event_name} (#{format_label})", podiums] unless podiums.empty?
@@ -98,7 +99,7 @@ class BestPodiums < GroupedStatistic
         podiums = podiums_by_event[event_id].values
           .map { |podium_data| build_podium_row(event_id, podium_data) }
           .compact
-          .sort_by { |_, _, _, total_raw| total_raw }
+          .sort_by { |_, _, _, total_raw, tie_breaker| [total_raw, *tie_breaker] }
           .first(10)
           .map { |comp_link, people, total_display, _| [comp_link, people, total_display] }
         result << [event_name, podiums]
@@ -114,10 +115,12 @@ class BestPodiums < GroupedStatistic
     use_average = rows.first["sort_by"] == "average"
     sorted_rows = rows
       .uniq { |r| r["person_id"] }
-      .sort_by { |r| [r["global_pos"], use_average ? r["average"].to_i : r["best"].to_i] }
+      .sort_by { |r| [r["global_pos"], use_average ? r["average"].to_i : r["best"].to_i, r["person_id"]] }
     return nil if sorted_rows.size < 3
 
     comp_link = "[#{podium_data[:name]}](https://www.worldcubeassociation.org/competitions/#{rows.first["competition_id"]})"
+    # Podiums with equal totals are ordered earliest competition first, so the top-10 cut is stable.
+    tie_breaker = [rows.first["competition_start_date"], rows.first["competition_id"]]
 
     people = sorted_rows.first(3)
       .map do |r|
@@ -129,11 +132,11 @@ class BestPodiums < GroupedStatistic
 
     if %w[333mbf 333mbo].include?(event_id)
       total_points = sorted_rows.first(3).sum { |r| SolveTime.new(event_id, :single, r["best"].to_i).points }
-      [comp_link, people, total_points.to_s, -total_points]
+      [comp_link, people, total_points.to_s, -total_points, tie_breaker]
     else
       total_raw = sorted_rows.first(3).sum { |r| use_average ? r["average"].to_i : r["best"].to_i }
       total_display = SolveTime.new(event_id, use_average ? :average : :single, total_raw).clock_format
-      [comp_link, people, total_display, total_raw]
+      [comp_link, people, total_display, total_raw, tie_breaker]
     end
   end
 end

@@ -1,6 +1,6 @@
 All statistics are computed only for competitors from Poland/Polish competitions.
 
-[Results](#results) (29) · [Records](#records) (12) · [Podiums & medals](#podiums) (21) · [Milestones](#milestones) (8) · [Competing](#competing) (25) · [Travel](#travel) (9) · [Delegating](#delegating) (22) · [Organizing](#organizing) (6) · [Competitions](#competitions) (17)
+[Results](#results) (29) · [Records](#records) (12) · [Podiums & medals](#podiums) (21) · [Milestones](#milestones) (8) · [Competing](#competing) (25) · [Travel](#travel) (9) · [Delegating](#delegating) (23) · [Organizing](#organizing) (7) · [Competitions](#competitions) (17)
 
 ## Results {#results}
 
@@ -136,6 +136,7 @@ All statistics are computed only for competitors from Poland/Polish competitions
 - [Delegated to attended competition ratio each year (Poland)](delegated_to_attended_competitions_ratio_by_year)
 - [Fastest submitted results](fastest_submitted_results)
 - [Highest percentage of delegates per competitor](highest_percentage_of_delegates_per_competitor)
+- [Largest competition delegated alone](largest_competition_delegated_alone)
 - [Longest time from first competition to delegating one](longest_time_from_first_competition_to_delegating)
 - [Most common delegate teams in Poland](most_common_delegates_team)
 - [Most competitions attended before delegating one](most_competitions_attended_before_delegating)
@@ -151,6 +152,7 @@ All statistics are computed only for competitors from Poland/Polish competitions
 
 ## Organizing {#organizing}
 
+- [Largest competition organized alone](largest_competition_organized_alone)
 - [Longest time from first competition to organizing one](longest_time_from_first_competition_to_organizing)
 - [Most competitions attended before organizing one](most_competitions_attended_before_organizing)
 - [Most competitions organized](most_competitions_organized)

@@ -8,7 +8,7 @@
 
 | Competitions | City |
 | ---: | :--- |
-| 13 | Warszawa |
+| 14 | Warszawa |
 | 11 | Gdańsk |
 | 7 | Lublin |
 | 7 | Poznań |

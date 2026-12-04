@@ -10,17 +10,17 @@
 | 27 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
 | 18 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) |
 | 15 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
-| 14 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
-| 13 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
+| 15 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
+| 14 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
 | 13 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
 | 12 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
 | 10 | [Klaudia Milewczyk](https://www.worldcubeassociation.org/persons/2022MILE05) |
 | 10 | [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) |
 | 10 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) |
 | 10 | [Piotr Gabara](https://www.worldcubeassociation.org/persons/2024GABA02) |
+| 9 | Warszawska Liga Speedcuberów |
 | 9 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) |
 | 9 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) |
-| 8 | Warszawska Liga Speedcuberów |
 | 7 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) |
 | 7 | [Julia Dąbrowska](https://www.worldcubeassociation.org/persons/2024DABR01) |
 | 6 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) |
@@ -32,6 +32,7 @@
 | 3 | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) |
 | 3 | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) |
 | 3 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
+| 3 | [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) |
 | 3 | [Arleta Tokarska](https://www.worldcubeassociation.org/persons/2025TOKA01) |
 | 3 | [Szymon Gabara](https://www.worldcubeassociation.org/persons/2023GABA01) |
 | 2 | [Aleksander Arefiew](https://www.worldcubeassociation.org/persons/2016AREF01) |
@@ -40,7 +41,6 @@
 | 2 | [Robert Cegiel](https://www.worldcubeassociation.org/persons/2017CEGI01) |
 | 2 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) |
 | 2 | [Natan Suslowicz](https://www.worldcubeassociation.org/persons/2021SUSL01) |
-| 2 | [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) |
 | 2 | [Filip Brokos](https://www.worldcubeassociation.org/persons/2022BROK03) |
 | 2 | [Igor Gładysz](https://www.worldcubeassociation.org/persons/2022GLAD01) |
 | 2 | [Martyna Jarosz](https://www.worldcubeassociation.org/persons/2022JARO01) |

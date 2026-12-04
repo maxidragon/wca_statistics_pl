@@ -7,10 +7,10 @@
 | :--- | :--- | ---: | :--- |
 | [Karolina Wiącek](https://www.worldcubeassociation.org/persons/2008WIAC01) | Gdańsk | 25 | [GLS Gdynia 2020](https://www.worldcubeassociation.org/competitions/GLSGdynia2020) |
 | [Klaudia Milewczyk](https://www.worldcubeassociation.org/persons/2022MILE05) | Gdańsk | 13 | [Koszalin Open 2026](https://www.worldcubeassociation.org/competitions/KoszalinOpen2026) |
+| Warszawska Liga Speedcuberów | Warszawa | 9 |  |
 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) | Poznań | 9 | [Gniezno Big Blind Cubing 2022](https://www.worldcubeassociation.org/competitions/GnieznoBigBlindCubing2022) |
 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) | Gdańsk | 9 | [Honey Cube Barcin 2024](https://www.worldcubeassociation.org/competitions/HoneyCubeBarcin2024) |
 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | Gdańsk | 8 | [Polish Nationals 2011](https://www.worldcubeassociation.org/competitions/PolishNationals2011) |
-| Warszawska Liga Speedcuberów | Warszawa | 8 |  |
 | [Michał Wachowiak](https://www.worldcubeassociation.org/persons/2015WACH01) | Gniezno | 7 |  |
 | [Martyna Jarosz](https://www.worldcubeassociation.org/persons/2022JARO01) | Dębica | 7 |  |
 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) | Gdańsk | 7 | [Winter Holiday Czarna Woda 2026](https://www.worldcubeassociation.org/competitions/WinterHolidayCzarnaWoda2026) |
@@ -25,10 +25,11 @@
 | [Mateusz Ziemba](https://www.worldcubeassociation.org/persons/2022ZIEM01) | Bełchatów | 5 |  |
 | [Marcin Jakubowski](https://www.worldcubeassociation.org/persons/2007JAKU01) | Starogard Gdański | 5 | [Chojnice Open 2013](https://www.worldcubeassociation.org/competitions/ChojniceOpen2013) |
 | [Michał Robaczyk](https://www.worldcubeassociation.org/persons/2006ROBA01) | Poznań | 5 |  |
+| [Igor Gładysz](https://www.worldcubeassociation.org/persons/2022GLAD01) | Rybnik | 4 |  |
 | [Szymon Juroszek](https://www.worldcubeassociation.org/persons/2017JURO01) | Pawłowice | 4 |  |
 | [Antoni Osman](https://www.worldcubeassociation.org/persons/2024OSMA01) | Tylmanowa | 4 |  |
-| [Igor Gładysz](https://www.worldcubeassociation.org/persons/2022GLAD01) | Rybnik | 4 |  |
 | [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) | Szczecinek | 4 |  |
+| [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) | Warszawa | 4 |  |
 | [Krzysztof Kasprzak](https://www.worldcubeassociation.org/persons/2015KASP01) | Lublin | 4 | [Project Mielec 2018](https://www.worldcubeassociation.org/competitions/ProjectMielec2018) |
 | [Filip Rudnicki](https://www.worldcubeassociation.org/persons/2021RUDN01) | Siedlce | 4 |  |
 | [Roksana Porucznik](https://www.worldcubeassociation.org/persons/2024PORU01) | Żmigród | 4 |  |
@@ -42,7 +43,6 @@
 | [Krzysztof Kuncki](https://www.worldcubeassociation.org/persons/2010KUNC01) | Łódź | 3 | [Piotrków Trybunalski 2017](https://www.worldcubeassociation.org/competitions/PiotrkowTrybunalski2017) |
 | [Ernest Zakrzewski](https://www.worldcubeassociation.org/persons/2011ZAKR01) | Szczecin | 3 |  |
 | [Szymon Kulpa](https://www.worldcubeassociation.org/persons/2023KULP02) | Nowa Sarzyna | 3 |  |
-| [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) | Warszawa | 3 |  |
 | [Nikodem Tomaszuk](https://www.worldcubeassociation.org/persons/2018TOMA03) | Biała Podlaska | 3 |  |
 | [Mateusz Staniszewski](https://www.worldcubeassociation.org/persons/2018STAN03) | Biała Podlaska | 3 |  |
 | [Daniel Śliwa](https://www.worldcubeassociation.org/persons/2024SLIW01) | Żory | 3 |  |

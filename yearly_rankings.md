@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -28,8 +28,8 @@
 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | **4.95** | [Cube4fun in Bełchatów 2026](https://www.worldcubeassociation.org/competitions/Cube4funinBelchatow2026) | 8.83, 4.93, 5.19, 4.72, 4.56 |
 | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) | **5.48** | [Cubing Mine Rybnik IV 2026](https://www.worldcubeassociation.org/competitions/CubingMineRybnikIV2026) | 5.53, 5.73, 8.09, 5.19, 5.12 |
 | [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) | **5.68** | [Mielec Cubing Days 2026](https://www.worldcubeassociation.org/competitions/MielecCubingDays2026) | 5.77, 6.19, 5.25, 5.59, 5.67 |
+| [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | **5.80** | [Cube4fun Santa Bełchatów 2026](https://www.worldcubeassociation.org/competitions/Cube4funSantaBelchatow2026) | 6.21, 5.68, 6.06, 5.51, 5.65 |
 | [Gabriel Rejdych](https://www.worldcubeassociation.org/persons/2020REJD01) | **5.91** | [Lipnica Wielka Open 2026](https://www.worldcubeassociation.org/competitions/LipnicaWielkaOpen2026) | 6.44, 5.87, 5.83, 5.18, 6.03 |
-| [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | **6.06** | [CFL Brzeziny 2026](https://www.worldcubeassociation.org/competitions/CFLBrzeziny2026) | 6.15, 5.77, 6.05, 5.97, DNF |
 | [Ryszard Kędziora](https://www.worldcubeassociation.org/persons/2022KEDZ01) | **6.12** | [Polish Championship 2026](https://www.worldcubeassociation.org/competitions/PolishChampionship2026) | 6.21, 6.15, 7.73, 5.99, 5.52 |
 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | **6.16** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 5.45, 5.00, 7.15, 5.89, 8.60 |
 | [Krzysztof Bloch](https://www.worldcubeassociation.org/persons/2019BLOC02) | **6.26** | [Cube4fun Lublin Summer 2026](https://www.worldcubeassociation.org/competitions/Cube4funLublinSummer2026) | 7.14, 6.69, 6.03, 6.06, 5.89 |
@@ -144,8 +144,8 @@
 | Person | Result | Competition | Details |
 | :--- | ---: | :--- | :--- |
 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **1:05.78** | [4x4 Off US-40 IL 2026](https://www.worldcubeassociation.org/competitions/4x4OffUS40IL2026) | 1:03.93, 1:05.72, 1:07.70 |
+| [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | **1:22.13** | [WLS Grudzień 2026](https://www.worldcubeassociation.org/competitions/WLSGrudzien2026) | 1:23.66, 1:19.53, 1:23.20 |
 | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | **1:22.48** | [Kostelec NxN 2026](https://www.worldcubeassociation.org/competitions/KostelecNxN2026) | 1:14.02, 1:27.66, 1:25.75 |
-| [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | **1:24.36** | [Dębica Cubing Summer 2026](https://www.worldcubeassociation.org/competitions/DebicaCubingSummer2026) | 1:27.30, 1:29.77, 1:16.02 |
 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | **1:25.41** | [Dębica Cubing Summer 2026](https://www.worldcubeassociation.org/competitions/DebicaCubingSummer2026) | 1:33.14, 1:22.90, 1:20.19 |
 | [Jan Woźniak](https://www.worldcubeassociation.org/persons/2021WOZN01) | **1:25.53** | [Polish Championship 2026](https://www.worldcubeassociation.org/competitions/PolishChampionship2026) | 1:29.64, 1:27.22, 1:19.73 |
 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | **1:26.01** | [Silesian Minx Fest 2026](https://www.worldcubeassociation.org/competitions/SilesianMinxFest2026) | 1:26.90, 1:26.22, 1:24.92 |

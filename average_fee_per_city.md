@@ -1,7 +1,7 @@
 ## Average registration fee per city
 
 *Note: Only PLN competitions are included. Only cities with at least 2 competitions in a given year are listed.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 
 ### 2026
@@ -9,6 +9,7 @@
 | City | Avg Fee | Competitions |
 | :--- | ---: | ---: |
 | Katowice | 100.00 PLN | 3 |
+| Bełchatów | 89.00 PLN | 2 |
 | Lublin | 89.00 PLN | 7 |
 | Gdańsk | 87.73 PLN | 11 |
 | Nowa Sarzyna | 87.00 PLN | 2 |
@@ -20,7 +21,7 @@
 | Opole | 60.00 PLN | 3 |
 | Rybnik | 60.00 PLN | 2 |
 | Poznań | 51.43 PLN | 7 |
-| Warszawa | 40.69 PLN | 13 |
+| Warszawa | 40.64 PLN | 14 |
 
 ### 2025
 

@@ -1,7 +1,7 @@
 ## Average size of competitions delegated
 
 *Note: Size is the number of competitors with at least one result. Every competition counts for each of its delegates, alone or in a team. Competitions abroad are included. Only Polish delegates with at least 3 competitions are listed.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | Average competitors | Person | Competitions |
 | ---: | :--- | ---: |
@@ -16,17 +16,18 @@
 | 92.44 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 72 |
 | 91.99 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 143 |
 | 90.25 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | 4 |
-| 86.50 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 6 |
 | 85.83 | [Owidiusz Pryk](https://www.worldcubeassociation.org/persons/2008PRYK01) | 6 |
-| 85.81 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 216 |
+| 85.60 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 217 |
 | 84.84 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) | 32 |
-| 84.57 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 143 |
+| 84.44 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 144 |
 | 84.33 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 21 |
 | 83.33 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | 3 |
 | 82.33 | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) | 73 |
 | 81.64 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | 78 |
-| 81.00 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | 59 |
+| 80.33 | [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) | 3 |
+| 80.32 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | 60 |
 | 80.14 | [Radosław Drozdowicz](https://www.worldcubeassociation.org/persons/2012DROZ02) | 29 |
+| 79.86 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 7 |
 | 78.33 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 48 |
 | 76.68 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 37 |
 | 54.35 | [Zbigniew Zborowski](https://www.worldcubeassociation.org/persons/2003ZBOR02) | 17 |

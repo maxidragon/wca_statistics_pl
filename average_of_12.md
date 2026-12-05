@@ -1,7 +1,7 @@
 ## Average of 12
 
 *Note: 12 consecutive official attempts are considered. Only people from top 200 single are taken into account.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 
 ### 3x3x3 Cube
@@ -13,9 +13,9 @@
 | 5.15 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | 5.35, 5.29, 5.59, 5.51, 4.55, 4.82, 8.83, 4.93, 5.19, 4.72, 4.56, 5.51 |
 | 5.71 | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) | 5.65, 4.75, 5.58, 6.82, 5.78, 5.70, 5.44, 7.95, 5.64, 5.84, 4.87, 5.76 |
 | 5.87 | [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) | 6.01, 6.16, 5.99, 6.03, 8.10, 5.77, 6.19, 5.25, 5.59, 5.67, 5.75, 5.53 |
+| 5.97 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 6.71, 6.02, 6.21, 5.68, 6.06, 5.51, 5.65, 6.12, 6.15, 5.84, 5.41, 6.49 |
 | 6.13 | [Gabriel Rejdych](https://www.worldcubeassociation.org/persons/2020REJD01) | 6.13, 6.72, DNF, 7.69, 6.25, 6.44, 5.87, 5.83, 5.18, 6.03, 5.18, 5.18 |
 | 6.32 | [Szymon Musiał](https://www.worldcubeassociation.org/persons/2018MUSI03) | 5.40, 7.27, 5.46, 4.79, 5.52, 6.31, 7.42, 7.23, 6.64, 7.10, 6.23, 6.05 |
-| 6.33 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 5.92, 6.73, 6.84, 5.11, 6.86, 5.71, 7.43, 5.49, 6.54, 8.30, 5.60, 6.21 |
 | 6.38 | [Krzysztof Bloch](https://www.worldcubeassociation.org/persons/2019BLOC02) | 6.69, 6.03, 6.06, 5.89, 6.10, 7.38, 6.76, 5.83, 6.59, 7.61, 4.96, 6.46 |
 | 6.40 | [Ryszard Kędziora](https://www.worldcubeassociation.org/persons/2022KEDZ01) | 7.48, 5.80, 6.31, 8.40, 5.87, 5.86, 6.55, 6.58, 6.06, 7.69, 5.60, 5.83 |
 
@@ -77,7 +77,7 @@
 | 1:29.38 | [Maciej Skowroński](https://www.worldcubeassociation.org/persons/2021SKOW01) | 1:35.64, 1:34.09, 1:27.59, 1:47.32, 1:21.22, 1:28.52, 1:29.24, 1:29.97, 1:19.96, 1:30.89, 1:30.15, 1:26.48 |
 | 1:31.56 | [Oliwier Tkaczyk](https://www.worldcubeassociation.org/persons/2017TKAC04) | 1:27.05, 1:35.86, 1:34.33, 1:45.49, 1:32.44, 1:28.87, 1:27.88, 1:38.60, 1:31.44, 1:19.05, 1:27.56, 1:31.55 |
 | 1:32.40 | [Mateusz Szulik](https://www.worldcubeassociation.org/persons/2017SZUL01) | 1:24.07, 1:50.00, 1:39.39, 1:37.87, 1:38.92, 1:30.44, 1:26.02, 1:36.10, 1:26.64, 1:28.37, 1:34.21, 1:26.07 |
-| 1:33.51 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 1:32.60, 1:28.26, 1:28.71, 1:36.35, 1:31.27, 1:30.90, 1:34.35, 1:33.96, 1:41.74, 1:33.82, 1:43.75, 1:31.39 |
+| 1:32.49 | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 1:42.09, 1:31.82, 1:33.82, 1:30.83, 1:24.28, 1:39.08, 1:31.05, 1:37.35, 1:26.50, 1:26.96, 1:31.93, 1:35.55 |
 
 ### 7x7x7 Cube
 

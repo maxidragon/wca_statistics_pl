@@ -1,7 +1,7 @@
 ## Most organized competitions in a city
 
 *Note: Only Polish organizers and Polish competitions are included.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 
 ### Gdańsk

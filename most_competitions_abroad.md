@@ -1,6 +1,6 @@
 ## Most competitions abroad
 
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | Competitions | Person |
 | ---: | :--- |
@@ -21,8 +21,8 @@
 | 21 | [Adam Chodyniecki](https://www.worldcubeassociation.org/persons/2017CHOD02) |
 | 21 | [Szymon Plesniak](https://www.worldcubeassociation.org/persons/2024PLES01) |
 | 20 | [Moli Spirydowicz](https://www.worldcubeassociation.org/persons/2020SPIR01) |
+| 20 | [Marcin Karczmarz](https://www.worldcubeassociation.org/persons/2023KARC01) |
 | 19 | [Wiktor Zegadło](https://www.worldcubeassociation.org/persons/2017ZEGA01) |
-| 19 | [Marcin Karczmarz](https://www.worldcubeassociation.org/persons/2023KARC01) |
 | 18 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
 | 18 | [Kacper Górecki](https://www.worldcubeassociation.org/persons/2021GORE01) |
 | 18 | [Magnus Miłosz Birecki](https://www.worldcubeassociation.org/persons/2022BIRE01) |
@@ -53,6 +53,7 @@
 | 11 | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) |
 | 11 | [Szymon Jaworski](https://www.worldcubeassociation.org/persons/2021JAWO01) |
 | 11 | [Wiktor Syrytczyk](https://www.worldcubeassociation.org/persons/2022SYRY01) |
+| 11 | [Eryk Haoyan Klimek](https://www.worldcubeassociation.org/persons/2022KLIM01) |
 | 11 | [Krzysztof Wawrzyniak](https://www.worldcubeassociation.org/persons/2023WAWR01) |
 | 11 | [Kacper Borkowski](https://www.worldcubeassociation.org/persons/2023BORK03) |
 | 11 | [Alexander Gacek](https://www.worldcubeassociation.org/persons/2024GACE01) |
@@ -67,7 +68,6 @@
 | 10 | [Adelina Ilnicki](https://www.worldcubeassociation.org/persons/2020ILNI01) |
 | 10 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
 | 10 | [Oskar Obeid](https://www.worldcubeassociation.org/persons/2022OBEI01) |
-| 10 | [Eryk Haoyan Klimek](https://www.worldcubeassociation.org/persons/2022KLIM01) |
 | 10 | [Hubert Darłak](https://www.worldcubeassociation.org/persons/2023DARL03) |
 | 10 | [Zbigniew Mróz](https://www.worldcubeassociation.org/persons/2023MROZ03) |
 | 10 | [Antoni Baránski](https://www.worldcubeassociation.org/persons/2024BARA01) |
@@ -104,6 +104,7 @@
 | 7 | [Dominik Szajek](https://www.worldcubeassociation.org/persons/2023SZAJ01) |
 | 7 | [Wojciech Bauer](https://www.worldcubeassociation.org/persons/2023BAUE04) |
 | 7 | [Oskar Wojtyna](https://www.worldcubeassociation.org/persons/2024WOJT03) |
+| 7 | [Eden Duquesne](https://www.worldcubeassociation.org/persons/2025DUQU04) |
 | 6 | [Łukasz Cichecki](https://www.worldcubeassociation.org/persons/2007CICH01) |
 | 6 | [Kamil Zieliński](https://www.worldcubeassociation.org/persons/2008ZIEL01) |
 | 6 | [Michał Orylski](https://www.worldcubeassociation.org/persons/2009ORYL01) |
@@ -132,7 +133,6 @@
 | 6 | [Victor Kiziukiewicz](https://www.worldcubeassociation.org/persons/2023KIZI01) |
 | 6 | [Samuel Mikolajczyk](https://www.worldcubeassociation.org/persons/2024MIKO01) |
 | 6 | [Dominik Borski](https://www.worldcubeassociation.org/persons/2024BORS02) |
-| 6 | [Eden Duquesne](https://www.worldcubeassociation.org/persons/2025DUQU04) |
 | 5 | [Łukasz Ciałoń](https://www.worldcubeassociation.org/persons/2005CIAL02) |
 | 5 | [Piotr Kózka](https://www.worldcubeassociation.org/persons/2005KOZK01) |
 | 5 | [Rafał Guzewicz](https://www.worldcubeassociation.org/persons/2006GUZE01) |

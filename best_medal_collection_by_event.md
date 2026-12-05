@@ -1,7 +1,7 @@
 ## Best medal collection by event
 
 *Note: All medals are taken into account, no matter where the competition was held.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 
 ### 3x3x3 Cube
@@ -76,7 +76,7 @@
 | **25** | [Szymon Malinowski](https://www.worldcubeassociation.org/persons/2013MALI03) | 2 | 12 | 11 |
 | **21** | [Mateusz Szulik](https://www.worldcubeassociation.org/persons/2017SZUL01) | 7 | 4 | 10 |
 | **19** | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) | 1 | 5 | 13 |
-| **17** | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 9 | 5 | 3 |
+| **18** | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 10 | 5 | 3 |
 | **16** | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | 8 | 2 | 6 |
 
 ### 7x7x7 Cube
@@ -100,7 +100,7 @@
 | :--: | :--- | :--: | :--: | :--: |
 | **173** | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 127 | 30 | 16 |
 | **80** | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) | 18 | 31 | 31 |
-| **73** | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 26 | 29 | 18 |
+| **74** | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 26 | 30 | 18 |
 | **64** | [Witali Bułatow](https://www.worldcubeassociation.org/persons/2015BUAT01) | 37 | 17 | 10 |
 | **47** | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 5 | 15 | 27 |
 | **46** | [Marcin Kowalczyk](https://www.worldcubeassociation.org/persons/2011KOWA01) | 32 | 12 | 2 |
@@ -133,7 +133,7 @@
 | **87** | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) | 63 | 19 | 5 |
 | **85** | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 14 | 40 | 31 |
 | **68** | [Przemysław Kaleta](https://www.worldcubeassociation.org/persons/2012KALE01) | 40 | 20 | 8 |
-| **41** | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 26 | 8 | 7 |
+| **42** | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 27 | 8 | 7 |
 | **41** | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) | 23 | 15 | 3 |
 | **39** | [Michał Rzewuski](https://www.worldcubeassociation.org/persons/2014RZEW01) | 16 | 14 | 9 |
 | **36** | [Igor Gładysz](https://www.worldcubeassociation.org/persons/2022GLAD01) | 25 | 5 | 6 |

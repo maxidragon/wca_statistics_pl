@@ -1,7 +1,7 @@
 ## Average of 5
 
 *Note: 5 consecutive official attempts are considered. Only people from top 200 single are taken into account.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 
 ### 3x3x3 Cube
@@ -15,7 +15,7 @@
 | 5.40 | [Gabriel Rejdych](https://www.worldcubeassociation.org/persons/2020REJD01) | 5.83, 5.18, 6.03, 5.18, 5.18 |
 | 5.46 | [Szymon Musiał](https://www.worldcubeassociation.org/persons/2018MUSI03) | 5.40, 7.27, 5.46, 4.79, 5.52 |
 | 5.60 | [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) | 5.25, 5.59, 5.67, 5.75, 5.53 |
-| 5.87 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 6.05, 5.73, 7.07, 5.70, 5.83 |
+| 5.80 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 6.21, 5.68, 6.06, 5.51, 5.65 |
 | 5.95 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 6.51, 5.45, 5.00, 7.15, 5.89 |
 | 6.01 | [Ryszard Kędziora](https://www.worldcubeassociation.org/persons/2022KEDZ01) | 5.80, 6.31, 8.40, 5.87, 5.86 |
 
@@ -71,13 +71,13 @@
 | 1:05.56 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 1:04.67, 1:03.99, 1:10.90, 1:08.01, 1:02.36 |
 | 1:23.69 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 1:22.90, 1:20.19, 1:33.59, 1:20.97, 1:27.19 |
 | 1:24.17 | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | 1:25.02, 1:26.17, 1:15.21, 1:32.17, 1:21.32 |
+| 1:25.39 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 1:31.14, 1:29.32, 1:23.66, 1:19.53, 1:23.20 |
 | 1:26.10 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 1:26.22, 1:24.92, 1:26.49, 1:36.90, 1:25.60 |
 | 1:26.33 | [Maciej Skowroński](https://www.worldcubeassociation.org/persons/2021SKOW01) | 1:21.22, 1:28.52, 1:29.24, 1:29.97, 1:19.96 |
 | 1:26.73 | [Jan Woźniak](https://www.worldcubeassociation.org/persons/2021WOZN01) | 1:31.48, 1:23.32, 1:29.64, 1:27.22, 1:19.73 |
-| 1:26.94 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 1:27.68, 1:25.83, 1:27.30, 1:29.77, 1:16.02 |
 | 1:28.48 | [Mateusz Szulik](https://www.worldcubeassociation.org/persons/2017SZUL01) | 1:30.44, 1:26.02, 1:36.10, 1:26.64, 1:28.37 |
 | 1:28.96 | [Oliwier Tkaczyk](https://www.worldcubeassociation.org/persons/2017TKAC04) | 1:27.88, 1:38.60, 1:31.44, 1:19.05, 1:27.56 |
-| 1:30.29 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 1:28.26, 1:28.71, 1:36.35, 1:31.27, 1:30.90 |
+| 1:29.98 | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 1:31.05, 1:37.35, 1:26.50, 1:26.96, 1:31.93 |
 
 ### 7x7x7 Cube
 

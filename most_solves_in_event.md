@@ -1,7 +1,7 @@
 ## Most solves in an event
 
 *Note: Counts completed solves (not DNF) across all competitions. Attempts include completed solves and DNFs, DNS are excluded.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 
 ### 3x3x3 Cube
@@ -12,12 +12,12 @@
 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **3360** | 3380 |
 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | **3057** | 3115 |
 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **3041** | 3065 |
-| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | **2515** | 2540 |
+| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | **2530** | 2555 |
 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | **2500** | 2515 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **2293** | 2340 |
 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | **2260** | 2282 |
-| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **2223** | 2242 |
-| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **2107** | 2155 |
+| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **2233** | 2252 |
+| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **2117** | 2165 |
 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | **1905** | 1936 |
 | [Rafał Waryszak](https://www.worldcubeassociation.org/persons/2013WARY01) | **1872** | 1910 |
 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | **1821** | 1855 |
@@ -33,16 +33,16 @@
 
 | Person | Solves | Attempts |
 | :--- | ---: | ---: |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **2781** | 2830 |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **2786** | 2835 |
 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | **2340** | 2419 |
-| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | **2268** | 2308 |
+| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | **2278** | 2318 |
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | **2173** | 2225 |
-| [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | **2014** | 2027 |
-| [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **1673** | 1727 |
-| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **1491** | 1515 |
-| [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | **1476** | 1510 |
+| [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | **2019** | 2032 |
+| [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **1678** | 1732 |
+| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **1501** | 1525 |
+| [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | **1481** | 1515 |
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | **1430** | 1524 |
-| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **1421** | 1445 |
+| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **1426** | 1450 |
 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) | **1330** | 1364 |
 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | **1321** | 1375 |
 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | **1287** | 1339 |
@@ -64,10 +64,10 @@
 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **1666** | 1687 |
 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | **1544** | 1580 |
 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | **1427** | 1432 |
+| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | **1345** | 1358 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **1336** | 1363 |
-| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | **1335** | 1348 |
 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | **1247** | 1251 |
-| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **1067** | 1106 |
+| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **1072** | 1111 |
 | [Rafał Waryszak](https://www.worldcubeassociation.org/persons/2013WARY01) | **1045** | 1062 |
 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **1010** | 1014 |
 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | **984** | 1000 |
@@ -112,13 +112,13 @@
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | **444** | 444 |
 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **384** | 388 |
 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | **369** | 376 |
-| [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **296** | 302 |
+| [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **299** | 305 |
+| [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | **274** | 276 |
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | **271** | 273 |
-| [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | **271** | 273 |
-| [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | **243** | 245 |
+| [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | **246** | 248 |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **208** | 209 |
 | [Przemysław Kaleta](https://www.worldcubeassociation.org/persons/2012KALE01) | **208** | 213 |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **205** | 206 |
-| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **199** | 201 |
+| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **202** | 204 |
 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | **187** | 188 |
 | [Przemysław Kruczek](https://www.worldcubeassociation.org/persons/2013KRUC01) | **182** | 182 |
 | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) | **178** | 183 |
@@ -127,7 +127,7 @@
 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) | **163** | 164 |
 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | **160** | 162 |
 | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) | **160** | 162 |
-| [Emi Wójcik](https://www.worldcubeassociation.org/persons/2016WOJC04) | **152** | 153 |
+| [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | **154** | 155 |
 
 ### 7x7x7 Cube
 
@@ -159,19 +159,19 @@
 | Person | Solves | Attempts |
 | :--- | ---: | ---: |
 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **708** | 1506 |
-| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **671** | 922 |
+| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **676** | 927 |
 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) | **529** | 895 |
 | [Arkadiusz Żynel](https://www.worldcubeassociation.org/persons/2018ZYNE01) | **474** | 594 |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **464** | 996 |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **465** | 1001 |
 | [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) | **364** | 701 |
 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) | **327** | 533 |
-| [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | **316** | 614 |
+| [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | **317** | 619 |
 | [Stanisław Szyszka](https://www.worldcubeassociation.org/persons/2016SZYS02) | **302** | 611 |
 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | **298** | 466 |
 | [Witali Bułatow](https://www.worldcubeassociation.org/persons/2015BUAT01) | **283** | 330 |
 | [Mikołaj Morawski](https://www.worldcubeassociation.org/persons/2021MORA01) | **277** | 510 |
 | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) | **252** | 500 |
-| [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | **200** | 565 |
+| [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | **202** | 570 |
 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | **187** | 576 |
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | **186** | 291 |
 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | **183** | 639 |
@@ -214,8 +214,8 @@
 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | **1427** | 1428 |
 | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) | **1133** | 1135 |
 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) | **1133** | 1144 |
+| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **960** | 964 |
 | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) | **951** | 965 |
-| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **950** | 954 |
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | **919** | 953 |
 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) | **917** | 922 |
 | [Przemysław Kaleta](https://www.worldcubeassociation.org/persons/2012KALE01) | **903** | 910 |
@@ -225,9 +225,9 @@
 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | **773** | 793 |
 | [Arkadiusz Abramowski](https://www.worldcubeassociation.org/persons/2014ABRA01) | **755** | 757 |
 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | **755** | 770 |
+| [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | **683** | 690 |
 | [Marcin Jakubowski](https://www.worldcubeassociation.org/persons/2007JAKU01) | **683** | 691 |
 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | **677** | 685 |
-| [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | **673** | 680 |
 
 ### Megaminx
 
@@ -259,7 +259,7 @@
 | Person | Solves | Attempts |
 | :--- | ---: | ---: |
 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **3040** | 3065 |
-| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | **2177** | 2197 |
+| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | **2187** | 2207 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **1980** | 2057 |
 | [Rafał Waryszak](https://www.worldcubeassociation.org/persons/2013WARY01) | **1741** | 1787 |
 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | **1615** | 1686 |
@@ -275,7 +275,7 @@
 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) | **1078** | 1085 |
 | [Dominik Górny](https://www.worldcubeassociation.org/persons/2015GORN01) | **1045** | 1055 |
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | **1035** | 1102 |
-| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **1025** | 1057 |
+| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **1030** | 1062 |
 | [Mateusz Cichoracki](https://www.worldcubeassociation.org/persons/2011CICH01) | **988** | 1012 |
 | [Adam Chodyniecki](https://www.worldcubeassociation.org/persons/2017CHOD02) | **962** | 985 |
 
@@ -284,9 +284,9 @@
 | Person | Solves | Attempts |
 | :--- | ---: | ---: |
 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **2303** | 2470 |
-| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **1152** | 1269 |
+| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **1157** | 1274 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **1145** | 1439 |
-| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **1087** | 1302 |
+| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **1097** | 1312 |
 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | **991** | 1116 |
 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | **949** | 1070 |
 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) | **788** | 844 |

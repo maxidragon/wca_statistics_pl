@@ -1,7 +1,7 @@
 ## Most delegated competitions in a city
 
 *Note: Only Polish delegates and Polish competitions are included.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 
 ### Gdańsk

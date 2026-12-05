@@ -1,7 +1,7 @@
 ## Worst result providing a podium by year at Polish competitions
 
 *Note: Only finals at competitions held in Poland are taken into account, regardless of the podium members' countries. Results where the main statistic is DNF are ignored. Each year is considered separately.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 
 ### 2026
@@ -41,6 +41,7 @@
 | Person | Single | Average | Competition | Place |
 | :--- | ---: | ---: | :--- | :--: |
 | [Kacper Grzelakowski](https://www.worldcubeassociation.org/persons/2017GRZE01) | 36.69 | **40.17** | [Baltic Skewb Fest Gdańsk 2026](https://www.worldcubeassociation.org/competitions/BalticSkewbFestGdansk2026/results/podiums#e444) | 3 |
+| [Mateusz Ziemba](https://www.worldcubeassociation.org/persons/2022ZIEM01) | 35.29 | **38.39** | [Cube4fun Santa Bełchatów 2026](https://www.worldcubeassociation.org/competitions/Cube4funSantaBelchatow2026/results/podiums#e444) | 3 |
 | [Michał Majchrzak](https://www.worldcubeassociation.org/persons/2022MAJC01) | 34.37 | **38.09** | [Koszalin Open 2026](https://www.worldcubeassociation.org/competitions/KoszalinOpen2026/results/podiums#e444) | 3 |
 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 35.22 | **37.77** | [Cube4fun in Lublin 2026](https://www.worldcubeassociation.org/competitions/Cube4funinLublin2026/results/podiums#e444) | 3 |
 | [Jan Jędrzej Kasprzak](https://www.worldcubeassociation.org/persons/2022KASP03) | 33.52 | **37.71** | [Summer Cubing Szczecin 2026](https://www.worldcubeassociation.org/competitions/SummerCubingSzczecin2026/results/podiums#e444) | 3 |
@@ -48,8 +49,7 @@
 | [Maks Noska](https://www.worldcubeassociation.org/persons/2023NOSK01) | 31.88 | **36.99** | [Baltic Skewb Fest Gdańsk 2026](https://www.worldcubeassociation.org/competitions/BalticSkewbFestGdansk2026/results/podiums#e444) | 2 |
 | [Antoni Polityło](https://www.worldcubeassociation.org/persons/2023POLI06) | 30.82 | **36.92** | [Baltic Skewb Fest Gdańsk 2026](https://www.worldcubeassociation.org/competitions/BalticSkewbFestGdansk2026/results/podiums#e444) | 1 |
 | [Ihor Sukhovatenko (Ігор Суховатенко)](https://www.worldcubeassociation.org/persons/2017SUKH02) | 26.35 | **36.69** | [Cube4fun Lublin on POLLUB 2026](https://www.worldcubeassociation.org/competitions/Cube4funLublinonPOLLUB2026/results/podiums#e444) | 3 |
-| [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 30.35 | **35.61** | [Winter Holiday Czarna Woda 2026](https://www.worldcubeassociation.org/competitions/WinterHolidayCzarnaWoda2026/results/podiums#e444) | 3 |
-| [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | 31.44 | **35.32** | [Koszalin Open 2026](https://www.worldcubeassociation.org/competitions/KoszalinOpen2026/results/podiums#e444) | 2 |
+| [Szymon Gabara](https://www.worldcubeassociation.org/persons/2023GABA01) | 35.20 | **36.08** | [Cube4fun Santa Bełchatów 2026](https://www.worldcubeassociation.org/competitions/Cube4funSantaBelchatow2026/results/podiums#e444) | 2 |
 
 #### 5x5x5 Cube
 
@@ -75,11 +75,11 @@
 | [Emi Wójcik](https://www.worldcubeassociation.org/persons/2016WOJC04) | 1:50.79 | **1:55.25** | [Olsztyn Spring Open 2026](https://www.worldcubeassociation.org/competitions/OlsztynSpringOpen2026/results/podiums#e666) | 2 |
 | [Tomasz Cepil](https://www.worldcubeassociation.org/persons/2018CEPI01) | 1:48.52 | **1:55.05** | [WIW at Opole 2026](https://www.worldcubeassociation.org/competitions/WIWatOpole2026/results/podiums#e666) | 3 |
 | [Mikołaj Molski](https://www.worldcubeassociation.org/persons/2015MOLS01) | 1:43.52 | **1:54.88** | [CF Goes Sideways Brzeziny 2026](https://www.worldcubeassociation.org/competitions/CFGoesSidewaysBrzeziny2026/results/podiums#e666) | 3 |
+| [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 1:48.62 | **1:54.14** | [WLS Grudzień 2026](https://www.worldcubeassociation.org/competitions/WLSGrudzien2026/results/podiums#e666) | 3 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 1:45.71 | **1:53.53** | [GLS Side Challenge Gdańsk 2026](https://www.worldcubeassociation.org/competitions/GLSSideChallengeGdansk2026/results/podiums#e666) | 3 |
 | [Kostiantyn Stadnyk (Костянтин Стадник)](https://www.worldcubeassociation.org/persons/2015STAD01) | 1:40.20 | **1:52.64** | [OlsztyNxN 2026](https://www.worldcubeassociation.org/competitions/OlsztyNxN2026/results/podiums#e666) | 3 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 1:49.59 | **1:50.96** | [Olsztyn Spring Open 2026](https://www.worldcubeassociation.org/competitions/OlsztynSpringOpen2026/results/podiums#e666) | 1 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 1:42.97 | **1:50.74** | [OlsztyNxN 2026](https://www.worldcubeassociation.org/competitions/OlsztyNxN2026/results/podiums#e666) | 2 |
-| [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 1:44.52 | **1:49.49** | [GLS Side Challenge Gdańsk 2026](https://www.worldcubeassociation.org/competitions/GLSSideChallengeGdansk2026/results/podiums#e666) | 2 |
 
 #### 7x7x7 Cube
 
@@ -145,16 +145,16 @@
 
 | Person | Single | Average | Competition | Place |
 | :--- | ---: | ---: | :--- | :--: |
+| [Adrian Dudek](https://www.worldcubeassociation.org/persons/2014DUDE01) | 16.67 | **17.83** | [Cube4fun Santa Bełchatów 2026](https://www.worldcubeassociation.org/competitions/Cube4funSantaBelchatow2026/results/podiums#e333oh) | 3 |
 | [Jan Jędrzej Kasprzak](https://www.worldcubeassociation.org/persons/2022KASP03) | 14.63 | **17.82** | [Koszalin Open 2026](https://www.worldcubeassociation.org/competitions/KoszalinOpen2026/results/podiums#e333oh) | 3 |
 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 15.50 | **17.63** | [Stork Cubing Przygodzice 2026](https://www.worldcubeassociation.org/competitions/StorkCubingPrzygodzice2026/results/podiums#e333oh) | 3 |
 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 16.10 | **17.62** | [Olsztyn Spring Open 2026](https://www.worldcubeassociation.org/competitions/OlsztynSpringOpen2026/results/podiums#e333oh) | 3 |
+| [Hubert Darłak](https://www.worldcubeassociation.org/persons/2023DARL03) | 14.30 | **17.62** | [Cube4fun Santa Bełchatów 2026](https://www.worldcubeassociation.org/competitions/Cube4funSantaBelchatow2026/results/podiums#e333oh) | 2 |
 | [Adam Janiszewski](https://www.worldcubeassociation.org/persons/2022JANI01) | 15.24 | **17.43** | [Koszalin Open 2026](https://www.worldcubeassociation.org/competitions/KoszalinOpen2026/results/podiums#e333oh) | 2 |
 | [Sebastian Nowicki](https://www.worldcubeassociation.org/persons/2014NOWI01) | 14.73 | **17.13** | [Lipnica Wielka Open 2026](https://www.worldcubeassociation.org/competitions/LipnicaWielkaOpen2026/results/podiums#e333oh) | 3 |
 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | 15.83 | **17.12** | [Lipnica Wielka Open 2026](https://www.worldcubeassociation.org/competitions/LipnicaWielkaOpen2026/results/podiums#e333oh) | 2 |
 | [Paweł Urbański](https://www.worldcubeassociation.org/persons/2022URBA02) | 16.27 | **17.06** | [Stork Cubing Przygodzice 2026](https://www.worldcubeassociation.org/competitions/StorkCubingPrzygodzice2026/results/podiums#e333oh) | 2 |
 | [Jędrzej Topolski](https://www.worldcubeassociation.org/persons/2024TOPO01) | 13.65 | **16.90** | [Koszalin Open 2026](https://www.worldcubeassociation.org/competitions/KoszalinOpen2026/results/podiums#e333oh) | 1 |
-| [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) | 14.91 | **16.71** | [Olsztyn Spring Open 2026](https://www.worldcubeassociation.org/competitions/OlsztynSpringOpen2026/results/podiums#e333oh) | 2 |
-| [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 13.54 | **15.99** | [Cubing Summer Rybnik 2026](https://www.worldcubeassociation.org/competitions/CubingSummerRybnik2026/results/podiums#e333oh) | 3 |
 
 #### Megaminx
 

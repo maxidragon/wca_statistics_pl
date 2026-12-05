@@ -1,6 +1,6 @@
 ## Longest time from first competition to delegating one
 
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | Days | Person | First competition | First delegated |
 | ---: | :--- | :--- | :--- |

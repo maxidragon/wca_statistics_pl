@@ -1,6 +1,6 @@
 ## Most attended competitions in a single week (unique)
 
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | Competitions | Person | Start date | End date | List |
 | ---: | :--- | :--- | :--- | :--- |

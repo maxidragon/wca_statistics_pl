@@ -1,7 +1,7 @@
 ## Fastest submitted results
 
 *Note: Only Polish competitions are included.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | Competition | Time to submit | Delegates |
 | :--- | ---: | :--- |

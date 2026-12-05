@@ -1,7 +1,7 @@
 ## Most % of competitions attended in the same city as the first competition of the competitor
 
 *Note: Counts how many competitions a Polish person attended in the same city where they had their very first competition. The ratio is computed against all competitions attended, including those abroad.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | Person | First Competition | City | Comps in City | Total Comps | Ratio |
 | :--- | :--- | :--- | ---: | ---: | ---: |
@@ -36,6 +36,7 @@
 | [Juliusz Adamowicz](https://www.worldcubeassociation.org/persons/2015ADAM09) | [Gdańsk Rubik's Cube Day 2015](https://www.worldcubeassociation.org/competitions/GdanskRubiksCubeDay2015) | Gdańsk | 7 | 7 | 100.0% |
 | [Michał Madej](https://www.worldcubeassociation.org/persons/2025MADE03) | [Gdańska Liga Speedcubingu III 2025](https://www.worldcubeassociation.org/competitions/GLSIII2025) | Gdańsk | 7 | 7 | 100.0% |
 | [Oskar Iwaszkiewicz](https://www.worldcubeassociation.org/persons/2016IWAS02) | [GLS Cup IV 2016](https://www.worldcubeassociation.org/competitions/GLSCupIV2016) | Gdańsk | 7 | 7 | 100.0% |
+| [Wiktor Grzelak](https://www.worldcubeassociation.org/persons/2026GRZE02) | [WLS Marzec 2026](https://www.worldcubeassociation.org/competitions/WLSMarzec2026) | Warszawa | 7 | 7 | 100.0% |
 | [Adrian Wąchała](https://www.worldcubeassociation.org/persons/2020WACH01) | [Polish Speedcubing Tour LLS Lublin 2020](https://www.worldcubeassociation.org/competitions/PSTLLSLublin2020) | Lublin | 6 | 6 | 100.0% |
 | [Antoni Dziwulski](https://www.worldcubeassociation.org/persons/2023DZIW01) | [GLS II 2023](https://www.worldcubeassociation.org/competitions/GLSII2023) | Gdańsk | 6 | 6 | 100.0% |
 | [Błażej Bis](https://www.worldcubeassociation.org/persons/2021BISB01) | [September Speedcubing Tour Warszawa 2021](https://www.worldcubeassociation.org/competitions/SSTWarszawa2021) | Warszawa | 6 | 6 | 100.0% |
@@ -47,7 +48,6 @@
 | [Maciej Domagalski](https://www.worldcubeassociation.org/persons/2024DOMA01) | [GLS I 2024](https://www.worldcubeassociation.org/competitions/GLSI2024) | Gdańsk | 6 | 6 | 100.0% |
 | [Maria Szabała](https://www.worldcubeassociation.org/persons/2025SZAB03) | [Cube4fun Lublin Spring 2025](https://www.worldcubeassociation.org/competitions/Cube4funLublinSpring2025) | Lublin | 6 | 6 | 100.0% |
 | [Tymon Dawidowski](https://www.worldcubeassociation.org/persons/2026DAWI01) | [GLS Big Cubes Gdańsk 2026](https://www.worldcubeassociation.org/competitions/GLSBigCubesGdansk2026) | Gdańsk | 6 | 6 | 100.0% |
-| [Wiktor Grzelak](https://www.worldcubeassociation.org/persons/2026GRZE02) | [WLS Marzec 2026](https://www.worldcubeassociation.org/competitions/WLSMarzec2026) | Warszawa | 6 | 6 | 100.0% |
 | [Adam Gostynski](https://www.worldcubeassociation.org/persons/2026GOST01) | [Stevenage January 2026](https://www.worldcubeassociation.org/competitions/StevenageJanuary2026) | Stevenage, Hertfordshire | 5 | 5 | 100.0% |
 | [Aleksander Siwek](https://www.worldcubeassociation.org/persons/2018SIWE01) | [LLS VI 2018](https://www.worldcubeassociation.org/competitions/LLSVI2018) | Lublin | 5 | 5 | 100.0% |
 | [Antoni Darmofalski-Zienkiewicz](https://www.worldcubeassociation.org/persons/2025ZIEN01) | [Gdańska Liga Speedcubingu V 2025](https://www.worldcubeassociation.org/competitions/GdanskaLigaSpeedcubinguV2025) | Gdańsk | 5 | 5 | 100.0% |

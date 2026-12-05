@@ -1,7 +1,7 @@
 ## Most % of rounds competed in at one competition
 
 *Note: Shows the highest percentage of a competition's rounds that a Polish competitor participated in. Only competitions with more than 1 event and more than 10 rounds are included.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | % | Person | Competition | Rounds competed | Total rounds |
 | ---: | :--- | :--- | ---: | ---: |
@@ -20,13 +20,13 @@
 | 100.0% | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | [Cube4fun Jarosław 2024](https://www.worldcubeassociation.org/competitions/Cube4funLowLimitsJaroslaw2024) | 27 | 27 |
 | 100.0% | [Szymon Ciepiela](https://www.worldcubeassociation.org/persons/2022CIEP01) | [Dębica Cubing Winter 2025](https://www.worldcubeassociation.org/competitions/DebicaCubingWinter2025) | 27 | 27 |
 | 100.0% | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | [Cube4fun Lublin on POLLUB 2026](https://www.worldcubeassociation.org/competitions/Cube4funLublinonPOLLUB2026) | 26 | 26 |
-| 100.0% | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | [Cube4fun in Biała Podlaska 2023](https://www.worldcubeassociation.org/competitions/Cube4funinBialaPodlaska2023) | 26 | 26 |
 | 100.0% | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | [Warm Up Dębica 2026](https://www.worldcubeassociation.org/competitions/WarmUpDebica2026) | 26 | 26 |
+| 100.0% | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | [Cube4fun in Biała Podlaska 2023](https://www.worldcubeassociation.org/competitions/Cube4funinBialaPodlaska2023) | 26 | 26 |
 | 100.0% | [Ignacy Malinowski](https://www.worldcubeassociation.org/persons/2021MALI02) | [Cube4fun Lublin on POLLUB 2026](https://www.worldcubeassociation.org/competitions/Cube4funLublinonPOLLUB2026) | 26 | 26 |
 | 100.0% | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) | [Masovian Open 2015](https://www.worldcubeassociation.org/competitions/MasovianOpen2015) | 26 | 26 |
 | 100.0% | [Piotr Michał Padlewski](https://www.worldcubeassociation.org/persons/2008PADL01) | [Bialystok Open 2011](https://www.worldcubeassociation.org/competitions/BialystokOpen2011) | 26 | 26 |
-| 100.0% | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) | [Warm Up Dębica 2026](https://www.worldcubeassociation.org/competitions/WarmUpDebica2026) | 26 | 26 |
 | 100.0% | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) | [Dragon Cubing 2020](https://www.worldcubeassociation.org/competitions/DragonCubing2020) | 26 | 26 |
+| 100.0% | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) | [Warm Up Dębica 2026](https://www.worldcubeassociation.org/competitions/WarmUpDebica2026) | 26 | 26 |
 | 100.0% | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) | [Cube4fun in Biała Podlaska 2023](https://www.worldcubeassociation.org/competitions/Cube4funinBialaPodlaska2023) | 26 | 26 |
 | 100.0% | [Oskar Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2018HANU02) | [Pilzno Cubing Holiday 2026](https://www.worldcubeassociation.org/competitions/PilznoCubingHoliday2026) | 25 | 25 |
 | 100.0% | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) | [Pilzno Cubing Holiday 2026](https://www.worldcubeassociation.org/competitions/PilznoCubingHoliday2026) | 25 | 25 |
@@ -34,8 +34,8 @@
 | 100.0% | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | [Pilzno Cubing Holiday 2026](https://www.worldcubeassociation.org/competitions/PilznoCubingHoliday2026) | 25 | 25 |
 | 100.0% | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | [Cube4fun BioCube Bydgoszcz 2024](https://www.worldcubeassociation.org/competitions/Cube4funBioCubeBydgoszcz2024) | 25 | 25 |
 | 100.0% | [Szymon Ciepiela](https://www.worldcubeassociation.org/persons/2022CIEP01) | [Pilzno Cubing Holiday 2026](https://www.worldcubeassociation.org/competitions/PilznoCubingHoliday2026) | 25 | 25 |
-| 100.0% | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | [Cube4fun BioCube Bydgoszcz 2024](https://www.worldcubeassociation.org/competitions/Cube4funBioCubeBydgoszcz2024) | 25 | 25 |
 | 100.0% | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | [Cube4fun in Bełchatów 2024](https://www.worldcubeassociation.org/competitions/Cube4funinBelchatow2024) | 25 | 25 |
+| 100.0% | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | [Cube4fun BioCube Bydgoszcz 2024](https://www.worldcubeassociation.org/competitions/Cube4funBioCubeBydgoszcz2024) | 25 | 25 |
 | 100.0% | [Aleksander Sołonczak](https://www.worldcubeassociation.org/persons/2022SOLO01) | [Pilzno Cubing Holiday 2026](https://www.worldcubeassociation.org/competitions/PilznoCubingHoliday2026) | 25 | 25 |
 | 100.0% | [Jakub Majchrzak](https://www.worldcubeassociation.org/persons/2021MAJC01) | [Cube Factory Aleksandrów 2026](https://www.worldcubeassociation.org/competitions/CubeFactoryAleksandrow2026) | 24 | 24 |
 | 100.0% | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | [Mielec Cubing Days 2026](https://www.worldcubeassociation.org/competitions/MielecCubingDays2026) | 24 | 24 |

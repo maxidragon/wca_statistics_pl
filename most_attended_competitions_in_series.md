@@ -1,7 +1,7 @@
 ## Most attended competitions in a series
 
 *Note: Only Polish competitions with posted results are included. Up to the top 20 positions are listed for each series, so ties may add more rows.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 
 ### BrizZon
@@ -151,34 +151,31 @@ _Total competitions: 6_
 | 20 | [Wojciech Ludwin](https://www.worldcubeassociation.org/persons/2024LUDW01) | 3 |
 
 ### Warszawska Liga Speedcuberów
-_Total competitions: 11_
+_Total competitions: 12_
 
 | Position | Person | Competitions |
 | ---: | :--- | ---: |
-| 1 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 11 |
-| 1 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 11 |
-| 3 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 10 |
-| 4 | [Arkadiusz Abramowski](https://www.worldcubeassociation.org/persons/2014ABRA01) | 8 |
-| 4 | [Jakub Bartos](https://www.worldcubeassociation.org/persons/2014BART06) | 8 |
-| 4 | [Joanna Hołdakowska](https://www.worldcubeassociation.org/persons/2016HOLD04) | 8 |
-| 4 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 8 |
-| 4 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 8 |
-| 9 | [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) | 7 |
-| 9 | [Antoni Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ04) | 7 |
-| 9 | [Bartosz Łopacki](https://www.worldcubeassociation.org/persons/2025LOPA01) | 7 |
-| 9 | [Kacper Jędrzejuk](https://www.worldcubeassociation.org/persons/2019JEDR01) | 7 |
-| 9 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | 7 |
-| 9 | [Marta Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ07) | 7 |
-| 9 | [Nikita Loika](https://www.worldcubeassociation.org/persons/2013LOYK01) | 7 |
-| 9 | [Wojciech Łopacki](https://www.worldcubeassociation.org/persons/2025LOPA02) | 7 |
-| 17 | [Adam Bednarek](https://www.worldcubeassociation.org/persons/2024BEDN03) | 6 |
-| 17 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) | 6 |
-| 17 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) | 6 |
-| 17 | [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) | 6 |
-| 17 | [Marcin Dołoto](https://www.worldcubeassociation.org/persons/2021DOLO01) | 6 |
-| 17 | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) | 6 |
-| 17 | [Szymon Jaworski](https://www.worldcubeassociation.org/persons/2021JAWO01) | 6 |
-| 17 | [Victor Kiziukiewicz](https://www.worldcubeassociation.org/persons/2023KIZI01) | 6 |
+| 1 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 12 |
+| 1 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 12 |
+| 3 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 11 |
+| 4 | [Arkadiusz Abramowski](https://www.worldcubeassociation.org/persons/2014ABRA01) | 9 |
+| 4 | [Jakub Bartos](https://www.worldcubeassociation.org/persons/2014BART06) | 9 |
+| 4 | [Joanna Hołdakowska](https://www.worldcubeassociation.org/persons/2016HOLD04) | 9 |
+| 4 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 9 |
+| 4 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 9 |
+| 9 | [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) | 8 |
+| 9 | [Antoni Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ04) | 8 |
+| 9 | [Kacper Jędrzejuk](https://www.worldcubeassociation.org/persons/2019JEDR01) | 8 |
+| 9 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | 8 |
+| 9 | [Nikita Loika](https://www.worldcubeassociation.org/persons/2013LOYK01) | 8 |
+| 9 | [Wojciech Łopacki](https://www.worldcubeassociation.org/persons/2025LOPA02) | 8 |
+| 15 | [Adam Bednarek](https://www.worldcubeassociation.org/persons/2024BEDN03) | 7 |
+| 15 | [Bartosz Łopacki](https://www.worldcubeassociation.org/persons/2025LOPA01) | 7 |
+| 15 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) | 7 |
+| 15 | [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) | 7 |
+| 15 | [Marcin Dołoto](https://www.worldcubeassociation.org/persons/2021DOLO01) | 7 |
+| 15 | [Marta Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ07) | 7 |
+| 15 | [Victor Kiziukiewicz](https://www.worldcubeassociation.org/persons/2023KIZI01) | 7 |
 
 ### Cube Factory
 _Total competitions: 16_

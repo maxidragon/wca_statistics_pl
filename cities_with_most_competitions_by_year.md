@@ -9,7 +9,7 @@
 | Competitions | City |
 | ---: | :--- |
 | 14 | Warszawa |
-| 11 | Gdańsk |
+| 12 | Gdańsk |
 | 7 | Lublin |
 | 7 | Poznań |
 | 4 | Brzeziny |

@@ -9,8 +9,8 @@
 | Competitions | Voivodeship |
 | ---: | :--- |
 | 15 | Mazowieckie |
+| 14 | Pomorskie |
 | 14 | Łódzkie |
-| 13 | Pomorskie |
 | 10 | Podkarpackie |
 | 10 | Wielkopolskie |
 | 10 | Śląskie |

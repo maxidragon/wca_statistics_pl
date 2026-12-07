@@ -1,7 +1,7 @@
 ## Average of 12
 
 *Note: 12 consecutive official attempts are considered. Only people from top 200 single are taken into account.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### 3x3x3 Cube
@@ -23,7 +23,7 @@
 
 | Ao12 | Person | Times |
 | ---: | :--- | :--- |
-| 0.91 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 0.92, 0.98, 0.81, 0.77, 1.08, 0.89, 0.89, 0.92, 0.93, 0.87, 1.12, 0.85 |
+| 0.90 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 0.98, 0.81, 0.77, 1.08, 0.89, 0.89, 0.92, 0.93, 0.87, 1.12, 0.85, 0.82 |
 | 1.13 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | 0.92, 0.98, 1.20, 0.91, 1.39, 0.90, 0.94, 0.95, 2.84, 1.68, 1.19, 1.14 |
 | 1.21 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 1.30, 1.14, 1.41, 1.24, 0.97, 2.26, 1.03, 1.49, 1.15, 1.24, 0.83, 1.17 |
 | 1.25 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 1.36, 2.32, 1.45, 1.08, 1.65, 1.03, 1.45, 1.21, 1.17, 1.22, 0.75, 0.84 |
@@ -39,7 +39,7 @@
 | Ao12 | Person | Times |
 | ---: | :--- | :--- |
 | 19.15 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 20.91, 21.92, 19.53, 18.39, 17.25, 19.87, 20.42, 17.50, 19.44, 18.79, 19.39, 17.20 |
-| 24.56 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 22.79, 21.32, 25.66, 26.31, 27.54, 23.35, 22.40, 25.96, 23.04, 28.16, 24.36, 24.16 |
+| 22.75 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 24.08, 21.28, 20.08, 28.01, 24.97, 23.88, 23.16, 21.86, 21.66, 24.31, 21.05, 21.29 |
 | 25.90 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 24.02, 28.24, 23.60, 27.01, 23.48, 26.53, 25.59, 27.04, 29.17, 24.66, 20.33, 28.78 |
 | 26.02 | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) | 25.12, 29.32, 28.23, 29.10, 23.66, 25.57, 30.47, 22.14, 25.90, 25.06, 22.17, 26.07 |
 | 26.36 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 24.82, 36.35, 28.29, 24.15, 30.14, 25.39, 25.52, 21.39, 27.38, 25.50, 29.64, 22.74 |

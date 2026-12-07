@@ -1,7 +1,7 @@
 ## Most organized competitions in a city
 
 *Note: Only Polish organizers and Polish competitions are included.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### Gdańsk
@@ -92,11 +92,11 @@ _Total competitions: 52_
 | [Robert Cegiel](https://www.worldcubeassociation.org/persons/2017CEGI01) | 1 |
 
 ### Lublin
-_Total competitions: 41_
+_Total competitions: 42_
 
 | Person | Competitions |
 | :--- | ---: |
-| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 39 |
+| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 40 |
 | [Arleta Tokarska](https://www.worldcubeassociation.org/persons/2025TOKA01) | 7 |
 | [Krzysztof Kasprzak](https://www.worldcubeassociation.org/persons/2015KASP01) | 7 |
 | [Marek Wójtowicz](https://www.worldcubeassociation.org/persons/2008WOJT01) | 2 |

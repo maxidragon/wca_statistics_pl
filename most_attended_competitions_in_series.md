@@ -1,7 +1,7 @@
 ## Most attended competitions in a series
 
 *Note: Only Polish competitions with posted results are included. Up to the top 20 positions are listed for each series, so ties may add more rows.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### BrizZon
@@ -33,31 +33,35 @@ _Total competitions: 33_
 | 20 | [Tomasz Stawowy](https://www.worldcubeassociation.org/persons/2021STAW01) | 14 |
 
 ### Gdańska Liga Speedcubingu
-_Total competitions: 52_
+_Total competitions: 53_
 
 | Position | Person | Competitions |
 | ---: | :--- | ---: |
-| 1 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | 52 |
-| 2 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) | 45 |
-| 3 | [Igor Ośmiałowski](https://www.worldcubeassociation.org/persons/2014OMIA01) | 43 |
-| 3 | [Marcin Stachura](https://www.worldcubeassociation.org/persons/2011STAC01) | 43 |
-| 3 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 43 |
-| 6 | [Kacper Grzelakowski](https://www.worldcubeassociation.org/persons/2017GRZE01) | 39 |
-| 6 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) | 39 |
-| 8 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 36 |
-| 9 | [Marek Pepke](https://www.worldcubeassociation.org/persons/2008PEPK01) | 35 |
-| 9 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | 35 |
-| 9 | [Oskar Kaczmarek](https://www.worldcubeassociation.org/persons/2013KACZ01) | 35 |
-| 12 | [Grzegorz Pacewicz](https://www.worldcubeassociation.org/persons/2014PACE01) | 31 |
-| 12 | [Karolina Wiącek](https://www.worldcubeassociation.org/persons/2008WIAC01) | 31 |
-| 14 | [Cezary Mach](https://www.worldcubeassociation.org/persons/2018MACH04) | 30 |
-| 14 | [Patrycja Michalska](https://www.worldcubeassociation.org/persons/2013MICH02) | 30 |
-| 14 | [Przemysław Kanarski](https://www.worldcubeassociation.org/persons/2019KANA04) | 30 |
-| 17 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | 29 |
-| 18 | [Kalina Jakubowska](https://www.worldcubeassociation.org/persons/2009BRZE01) | 26 |
-| 18 | [Maciej Jabłoński](https://www.worldcubeassociation.org/persons/2017JABL01) | 26 |
-| 18 | [Marcin Jakubowski](https://www.worldcubeassociation.org/persons/2007JAKU01) | 26 |
-| 18 | [Sebastian Kowalewski](https://www.worldcubeassociation.org/persons/2013KOWA01) | 26 |
+| 1 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | 53 |
+| 2 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) | 46 |
+| 3 | [Igor Ośmiałowski](https://www.worldcubeassociation.org/persons/2014OMIA01) | 44 |
+| 3 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 44 |
+| 5 | [Marcin Stachura](https://www.worldcubeassociation.org/persons/2011STAC01) | 43 |
+| 6 | [Kacper Grzelakowski](https://www.worldcubeassociation.org/persons/2017GRZE01) | 40 |
+| 6 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) | 40 |
+| 8 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 37 |
+| 9 | [Marek Pepke](https://www.worldcubeassociation.org/persons/2008PEPK01) | 36 |
+| 9 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | 36 |
+| 9 | [Oskar Kaczmarek](https://www.worldcubeassociation.org/persons/2013KACZ01) | 36 |
+| 12 | [Grzegorz Pacewicz](https://www.worldcubeassociation.org/persons/2014PACE01) | 32 |
+| 13 | [Karolina Wiącek](https://www.worldcubeassociation.org/persons/2008WIAC01) | 31 |
+| 13 | [Przemysław Kanarski](https://www.worldcubeassociation.org/persons/2019KANA04) | 31 |
+| 15 | [Cezary Mach](https://www.worldcubeassociation.org/persons/2018MACH04) | 30 |
+| 15 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | 30 |
+| 15 | [Patrycja Michalska](https://www.worldcubeassociation.org/persons/2013MICH02) | 30 |
+| 18 | [Sebastian Kowalewski](https://www.worldcubeassociation.org/persons/2013KOWA01) | 27 |
+| 19 | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 26 |
+| 19 | [Anna Kogut](https://www.worldcubeassociation.org/persons/2019KOGU01) | 26 |
+| 19 | [Julian Helowicz](https://www.worldcubeassociation.org/persons/2023HELO01) | 26 |
+| 19 | [Kalina Jakubowska](https://www.worldcubeassociation.org/persons/2009BRZE01) | 26 |
+| 19 | [Kamil Pawlak](https://www.worldcubeassociation.org/persons/2006PAWL01) | 26 |
+| 19 | [Maciej Jabłoński](https://www.worldcubeassociation.org/persons/2017JABL01) | 26 |
+| 19 | [Marcin Jakubowski](https://www.worldcubeassociation.org/persons/2007JAKU01) | 26 |
 
 ### Lubelska Liga Speedcubingu
 _Total competitions: 19_

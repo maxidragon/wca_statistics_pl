@@ -1,7 +1,7 @@
 ## Worst result providing a win by year at Polish competitions
 
 *Note: Only finals at competitions held in Poland are taken into account, regardless of the winners' countries. Results where the main statistic is DNF are ignored. Each year is considered separately.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### 2026
@@ -28,13 +28,13 @@
 | [Krystian Fiołek](https://www.worldcubeassociation.org/persons/2022FIOL01) | 1.96 | **2.57** | [Lipnica Wielka Open 2026](https://www.worldcubeassociation.org/competitions/LipnicaWielkaOpen2026/results/podiums#e222) |
 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | 1.95 | **2.47** | [Stork Cubing Przygodzice 2026](https://www.worldcubeassociation.org/competitions/StorkCubingPrzygodzice2026/results/podiums#e222) |
 | [Stanisław Ożyński](https://www.worldcubeassociation.org/persons/2022OZYN01) | 1.35 | **2.42** | [Olsztyn Spring Open 2026](https://www.worldcubeassociation.org/competitions/OlsztynSpringOpen2026/results/podiums#e222) |
+| [Ryszard Kędziora](https://www.worldcubeassociation.org/persons/2022KEDZ01) | 1.63 | **2.38** | [Cube4fun Santa Lublin 2026](https://www.worldcubeassociation.org/competitions/Cube4funSantaLublin2026/results/podiums#e222) |
 | [Antoni Polityło](https://www.worldcubeassociation.org/persons/2023POLI06) | 1.79 | **2.14** | [Baltic Skewb Fest Gdańsk 2026](https://www.worldcubeassociation.org/competitions/BalticSkewbFestGdansk2026/results/podiums#e222) |
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | 1.54 | **2.13** | [Opole Cubing Day 2026](https://www.worldcubeassociation.org/competitions/OpoleCubingDay2026/results/podiums#e222) |
 | [Medard Lecluyse](https://www.worldcubeassociation.org/persons/2022LECL01) | 1.26 | **2.13** | [Cube4fun Biała Rawska 2026](https://www.worldcubeassociation.org/competitions/Cube4funBialaRawskaSpring2026/results/podiums#e222) |
 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 1.79 | **1.95** | [Cube4fun Santa Bełchatów 2026](https://www.worldcubeassociation.org/competitions/Cube4funSantaBelchatow2026/results/podiums#e222) |
 | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) | 1.49 | **1.91** | [Podlaskie Tour Suwałki 2026](https://www.worldcubeassociation.org/competitions/PodlaskieTourSuwalki2026/results/podiums#e222) |
 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | 0.99 | **1.84** | [Cube4fun Lublin on POLLUB 2026](https://www.worldcubeassociation.org/competitions/Cube4funLublinonPOLLUB2026/results/podiums#e222) |
-| [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) | 1.57 | **1.81** | [WLS Marzec 2026](https://www.worldcubeassociation.org/competitions/WLSMarzec2026/results/podiums#e222) |
 
 #### 4x4x4 Cube
 
@@ -48,8 +48,8 @@
 | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | 29.90 | **31.25** | [Cube4fun Lublin on POLLUB 2026](https://www.worldcubeassociation.org/competitions/Cube4funLublinonPOLLUB2026/results/podiums#e444) |
 | [Gabriel Rejdych](https://www.worldcubeassociation.org/persons/2020REJD01) | 25.34 | **31.11** | [Lipnica Wielka Open 2026](https://www.worldcubeassociation.org/competitions/LipnicaWielkaOpen2026/results/podiums#e444) |
 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 26.62 | **31.02** | [Cube4fun Santa Bełchatów 2026](https://www.worldcubeassociation.org/competitions/Cube4funSantaBelchatow2026/results/podiums#e444) |
+| [Ryszard Kędziora](https://www.worldcubeassociation.org/persons/2022KEDZ01) | 26.10 | **30.71** | [Cube4fun Santa Lublin 2026](https://www.worldcubeassociation.org/competitions/Cube4funSantaLublin2026/results/podiums#e444) |
 | [Paweł Urbański](https://www.worldcubeassociation.org/persons/2022URBA02) | 26.10 | **30.44** | [Stork Cubing Przygodzice 2026](https://www.worldcubeassociation.org/competitions/StorkCubingPrzygodzice2026/results/podiums#e444) |
-| [Ihor Sukhovatenko (Ігор Суховатенко)](https://www.worldcubeassociation.org/persons/2017SUKH02) | 24.08 | **29.91** | [OlsztyNxN 2026](https://www.worldcubeassociation.org/competitions/OlsztyNxN2026/results/podiums#e444) |
 
 #### 5x5x5 Cube
 
@@ -146,12 +146,12 @@
 | [Jędrzej Topolski](https://www.worldcubeassociation.org/persons/2024TOPO01) | 15.26 | **15.95** | [Olsztyn Spring Open 2026](https://www.worldcubeassociation.org/competitions/OlsztynSpringOpen2026/results/podiums#e333oh) |
 | [Bruno Fromm](https://www.worldcubeassociation.org/persons/2023FROM01) | 12.76 | **13.83** | [GSKR w Poznaniu 2026](https://www.worldcubeassociation.org/competitions/GSKRwPoznaniu2026/results/podiums#e333oh) |
 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | 12.04 | **13.28** | [Stork Cubing Przygodzice 2026](https://www.worldcubeassociation.org/competitions/StorkCubingPrzygodzice2026/results/podiums#e333oh) |
+| [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 10.75 | **13.19** | [GLS Gdańsk Final 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskFinal2026/results/podiums#e333oh) |
 | [Yurii Hnidko (Юрій Гнідко)](https://www.worldcubeassociation.org/persons/2016HNID02) | 11.37 | **13.12** | [Cube4fun Lublin Spring 2026](https://www.worldcubeassociation.org/competitions/Cube4funLublinSpring2026/results/podiums#e333oh) |
 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 11.36 | **12.99** | [Cube4fun in Lublin 2026](https://www.worldcubeassociation.org/competitions/Cube4funinLublin2026/results/podiums#e333oh) |
 | [Mateusz Korolkiewicz](https://www.worldcubeassociation.org/persons/2024KORO03) | 11.70 | **12.88** | [Lipnica Wielka Open 2026](https://www.worldcubeassociation.org/competitions/LipnicaWielkaOpen2026/results/podiums#e333oh) |
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 11.90 | **12.40** | [Opole Cubing Day 2026](https://www.worldcubeassociation.org/competitions/OpoleCubingDay2026/results/podiums#e333oh) |
 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 9.77 | **12.13** | [Cube4fun DW Zbuczyn 2026](https://www.worldcubeassociation.org/competitions/Cube4funDWZbuczyn2026/results/podiums#e333oh) |
-| [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 10.13 | **11.97** | [GLS Gdańsk IV 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskIV2026/results/podiums#e333oh) |
 
 #### Megaminx
 
@@ -181,7 +181,7 @@
 | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | 2.32 | **2.94** | [Summer Cubing Szczecin 2026](https://www.worldcubeassociation.org/competitions/SummerCubingSzczecin2026/results/podiums#epyram) |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 1.94 | **2.80** | [Olsztyn Spring Open 2026](https://www.worldcubeassociation.org/competitions/OlsztynSpringOpen2026/results/podiums#epyram) |
 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 1.52 | **2.76** | [Cube4fun in Lublin 2026](https://www.worldcubeassociation.org/competitions/Cube4funinLublin2026/results/podiums#epyram) |
-| [Aleksander Sołonczak](https://www.worldcubeassociation.org/persons/2022SOLO01) | 2.00 | **2.61** | [All Rounders Katowice II 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceII2026/results/podiums#epyram) |
+| [Oskar Sobusiak](https://www.worldcubeassociation.org/persons/2025SOBU01) | 2.42 | **2.69** | [Cube4fun Santa Lublin 2026](https://www.worldcubeassociation.org/competitions/Cube4funSantaLublin2026/results/podiums#epyram) |
 
 #### Clock
 
@@ -190,13 +190,13 @@
 | [Paweł Stolarski](https://www.worldcubeassociation.org/persons/2023STOL04) | 4.93 | **5.55** | [Cube4fun Santa Bełchatów 2026](https://www.worldcubeassociation.org/competitions/Cube4funSantaBelchatow2026/results/podiums#eclock) |
 | [Paweł Urbański](https://www.worldcubeassociation.org/persons/2022URBA02) | 4.44 | **5.33** | [Scrambled Cubes Legnica 2026](https://www.worldcubeassociation.org/competitions/ScrambledCubesLegnica2026/results/podiums#eclock) |
 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 4.81 | **5.31** | [Gorzów Cubing Days 2026](https://www.worldcubeassociation.org/competitions/GorzowCubingDays2026/results/podiums#eclock) |
+| [Sebastian Fornal](https://www.worldcubeassociation.org/persons/2022FORN02) | 3.01 | **5.22** | [Cube4fun Santa Lublin 2026](https://www.worldcubeassociation.org/competitions/Cube4funSantaLublin2026/results/podiums#eclock) |
 | [Vladyslav Venzyk](https://www.worldcubeassociation.org/persons/2025VENZ01) | 4.52 | **5.10** | [BrizZon Side Open V 2026](https://www.worldcubeassociation.org/competitions/BrizZonSideOpenV2026/results/podiums#eclock) |
 | [Bartosz Dąbrowski](https://www.worldcubeassociation.org/persons/2023DABR07) | 4.57 | **4.95** | [Cube Factory Aleksandrów 2026](https://www.worldcubeassociation.org/competitions/CubeFactoryAleksandrow2026/results/podiums#eclock) |
 | [Szymon Grodzki](https://www.worldcubeassociation.org/persons/2020GROD01) | 4.47 | **4.94** | [GLS Gdańsk III 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskIII2026/results/podiums#eclock) |
 | [Dominik Podolak](https://www.worldcubeassociation.org/persons/2023PODO02) | 4.29 | **4.93** | [Lipnica Wielka Open 2026](https://www.worldcubeassociation.org/competitions/LipnicaWielkaOpen2026/results/podiums#eclock) |
 | [Szymon Grodzki](https://www.worldcubeassociation.org/persons/2020GROD01) | 4.13 | **4.82** | [BrizZon Side Open 2026](https://www.worldcubeassociation.org/competitions/BrizZonSideOpen2026/results/podiums#eclock) |
 | [Szymon Grodzki](https://www.worldcubeassociation.org/persons/2020GROD01) | 3.58 | **4.69** | [Brizzon Side Open III 2026](https://www.worldcubeassociation.org/competitions/BrizzonSideOpenIII2026/results/podiums#eclock) |
-| [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 4.19 | **4.67** | [WLS Styczeń 2026](https://www.worldcubeassociation.org/competitions/WLSStyczen2026/results/podiums#eclock) |
 
 #### Skewb
 
@@ -210,8 +210,8 @@
 | [Dominik Szajek](https://www.worldcubeassociation.org/persons/2023SZAJ01) | 2.88 | **3.30** | [Gniezno Open 2026](https://www.worldcubeassociation.org/competitions/GnieznoOpen2026/results/podiums#eskewb) |
 | [Hubert Darłak](https://www.worldcubeassociation.org/persons/2023DARL03) | 2.49 | **3.28** | [Scrambled Cubes Legnica 2026](https://www.worldcubeassociation.org/competitions/ScrambledCubesLegnica2026/results/podiums#eskewb) |
 | [Adam Dojtrowski](https://www.worldcubeassociation.org/persons/2023DOJT02) | 2.24 | **3.24** | [Cube4fun in Sieradz 2026](https://www.worldcubeassociation.org/competitions/Cube4funinSieradz2026/results/podiums#eskewb) |
+| [Mateusz Otto](https://www.worldcubeassociation.org/persons/2022OTTO01) | 2.14 | **3.23** | [Cube4fun Santa Lublin 2026](https://www.worldcubeassociation.org/competitions/Cube4funSantaLublin2026/results/podiums#eskewb) |
 | [Krzysztof Dybich](https://www.worldcubeassociation.org/persons/2019DYBI01) | 2.63 | **3.20** | [All Rounders Katowice II 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceII2026/results/podiums#eskewb) |
-| [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 1.88 | **3.19** | [GLS Gdańsk III 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskIII2026/results/podiums#eskewb) |
 
 #### Square-1
 

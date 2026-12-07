@@ -1,7 +1,7 @@
 ## Most common delegate teams in Poland
 
 *Note: This statistic shows the most common teams of delegates in Poland. It is based on the number of competitions where the exact team of delegates was listed.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 | Number of competitions | Team |
 | :--- | :--- |
@@ -44,6 +44,7 @@
 | 2 | [Emma Beranová](https://www.worldcubeassociation.org/persons/2019BERA01) + [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) + [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
 | 2 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) + [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) + [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | 2 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) + [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) + [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
+| 2 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) + [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) + [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
 | 2 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) + [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
 | 2 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) + [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) + [Piotr Kózka](https://www.worldcubeassociation.org/persons/2005KOZK01) + [Tomasz Żołnowski](https://www.worldcubeassociation.org/persons/2005ZOLN01) |
 | 2 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) + [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) + [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) + [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) + [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
@@ -79,7 +80,6 @@
 | 1 | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) + [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) + [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | 1 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) + [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) + [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) + [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
 | 1 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) + [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) + [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) + [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
-| 1 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) + [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) + [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
 | 1 | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) + [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) + [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) + [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
 | 1 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) + [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) + [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) + [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | 1 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) + [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |

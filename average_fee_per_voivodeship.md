@@ -1,15 +1,15 @@
 ## Average registration fee per voivodeship
 
 *Note: Voivodeship is inferred from competition coordinates (approximate bounding box). Only PLN competitions are included.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### 2026
 
 | Voivodeship | Avg Fee | Competitions |
 | :--- | ---: | ---: |
-| Lubelskie | 89.00 PLN | 7 |
-| Pomorskie | 85.77 PLN | 13 |
+| Lubelskie | 89.00 PLN | 8 |
+| Pomorskie | 86.43 PLN | 14 |
 | Lubuskie | 85.00 PLN | 1 |
 | Kujawsko-Pomorskie | 84.50 PLN | 2 |
 | Łódzkie | 83.71 PLN | 14 |

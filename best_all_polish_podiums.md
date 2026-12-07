@@ -1,7 +1,7 @@
 ## Best all-Polish podiums
 
 *Note: Podiums at any competition where all three podium places were taken by people representing Poland. Podium places with sum of best or average times depending on format.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### 3x3x3 Cube
@@ -32,7 +32,7 @@
 | [CFL Koluszki 2026](https://www.worldcubeassociation.org/competitions/CFLKoluszki2026) | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) (1.17), [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) (1.32), [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) (1.37) | 3.86 |
 | [Cube4fun in Bełchatów 2026](https://www.worldcubeassociation.org/competitions/Cube4funinBelchatow2026) | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) (1.17), [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) (1.25), [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) (1.45) | 3.87 |
 | [Oslo Open 2026](https://www.worldcubeassociation.org/competitions/OsloOpen2026) | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) (0.96), [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) (1.49), [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) (1.51) | 3.96 |
-| [CFL Brzeziny Spring 2025](https://www.worldcubeassociation.org/competitions/CFLBrzezinySpring2025) | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) (1.11), [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) (1.38), [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) (1.55) | 4.04 |
+| [GLS Gdańsk Final 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskFinal2026) | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) (1.06), [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) (1.43), [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) (1.47) | 3.96 |
 
 ### 4x4x4 Cube
 

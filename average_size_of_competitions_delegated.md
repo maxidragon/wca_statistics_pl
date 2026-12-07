@@ -1,25 +1,25 @@
 ## Average size of competitions delegated
 
 *Note: Size is the number of competitors with at least one result. Every competition counts for each of its delegates, alone or in a team. Competitions abroad are included. Only Polish delegates with at least 3 competitions are listed.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 | Average competitors | Person | Competitions |
 | ---: | :--- | ---: |
 | 119.00 | [Krzysztof Kuncki](https://www.worldcubeassociation.org/persons/2010KUNC01) | 18 |
+| 115.40 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) | 5 |
 | 114.56 | [Piotr Kózka](https://www.worldcubeassociation.org/persons/2005KOZK01) | 18 |
-| 111.75 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) | 4 |
 | 110.42 | [Tomasz Żołnowski](https://www.worldcubeassociation.org/persons/2005ZOLN01) | 19 |
 | 107.33 | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) | 3 |
 | 104.51 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) | 65 |
 | 101.41 | [Piotr Trząski](https://www.worldcubeassociation.org/persons/2012TRZA01) | 32 |
 | 101.00 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | 4 |
 | 92.44 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 72 |
-| 91.99 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 143 |
+| 91.69 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 144 |
 | 90.25 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | 4 |
+| 86.21 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) | 33 |
 | 85.83 | [Owidiusz Pryk](https://www.worldcubeassociation.org/persons/2008PRYK01) | 6 |
 | 85.60 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 217 |
-| 84.84 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) | 32 |
-| 84.44 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 144 |
+| 84.75 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 145 |
 | 84.33 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 21 |
 | 83.33 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | 3 |
 | 82.33 | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) | 73 |
@@ -28,7 +28,7 @@
 | 80.32 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | 60 |
 | 80.14 | [Radosław Drozdowicz](https://www.worldcubeassociation.org/persons/2012DROZ02) | 29 |
 | 79.86 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 7 |
-| 78.33 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 48 |
+| 76.92 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 49 |
 | 76.68 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 37 |
 | 54.35 | [Zbigniew Zborowski](https://www.worldcubeassociation.org/persons/2003ZBOR02) | 17 |
 | 52.21 | [Adam Joks](https://www.worldcubeassociation.org/persons/2005JOKS01) | 14 |

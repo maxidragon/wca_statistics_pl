@@ -1,6 +1,6 @@
 ## Most competitions abroad
 
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 | Competitions | Person |
 | ---: | :--- |
@@ -58,6 +58,7 @@
 | 11 | [Kacper Borkowski](https://www.worldcubeassociation.org/persons/2023BORK03) |
 | 11 | [Alexander Gacek](https://www.worldcubeassociation.org/persons/2024GACE01) |
 | 10 | [Rafał Studnicki](https://www.worldcubeassociation.org/persons/2005STUD01) |
+| 10 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
 | 10 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
 | 10 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) |
 | 10 | [Michał Rzewuski](https://www.worldcubeassociation.org/persons/2014RZEW01) |
@@ -71,7 +72,6 @@
 | 10 | [Hubert Darłak](https://www.worldcubeassociation.org/persons/2023DARL03) |
 | 10 | [Zbigniew Mróz](https://www.worldcubeassociation.org/persons/2023MROZ03) |
 | 10 | [Antoni Baránski](https://www.worldcubeassociation.org/persons/2024BARA01) |
-| 9 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
 | 9 | [Wojciech Barciaga](https://www.worldcubeassociation.org/persons/2013BARC03) |
 | 9 | [Mikołaj Molski](https://www.worldcubeassociation.org/persons/2015MOLS01) |
 | 9 | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) |

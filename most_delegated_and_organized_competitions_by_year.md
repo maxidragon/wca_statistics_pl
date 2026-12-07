@@ -1,7 +1,7 @@
 ## Most delegated and organized competitions each year
 
 *Note: This statistic shows how many of the competitions delegated by each Polish delegate in a given year were also organized by them.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### 2026
@@ -9,11 +9,11 @@
 | Delegated & organized | Delegated | Share | Person |
 | ---: | ---: | ---: | :--- |
 | 1 | 1 | 100.0% | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) |
-| 27 | 32 | 84.4% | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
-| 13 | 16 | 81.3% | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
-| 3 | 4 | 75.0% | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) |
-| 15 | 23 | 65.2% | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
-| 12 | 21 | 57.1% | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
+| 14 | 17 | 82.4% | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
+| 27 | 33 | 81.8% | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
+| 4 | 5 | 80.0% | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) |
+| 15 | 24 | 62.5% | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
+| 12 | 22 | 54.5% | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
 | 3 | 6 | 50.0% | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
 | 15 | 45 | 33.3% | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | 5 | 15 | 33.3% | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) |

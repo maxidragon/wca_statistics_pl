@@ -1,11 +1,11 @@
 ## Most delegated competitions without competing
 
 *Note: Counts the competitions where the delegate has no results. Only competitions with posted results are counted. Competitions abroad are included.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 | Without competing | Person | Delegated | Percentage | Competitions |
 | ---: | :--- | ---: | ---: | :--- |
-| 3 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 143 | 2.10% | [Cubing Summer Rybnik 2026](https://www.worldcubeassociation.org/competitions/CubingSummerRybnik2026), [Silesia Cubing Days 2026](https://www.worldcubeassociation.org/competitions/SilesiaCubingDays2026), [Stork Cubing Przygodzice 2026](https://www.worldcubeassociation.org/competitions/StorkCubingPrzygodzice2026) |
+| 3 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 144 | 2.08% | [Cubing Summer Rybnik 2026](https://www.worldcubeassociation.org/competitions/CubingSummerRybnik2026), [Silesia Cubing Days 2026](https://www.worldcubeassociation.org/competitions/SilesiaCubingDays2026), [Stork Cubing Przygodzice 2026](https://www.worldcubeassociation.org/competitions/StorkCubingPrzygodzice2026) |
 | 2 | [Piotr Kózka](https://www.worldcubeassociation.org/persons/2005KOZK01) | 18 | 11.11% | [Polish Championship 2016](https://www.worldcubeassociation.org/competitions/PolishChampionship2016), [SLS Gliwice 2017](https://www.worldcubeassociation.org/competitions/SLSGliwice2017) |
 | 2 | [Piotr Trząski](https://www.worldcubeassociation.org/persons/2012TRZA01) | 32 | 6.25% | [SST Warszawa 2021](https://www.worldcubeassociation.org/competitions/SSTWarszawa2021), [Chateau Cubing 2021](https://www.worldcubeassociation.org/competitions/ChateauCubing2021) |
 | 1 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) | 1 | 100.00% | [Cubing Summer Rybnik 2026](https://www.worldcubeassociation.org/competitions/CubingSummerRybnik2026) |
@@ -14,7 +14,7 @@
 | 1 | [Adam Joks](https://www.worldcubeassociation.org/persons/2005JOKS01) | 14 | 7.14% | [Gdansk Open 2008](https://www.worldcubeassociation.org/competitions/GdanskOpen2008) |
 | 1 | [Krzysztof Kuncki](https://www.worldcubeassociation.org/persons/2010KUNC01) | 18 | 5.56% | [Kielce Cube Attack 2014](https://www.worldcubeassociation.org/competitions/KielceCubeAttack2014) |
 | 1 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 37 | 2.70% | [PST: FMC Poznań 2025](https://www.worldcubeassociation.org/competitions/PSTFMCPoznan2025) |
-| 1 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 48 | 2.08% | [PST: FMC Poznań 2025](https://www.worldcubeassociation.org/competitions/PSTFMCPoznan2025) |
+| 1 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 49 | 2.04% | [PST: FMC Poznań 2025](https://www.worldcubeassociation.org/competitions/PSTFMCPoznan2025) |
 | 1 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | 60 | 1.67% | [Please Be Quiet Opole 2025](https://www.worldcubeassociation.org/competitions/PleaseBeQuietOpole2025) |
 | 1 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 72 | 1.39% | [FMC Europe 2025](https://www.worldcubeassociation.org/competitions/FMCEurope2025) |
 

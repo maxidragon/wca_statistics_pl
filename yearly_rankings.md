@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -84,7 +84,7 @@
 | Person | Result | Competition | Details |
 | :--- | ---: | :--- | :--- |
 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **18.56** | [Seoul Winter 2026](https://www.worldcubeassociation.org/competitions/SeoulWinter2026) | 19.16, 18.01, 18.51, 21.64, 16.09 |
-| [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | **23.37** | [Gorzów Cubing Days 2026](https://www.worldcubeassociation.org/competitions/GorzowCubingDays2026) | 22.50, 22.87, 29.54, 21.85, 24.75 |
+| [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | **22.97** | [GLS Gdańsk Final 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskFinal2026) | 24.97, 23.88, 23.16, 21.86, 21.66 |
 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | **24.78** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 21.19, 27.09, 23.58, 23.66, 34.85 |
 | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) | **25.04** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 23.66, 25.57, 30.47, 22.14, 25.90 |
 | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | **25.50** | [Cube4fun in Barcin 2026](https://www.worldcubeassociation.org/competitions/Cube4funinBarcin2026) | 29.02, 25.82, 24.97, 25.70, 24.07 |
@@ -270,9 +270,9 @@
 | [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) | **9.73** | [Cube Factory League Zgierz 2026](https://www.worldcubeassociation.org/competitions/CubeFactoryLeagueZgierz2026) | 11.42, 10.44, 9.96, 8.80, 8.41 |
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | **9.82** | [Cube4fun Tylmanowa Winter 2026](https://www.worldcubeassociation.org/competitions/Cube4funTylmanowaWinter2026) | 8.48, 9.34, 10.59, 9.54, 14.48 |
 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | **9.85** | [Dragon Cubing XII 2026](https://www.worldcubeassociation.org/competitions/DragonCubingXII2026) | 10.27, 11.57, 9.95, 9.34, 9.10 |
+| [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | **10.35** | [GLS Gdańsk Final 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskFinal2026) | 9.17, 9.67, 14.70, 10.12, 11.26 |
 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | **10.62** | [Chorzów Cubing Days 2026](https://www.worldcubeassociation.org/competitions/ChorzowCubingDays2026) | 10.33, 10.66, 16.19, 10.67, 10.53 |
 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | **10.69** | [CFL Koluszki 2026](https://www.worldcubeassociation.org/competitions/CFLKoluszki2026) | 10.19, 10.58, 13.92, 11.30, 9.69 |
-| [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | **10.80** | [Żmigród Open 2026](https://www.worldcubeassociation.org/competitions/ZmigrodOpen2026) | 12.23, 10.62, 10.67, 10.74, 10.99 |
 
 ### Megaminx - Single
 

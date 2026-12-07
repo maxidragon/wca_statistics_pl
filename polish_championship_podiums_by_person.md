@@ -1,6 +1,6 @@
 ## Polish Championship podiums by person
 
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 | Person | Gold | Silver | Bronze | Total |
 | :--- | :--: | :--: | :--: | :--: |

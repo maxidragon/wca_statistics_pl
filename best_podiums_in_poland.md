@@ -1,7 +1,7 @@
 ## Best podiums at Polish competitions
 
 *Note: Podiums at competitions held in Poland, regardless of the podium members' countries. Podium places with sum of best or average times depending on format.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### 3x3x3 Cube
@@ -31,8 +31,8 @@
 | [Puck Open 2026](https://www.worldcubeassociation.org/competitions/PuckOpen2026) | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) (1.20), [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) (1.21), [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) (1.42) | 3.83 |
 | [CFL Koluszki 2026](https://www.worldcubeassociation.org/competitions/CFLKoluszki2026) | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) (1.17), [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) (1.32), [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) (1.37) | 3.86 |
 | [Cube4fun in Bełchatów 2026](https://www.worldcubeassociation.org/competitions/Cube4funinBelchatow2026) | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) (1.17), [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) (1.25), [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) (1.45) | 3.87 |
+| [GLS Gdańsk Final 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskFinal2026) | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) (1.06), [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) (1.43), [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) (1.47) | 3.96 |
 | [CFL Brzeziny Spring 2025](https://www.worldcubeassociation.org/competitions/CFLBrzezinySpring2025) | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) (1.11), [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) (1.38), [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) (1.55) | 4.04 |
-| [Cube4fun Żyrardów 2024](https://www.worldcubeassociation.org/competitions/Cube4funCEZyrardow2024) | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) (1.18), [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) (1.40), [Igor Łabędź](https://www.worldcubeassociation.org/persons/2021LABE01) (1.47) | 4.05 |
 
 ### 4x4x4 Cube
 

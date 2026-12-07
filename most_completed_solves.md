@@ -1,6 +1,6 @@
 ## Most completed solves
 
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### Competition
@@ -32,33 +32,33 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **22129** | 23072 |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **22188** | 23132 |
 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | **17634** | 18342 |
-| [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | **16699** | 17134 |
+| [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | **16754** | 17189 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **13795** | 14862 |
-| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **13562** | 14253 |
+| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **13587** | 14278 |
 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | **13490** | 13977 |
-| [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | **12635** | 13343 |
-| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | **11617** | 11984 |
+| [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | **12704** | 13413 |
+| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | **11672** | 12039 |
 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | **10665** | 11254 |
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | **10461** | 11142 |
 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | **10264** | 10451 |
-| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **9899** | 11452 |
+| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **9941** | 11494 |
 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **9744** | 9916 |
 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) | **9640** | 9855 |
 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) | **9541** | 9751 |
 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | **9404** | 9742 |
-| [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | **8195** | 8937 |
+| [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | **8260** | 9002 |
 | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) | **7956** | 8230 |
-| [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | **7657** | 8021 |
+| [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | **7690** | 8056 |
 | [Rafał Waryszak](https://www.worldcubeassociation.org/persons/2013WARY01) | **7523** | 7663 |
 
 ### Year
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
+| 2026 | **237806** | 251853 |
 | 2025 | **236931** | 249879 |
-| 2026 | **232792** | 246721 |
 | 2024 | **224448** | 235988 |
 | 2023 | **188218** | 198622 |
 | 2022 | **116402** | 123618 |
@@ -82,20 +82,20 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| 3x3x3 Cube | **398250** | 406125 |
-| 2x2x2 Cube | **259803** | 266933 |
-| Pyraminx | **200844** | 206157 |
-| Skewb | **143150** | 146816 |
-| 4x4x4 Cube | **136366** | 141029 |
-| 3x3x3 One-Handed | **109776** | 113306 |
-| Clock | **86564** | 100076 |
+| 3x3x3 Cube | **399767** | 407675 |
+| 2x2x2 Cube | **260672** | 267818 |
+| Pyraminx | **201588** | 206921 |
+| Skewb | **143741** | 147416 |
+| 4x4x4 Cube | **136873** | 141546 |
+| 3x3x3 One-Handed | **110216** | 113762 |
+| Clock | **86653** | 100173 |
 | Megaminx | **68741** | 71480 |
-| 5x5x5 Cube | **66062** | 68391 |
+| 5x5x5 Cube | **66314** | 68648 |
 | Square-1 | **55228** | 57380 |
 | 6x6x6 Cube | **15875** | 16459 |
 | 3x3x3 Blindfolded | **14797** | 38866 |
 | 7x7x7 Cube | **13452** | 14048 |
-| 3x3x3 Fewest Moves | **7187** | 9421 |
+| 3x3x3 Fewest Moves | **7192** | 9427 |
 | Magic | **4230** | 4674 |
 | 3x3x3 Multi-Blind | **2534** | 3743 |
 | 3x3x3 With Feet | **2450** | 2650 |

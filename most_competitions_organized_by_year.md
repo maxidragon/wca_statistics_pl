@@ -1,6 +1,6 @@
 ## Most competitions organized each year
 
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### 2026
@@ -8,7 +8,7 @@
 | Organized | Person |
 | ---: | :--- |
 | 27 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
-| 18 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) |
+| 19 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) |
 | 15 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
 | 15 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | 14 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |

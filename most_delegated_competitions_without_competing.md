@@ -1,7 +1,7 @@
 ## Most delegated competitions without competing
 
 *Note: Counts the competitions where the delegate has no results. Only competitions with posted results are counted. Competitions abroad are included.*
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | Without competing | Person | Delegated | Percentage | Competitions |
 | ---: | :--- | ---: | ---: | :--- |

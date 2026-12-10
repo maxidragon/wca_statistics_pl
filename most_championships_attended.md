@@ -1,7 +1,7 @@
 ## Most championships attended
 
 *Note: Only results achieved while representing Poland are included. Eligible championships are those whose title the competitor could win: World, European and Polish Championships. A competition that is a championship of several types counts once in the total, but in every breakdown column it belongs to. Up to the top 20 positions are listed for each category, so ties may add more rows.*
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 
 ### All championships
@@ -14,12 +14,12 @@
 | 4 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 24 | 2 | 4 | 19 |
 | 5 | [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) | 23 | 2 | 5 | 16 |
 | 5 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 23 | 1 | 4 | 18 |
-| 7 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | 21 | 2 | 2 | 18 |
-| 7 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 21 | 2 | 4 | 16 |
-| 7 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 21 | 2 | 5 | 15 |
-| 10 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) | 20 | 3 | 5 | 13 |
-| 10 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) | 20 | 2 | 4 | 14 |
-| 10 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 20 | 2 | 4 | 14 |
+| 7 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 22 | 2 | 5 | 16 |
+| 8 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | 21 | 2 | 2 | 18 |
+| 8 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 21 | 2 | 4 | 16 |
+| 8 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 21 | 2 | 4 | 15 |
+| 11 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) | 20 | 3 | 5 | 13 |
+| 11 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) | 20 | 2 | 4 | 14 |
 | 13 | [Jakub Kipa](https://www.worldcubeassociation.org/persons/2010KIPA01) | 19 | 4 | 4 | 14 |
 | 13 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 19 | 2 | 3 | 14 |
 | 13 | [Tomasz Żołnowski](https://www.worldcubeassociation.org/persons/2005ZOLN01) | 19 | 2 | 4 | 14 |
@@ -172,14 +172,14 @@ _Total championships: 21_
 | 5 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | 18 |
 | 5 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 18 |
 | 7 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 16 |
+| 7 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 16 |
 | 7 | [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) | 16 |
-| 9 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 15 |
-| 10 | [Jakub Kipa](https://www.worldcubeassociation.org/persons/2010KIPA01) | 14 |
-| 10 | [Kamil Pawlak](https://www.worldcubeassociation.org/persons/2006PAWL01) | 14 |
-| 10 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) | 14 |
-| 10 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 14 |
-| 10 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 14 |
-| 10 | [Tomasz Żołnowski](https://www.worldcubeassociation.org/persons/2005ZOLN01) | 14 |
+| 10 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 15 |
+| 11 | [Jakub Kipa](https://www.worldcubeassociation.org/persons/2010KIPA01) | 14 |
+| 11 | [Kamil Pawlak](https://www.worldcubeassociation.org/persons/2006PAWL01) | 14 |
+| 11 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) | 14 |
+| 11 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 14 |
+| 11 | [Tomasz Żołnowski](https://www.worldcubeassociation.org/persons/2005ZOLN01) | 14 |
 | 16 | [Dominik Górny](https://www.worldcubeassociation.org/persons/2015GORN01) | 13 |
 | 16 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) | 13 |
 | 16 | [Marcin Jakubowski](https://www.worldcubeassociation.org/persons/2007JAKU01) | 13 |

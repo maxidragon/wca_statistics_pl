@@ -1,7 +1,7 @@
 ## Best medal collection by event
 
 *Note: All medals are taken into account, no matter where the competition was held.*
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 
 ### 3x3x3 Cube
@@ -9,7 +9,7 @@
 | Total | Person | Gold | Silver | Bronze |
 | :--: | :--- | :--: | :--: | :--: |
 | **154** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 129 | 16 | 9 |
-| **117** | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 34 | 43 | 40 |
+| **118** | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 35 | 43 | 40 |
 | **86** | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | 46 | 36 | 4 |
 | **81** | [Tomasz Żołnowski](https://www.worldcubeassociation.org/persons/2005ZOLN01) | 41 | 29 | 11 |
 | **77** | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) | 54 | 18 | 5 |
@@ -39,7 +39,7 @@
 | Total | Person | Gold | Silver | Bronze |
 | :--: | :--- | :--: | :--: | :--: |
 | **133** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 117 | 13 | 3 |
-| **115** | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 46 | 39 | 30 |
+| **116** | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 46 | 40 | 30 |
 | **92** | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 30 | 33 | 29 |
 | **83** | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 18 | 34 | 31 |
 | **80** | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) | 47 | 22 | 11 |
@@ -131,7 +131,7 @@
 | **162** | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 76 | 54 | 32 |
 | **95** | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) | 68 | 20 | 7 |
 | **87** | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) | 63 | 19 | 5 |
-| **85** | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 14 | 40 | 31 |
+| **86** | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 14 | 40 | 32 |
 | **68** | [Przemysław Kaleta](https://www.worldcubeassociation.org/persons/2012KALE01) | 40 | 20 | 8 |
 | **42** | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 27 | 8 | 7 |
 | **41** | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) | 23 | 15 | 3 |
@@ -145,7 +145,7 @@
 | :--: | :--- | :--: | :--: | :--: |
 | **98** | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) | 69 | 20 | 9 |
 | **67** | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) | 34 | 30 | 3 |
-| **61** | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | 28 | 27 | 6 |
+| **62** | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | 28 | 28 | 6 |
 | **58** | [Maksymilian Majcher](https://www.worldcubeassociation.org/persons/2011MAJC01) | 9 | 26 | 23 |
 | **56** | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 30 | 13 | 13 |
 | **46** | [Artur Kristof](https://www.worldcubeassociation.org/persons/2012KRIS12) | 26 | 14 | 6 |

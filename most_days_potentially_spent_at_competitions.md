@@ -1,6 +1,6 @@
 ## Most days potentially spent at competitions
 
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | Days | Person | Competitions |
 | ---: | :--- | ---: |
@@ -8,8 +8,8 @@
 | 737 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 429 |
 | 549 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 279 |
 | 542 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 286 |
-| 455 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 234 |
-| 454 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 231 |
+| 458 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 235 |
+| 457 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 232 |
 | 428 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 206 |
 | 420 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 206 |
 | 407 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 239 |
@@ -21,11 +21,11 @@
 | 308 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) | 150 |
 | 305 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) | 148 |
 | 302 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) | 155 |
-| 296 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | 144 |
+| 299 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | 145 |
 | 281 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 128 |
 | 277 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | 145 |
 | 276 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | 155 |
-| 267 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) | 124 |
+| 270 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) | 125 |
 | 264 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | 124 |
 | 264 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 143 |
 | 257 | [Rafał Waryszak](https://www.worldcubeassociation.org/persons/2013WARY01) | 154 |

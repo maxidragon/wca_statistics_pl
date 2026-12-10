@@ -1,18 +1,18 @@
 ## Most unique people met at competitions
 
 *Note: Treats two people as having met when both recorded at least one result at the same competition. Co-competitors of any nationality are included and each is counted once, regardless of how many competitions they shared.*
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | People met | Competitions | Person |
 | ---: | ---: | :--- |
 | 15195 | 206 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 11906 | 429 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
 | 11227 | 425 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
-| 9869 | 234 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
+| 9997 | 235 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
 | 8637 | 206 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 8490 | 279 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
 | 8295 | 150 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) |
-| 7991 | 231 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
+| 8137 | 232 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
 | 7775 | 124 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) |
 | 7716 | 162 | [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) |
 | 7594 | 286 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
@@ -23,9 +23,9 @@
 | 6201 | 59 | [Joanna Dubicka](https://www.worldcubeassociation.org/persons/2018DUBI04) |
 | 6192 | 56 | [Jakub Turczyk](https://www.worldcubeassociation.org/persons/2022TURC02) |
 | 5994 | 55 | [Arkadiusz Dubicki](https://www.worldcubeassociation.org/persons/2023DUBI01) |
+| 5987 | 125 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) |
 | 5976 | 208 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) |
 | 5923 | 82 | [Dominik Górny](https://www.worldcubeassociation.org/persons/2015GORN01) |
-| 5839 | 124 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) |
 | 5812 | 91 | [Oskar Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2018HANU02) |
 | 5757 | 97 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) |
 | 5729 | 88 | [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) |
@@ -51,9 +51,9 @@
 | 4707 | 139 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) |
 | 4693 | 90 | [Michał Rzewuski](https://www.worldcubeassociation.org/persons/2014RZEW01) |
 | 4674 | 57 | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) |
+| 4664 | 145 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) |
 | 4655 | 121 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) |
 | 4582 | 82 | [Michał Denkiewicz](https://www.worldcubeassociation.org/persons/2021DENK01) |
-| 4516 | 144 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) |
 | 4500 | 64 | [Ada Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD01) |
 | 4459 | 50 | [Michał Kopeć](https://www.worldcubeassociation.org/persons/2020KOPE01) |
 | 4456 | 31 | [Maja Turczyk](https://www.worldcubeassociation.org/persons/2022TURC05) |

@@ -1,7 +1,7 @@
 ## Delegates rankings
 
 *Note: Only current delegates (including trainees) are taken into account.*
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -114,7 +114,7 @@
 | Person | Result | Competition | Details |
 | :--- | ---: | :--- | :--- |
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | **53.36** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 53.57, 55.15, 51.36, 48.92, 59.50 |
-| [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **58.07** | [Żmigród Open 2026](https://www.worldcubeassociation.org/competitions/ZmigrodOpen2026) | 1:05.11, 1:03.44, 53.59, 55.58, 55.19 |
+| [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **53.90** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) | 58.54, 51.53, 52.22, 56.51, 52.97 |
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | **59.42** | [Cube4fun Bełżyce 2022](https://www.worldcubeassociation.org/competitions/Cube4funBelzyce2022) | 58.68, 55.81, 59.48, 1:08.39, 1:00.09 |
 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | **1:02.66** | [Żmigród Open 2026](https://www.worldcubeassociation.org/competitions/ZmigrodOpen2026) | 1:04.72, 1:09.90, 52.98, 1:00.56, 1:02.70 |
 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | **1:14.77** | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026) | 1:32.09, 1:10.72, 1:14.39, 1:08.96, 1:19.20 |
@@ -174,8 +174,8 @@
 | Person | Result | Competition | Details |
 | :--- | ---: | :--- | :--- |
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | **2:37.44** | [Beskidy Cubing Days 2026](https://www.worldcubeassociation.org/competitions/BeskidyCubingDays2026) | 2:34.03, 2:33.17, 2:45.12 |
+| [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **2:40.69** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) | 2:38.50, 2:40.51, 2:43.07 |
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | **2:40.96** | [Siedlce Open 2024](https://www.worldcubeassociation.org/competitions/SiedlceOpen2024) | 2:37.13, 2:47.76, 2:38.00 |
-| [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **2:41.76** | [Żmigród Open 2026](https://www.worldcubeassociation.org/competitions/ZmigrodOpen2026) | 2:46.66, 2:36.01, 2:42.61 |
 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | **2:45.65** | [Warm Up Dębica 2026](https://www.worldcubeassociation.org/competitions/WarmUpDebica2026) | 2:44.43, 2:35.20, 2:57.31 |
 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | **3:26.97** | [Dębica Cubing Winter 2026](https://www.worldcubeassociation.org/competitions/DebicaCubingWinter2026) | 3:21.56, 3:32.74, 3:26.61 |
 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **3:44.50** | [Westend Mega NxNxN Berlin 2026](https://www.worldcubeassociation.org/competitions/WestendMegaNxNxNBerlin2026) | 3:42.67, 3:56.32, 3:34.52 |

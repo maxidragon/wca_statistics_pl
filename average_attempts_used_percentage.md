@@ -1,7 +1,7 @@
 ## Highest average percentage of available attempts used
 
 *Note: For every competition, the available attempts are the sum of the expected solve counts of all its rounds, no matter which events the competitor signed up for. The used attempts are the ones they actually started (DNFs count, DNSs and attempts lost to a cutoff do not). The percentage is the average of those per-competition ratios, while the attempt counts are totals. Competitions abroad are included. Only Polish competitors with at least 20 competitions are included.*
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | % | Person | Attempted | Available | Competitions |
 | ---: | :--- | ---: | ---: | ---: |
@@ -10,10 +10,10 @@
 | 89.39% | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 7375 | 8479 | 97 |
 | 86.62% | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | 4624 | 5393 | 53 |
 | 84.10% | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 6192 | 7673 | 91 |
-| 83.56% | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | 11254 | 13811 | 144 |
+| 83.52% | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | 11386 | 13981 | 145 |
 | 83.35% | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) | 4680 | 5832 | 57 |
 | 82.94% | [Szymon Ciepiela](https://www.worldcubeassociation.org/persons/2022CIEP01) | 6339 | 7765 | 85 |
-| 82.31% | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 18342 | 22974 | 231 |
+| 82.25% | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 18458 | 23144 | 232 |
 | 81.55% | [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) | 5601 | 6825 | 71 |
 | 80.27% | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | 11142 | 14075 | 145 |
 | 80.15% | [Wojciech Piórczyński](https://www.worldcubeassociation.org/persons/2021PIOR01) | 2944 | 3987 | 55 |
@@ -23,7 +23,7 @@
 | 76.78% | [Filip Śliwa](https://www.worldcubeassociation.org/persons/2022SLIW01) | 4338 | 5762 | 57 |
 | 76.17% | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) | 7866 | 10552 | 114 |
 | 75.75% | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 13413 | 18413 | 206 |
-| 75.68% | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 14862 | 20624 | 234 |
+| 75.65% | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 14979 | 20794 | 235 |
 | 75.61% | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 6474 | 8842 | 94 |
 | 74.99% | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 23132 | 33126 | 425 |
 | 74.94% | [Ryszard Kędziora](https://www.worldcubeassociation.org/persons/2022KEDZ01) | 2926 | 3963 | 47 |

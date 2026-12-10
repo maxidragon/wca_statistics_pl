@@ -1,6 +1,6 @@
 ## Most years with competitions on the same calendar date
 
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | Count | Person | Date | Years |
 | ---: | :--- | :--- | :--- |
@@ -24,15 +24,15 @@
 | 5 | [Piotr Melczewski](https://www.worldcubeassociation.org/persons/2019MELC02) | 31 December | 2021, 2022, 2023, 2024, 2025 |
 | 5 | [Przemysław Kruczek](https://www.worldcubeassociation.org/persons/2013KRUC01) | 22 February | 2014, 2015, 2020, 2025, 2026 |
 | 5 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 1 May | 2022, 2023, 2024, 2025, 2026 |
-| 5 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 26 October | 2014, 2018, 2019, 2024, 2025 |
 | 5 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 31 December | 2021, 2022, 2023, 2024, 2025 |
+| 5 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 26 October | 2014, 2018, 2019, 2024, 2025 |
 | 5 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 8 August | 2015, 2020, 2021, 2024, 2026 |
 | 5 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 9 August | 2015, 2020, 2024, 2025, 2026 |
 | 5 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 9 December | 2016, 2017, 2018, 2023, 2025 |
 | 5 | [Szymon Grodzki](https://www.worldcubeassociation.org/persons/2020GROD01) | 1 May | 2022, 2023, 2024, 2025, 2026 |
 | 5 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 31 May | 2014, 2015, 2024, 2025, 2026 |
-| 4 | [Adam Chodyniecki](https://www.worldcubeassociation.org/persons/2017CHOD02) | 8 December | 2018, 2019, 2023, 2024 |
 | 4 | [Adam Chodyniecki](https://www.worldcubeassociation.org/persons/2017CHOD02) | 6 October | 2018, 2019, 2023, 2024 |
+| 4 | [Adam Chodyniecki](https://www.worldcubeassociation.org/persons/2017CHOD02) | 8 December | 2018, 2019, 2023, 2024 |
 | 4 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | 9 November | 2013, 2014, 2019, 2024 |
 | 4 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | 11 October | 2009, 2015, 2019, 2026 |
 | 4 | [Adrian Dębski](https://www.worldcubeassociation.org/persons/2017DEBS01) | 31 December | 2021, 2022, 2024, 2025 |
@@ -44,8 +44,8 @@
 | 4 | [Arkadiusz Żynel](https://www.worldcubeassociation.org/persons/2018ZYNE01) | 2 May | 2022, 2024, 2025, 2026 |
 | 4 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | 31 May | 2014, 2024, 2025, 2026 |
 | 4 | [Dominik Czechowski](https://www.worldcubeassociation.org/persons/2013CZEC02) | 6 December | 2014, 2015, 2019, 2026 |
-| 4 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 2 May | 2022, 2024, 2025, 2026 |
 | 4 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 31 December | 2021, 2023, 2024, 2025 |
+| 4 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 2 May | 2022, 2024, 2025, 2026 |
 | 4 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 15 August | 2022, 2023, 2024, 2025 |
 | 4 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) | 9 December | 2016, 2017, 2018, 2025 |
 | 4 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) | 9 August | 2015, 2020, 2025, 2026 |

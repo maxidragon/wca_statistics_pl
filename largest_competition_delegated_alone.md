@@ -1,7 +1,7 @@
 ## Largest competition delegated alone
 
 *Note: Each person's largest competition where they were the only delegate. Size is the number of competitors with at least one result. Ties go to the earlier competition.*
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | Competitors | Person | Competition |
 | ---: | :--- | :--- |

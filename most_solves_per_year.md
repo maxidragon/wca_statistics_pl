@@ -1,7 +1,7 @@
 ## Most solves per year
 
 *Note: Only the 25 competitors with the most solves are listed for each year.*
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 
 ### 2026
@@ -12,11 +12,11 @@
 | **2424** | 2455 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
 | **2397** | 2556 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | **2248** | 2339 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
-| **2005** | 2075 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
+| **2118** | 2191 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
 | **1933** | 2027 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) |
 | **1881** | 1942 | [Aleksander Sołonczak](https://www.worldcubeassociation.org/persons/2022SOLO01) |
+| **1856** | 1929 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) |
 | **1764** | 1811 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) |
-| **1727** | 1797 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) |
 | **1661** | 1737 | [Szymon Ciepiela](https://www.worldcubeassociation.org/persons/2022CIEP01) |
 | **1646** | 1816 | [Paweł Urbański](https://www.worldcubeassociation.org/persons/2022URBA02) |
 | **1633** | 1715 | [Hubert Darłak](https://www.worldcubeassociation.org/persons/2023DARL03) |
@@ -24,15 +24,15 @@
 | **1580** | 1717 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) |
 | **1561** | 1606 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) |
 | **1518** | 1655 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) |
+| **1512** | 1650 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
 | **1491** | 1526 | [Henryk Gabor](https://www.worldcubeassociation.org/persons/2024GABO02) |
 | **1459** | 1497 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) |
 | **1439** | 1577 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) |
 | **1415** | 1484 | [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) |
-| **1400** | 1533 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
+| **1345** | 1377 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) |
 | **1305** | 1314 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | **1302** | 1330 | [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) |
 | **1293** | 1346 | [Szymon Gabara](https://www.worldcubeassociation.org/persons/2023GABA01) |
-| **1269** | 1300 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) |
 
 ### 2025
 

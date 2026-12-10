@@ -1,7 +1,7 @@
 ## Average size of competitions organized
 
 *Note: Size is the number of competitors with at least one result. Every competition counts for each of its organizers, alone or in a team. Competitions abroad are included. Only Polish organizers with at least 3 competitions are listed.*
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | Average competitors | Person | Competitions |
 | ---: | :--- | ---: |

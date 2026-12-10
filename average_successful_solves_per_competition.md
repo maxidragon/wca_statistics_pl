@@ -1,7 +1,7 @@
 ## Average number of successful solves per competition
 
 *Note: Counts successful individual attempts (value > 0). DNS and empty attempts are excluded. Minimum 20 competitions required.*
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | Person | Avg. successful | Total successful | Competitions |
 | :--- | ---: | ---: | ---: |
@@ -9,10 +9,10 @@
 | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | 85.34 | 4523 | 53 |
 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 84.22 | 7327 | 87 |
 | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) | 78.51 | 4475 | 57 |
-| [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 76.34 | 17634 | 231 |
+| [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 76.50 | 17747 | 232 |
 | [Oskar Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2018HANU02) | 76.15 | 6930 | 91 |
 | [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) | 75.10 | 5332 | 71 |
-| [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | 74.06 | 10665 | 144 |
+| [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | 74.44 | 10794 | 145 |
 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 74.00 | 7178 | 97 |
 | [Filip Śliwa](https://www.worldcubeassociation.org/persons/2022SLIW01) | 73.25 | 4175 | 57 |
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | 72.14 | 10461 | 145 |

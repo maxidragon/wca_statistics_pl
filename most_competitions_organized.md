@@ -1,6 +1,6 @@
 ## Most competitions organized
 
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | Organized | Person |
 | ---: | :--- |

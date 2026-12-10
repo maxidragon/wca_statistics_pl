@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -254,10 +254,10 @@
 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) | **7.05** | [All Rounders Katowice III 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceIII2026) | 8.55, 12.62, 10.45, 7.05, 9.36 |
 | [Nikodem Buda](https://www.worldcubeassociation.org/persons/2022BUDA01) | **7.54** | [Cube4fun Lublin Summer 2026](https://www.worldcubeassociation.org/competitions/Cube4funLublinSummer2026) | 16.34, 14.59, 13.10, 13.84, 7.54 |
 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | **7.71** | [Cube4fun in Bełchatów 2026](https://www.worldcubeassociation.org/competitions/Cube4funinBelchatow2026) | 10.43, 12.92, 10.29, 12.62, 7.71 |
+| [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | **8.18** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) | 13.42, 14.25, 12.56, 14.23, 8.18 |
 | [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) | **8.25** | [Mielec Cubing Days 2026](https://www.worldcubeassociation.org/competitions/MielecCubingDays2026) | 8.25, 9.96, 9.71, 14.78, 11.33 |
 | [Ryszard Kędziora](https://www.worldcubeassociation.org/persons/2022KEDZ01) | **8.31** | [Dragon Cubing XII 2026](https://www.worldcubeassociation.org/competitions/DragonCubingXII2026) | 16.38, 8.31, 11.20, 20.69, 14.25 |
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | **8.48** | [Cube4fun Tylmanowa Winter 2026](https://www.worldcubeassociation.org/competitions/Cube4funTylmanowaWinter2026) | 8.48, 9.34, 10.59, 9.54, 14.48 |
-| [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | **8.52** | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026) | 13.37, 8.52, 11.56, 13.40, 11.54 |
 
 ### 3x3x3 One-Handed - Average
 

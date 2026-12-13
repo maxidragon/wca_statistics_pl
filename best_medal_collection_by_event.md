@@ -1,14 +1,14 @@
 ## Best medal collection by event
 
 *Note: All medals are taken into account, no matter where the competition was held.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### 3x3x3 Cube
 
 | Total | Person | Gold | Silver | Bronze |
 | :--: | :--- | :--: | :--: | :--: |
-| **154** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 129 | 16 | 9 |
+| **155** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 129 | 17 | 9 |
 | **118** | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 35 | 43 | 40 |
 | **86** | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | 46 | 36 | 4 |
 | **81** | [Tomasz Żołnowski](https://www.worldcubeassociation.org/persons/2005ZOLN01) | 41 | 29 | 11 |
@@ -38,7 +38,7 @@
 
 | Total | Person | Gold | Silver | Bronze |
 | :--: | :--- | :--: | :--: | :--: |
-| **133** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 117 | 13 | 3 |
+| **134** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 118 | 13 | 3 |
 | **116** | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 46 | 40 | 30 |
 | **92** | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 30 | 33 | 29 |
 | **83** | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 18 | 34 | 31 |
@@ -54,7 +54,7 @@
 | Total | Person | Gold | Silver | Bronze |
 | :--: | :--- | :--: | :--: | :--: |
 | **129** | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 99 | 20 | 10 |
-| **98** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 92 | 4 | 2 |
+| **99** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 93 | 4 | 2 |
 | **81** | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 18 | 39 | 24 |
 | **70** | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 10 | 30 | 30 |
 | **52** | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 32 | 13 | 7 |
@@ -69,7 +69,7 @@
 | Total | Person | Gold | Silver | Bronze |
 | :--: | :--- | :--: | :--: | :--: |
 | **113** | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 93 | 18 | 2 |
-| **74** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 65 | 6 | 3 |
+| **75** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 66 | 6 | 3 |
 | **52** | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 5 | 24 | 23 |
 | **32** | [Przemysław Kaleta](https://www.worldcubeassociation.org/persons/2012KALE01) | 6 | 18 | 8 |
 | **26** | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 16 | 7 | 3 |
@@ -84,7 +84,7 @@
 | Total | Person | Gold | Silver | Bronze |
 | :--: | :--- | :--: | :--: | :--: |
 | **114** | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 94 | 18 | 2 |
-| **72** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 59 | 8 | 5 |
+| **73** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 59 | 9 | 5 |
 | **41** | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 5 | 23 | 13 |
 | **34** | [Przemysław Kaleta](https://www.worldcubeassociation.org/persons/2012KALE01) | 7 | 13 | 14 |
 | **31** | [Szymon Malinowski](https://www.worldcubeassociation.org/persons/2013MALI03) | 6 | 19 | 6 |

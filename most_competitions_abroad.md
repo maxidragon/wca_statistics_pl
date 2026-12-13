@@ -1,11 +1,11 @@
 ## Most competitions abroad
 
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 | Competitions | Person |
 | ---: | :--- |
 | 144 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
-| 85 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
+| 86 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 54 | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) |
 | 44 | [Natan Suslowicz](https://www.worldcubeassociation.org/persons/2021SUSL01) |
 | 37 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |

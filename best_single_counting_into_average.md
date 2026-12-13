@@ -1,6 +1,6 @@
 ## Best single counting into an average of 5
 
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### 3x3x3 Cube
@@ -8,8 +8,8 @@
 | Counting | Person | Competition |
 | ---: | :--- | :--- |
 | 3.59 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | [Puck Open 2026](https://www.worldcubeassociation.org/competitions/PuckOpen2026/results/by_person#2021ZAJD03) |
-| 3.89 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | [GLS Gdańsk VI 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskVI2026/results/by_person#2021ZAJD03) |
 | 3.89 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [Seoul Winter 2026](https://www.worldcubeassociation.org/competitions/SeoulWinter2026/results/by_person#2016KOLA02) |
+| 3.89 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | [GLS Gdańsk VI 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskVI2026/results/by_person#2021ZAJD03) |
 | 3.94 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | [GLS Gdańsk III 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskIII2026/results/by_person#2021ZAJD03) |
 | 3.99 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [Głuszyca Open 2026](https://www.worldcubeassociation.org/competitions/GluszycaOpen2026/results/by_person#2016KOLA02) |
 | 4.02 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [Cube4fun in Bełchatów 2025](https://www.worldcubeassociation.org/competitions/Cube4funinBelchatow2025/results/by_person#2016KOLA02) |
@@ -44,9 +44,9 @@
 | 17.75 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [Gorzów Cubing Days 2026](https://www.worldcubeassociation.org/competitions/GorzowCubingDays2026/results/by_person#2016KOLA02) |
 | 17.95 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [Energy Cube Białołęka 2025](https://www.worldcubeassociation.org/competitions/EnergyCubeBialoleka2025/results/by_person#2016KOLA02) |
 | 17.97 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [CFL Brzeziny 2025](https://www.worldcubeassociation.org/competitions/CFLBrzeziny2025/results/by_person#2016KOLA02) |
+| 17.99 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [Malaysia Cube Championship 2026](https://www.worldcubeassociation.org/competitions/MalaysiaCubeChampionship2026/results/by_person#2016KOLA02) |
 | 18.01 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [Seoul Winter 2026](https://www.worldcubeassociation.org/competitions/SeoulWinter2026/results/by_person#2016KOLA02) |
 | 18.04 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [Oslo Open 2026](https://www.worldcubeassociation.org/competitions/OsloOpen2026/results/by_person#2016KOLA02) |
-| 18.08 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [NxN in Jura 2026](https://www.worldcubeassociation.org/competitions/NxNinJura2026/results/by_person#2016KOLA02) |
 
 ### 5x5x5 Cube
 
@@ -60,8 +60,8 @@
 | 33.28 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [PBs in Palisades Winter 2025](https://www.worldcubeassociation.org/competitions/PBsinPalisadesWinter2025/results/by_person#2016KOLA02) |
 | 33.45 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [Guangzhou Grand Open 2026](https://www.worldcubeassociation.org/competitions/GuangzhouGrandOpen2026/results/by_person#2016KOLA02) |
 | 33.48 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [Oslo Open 2026](https://www.worldcubeassociation.org/competitions/OsloOpen2026/results/by_person#2016KOLA02) |
+| 33.51 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [Malaysia Cube Championship 2026](https://www.worldcubeassociation.org/competitions/MalaysiaCubeChampionship2026/results/by_person#2016KOLA02) |
 | 33.71 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [Guangzhou Grand Open 2026](https://www.worldcubeassociation.org/competitions/GuangzhouGrandOpen2026/results/by_person#2016KOLA02) |
-| 33.72 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [Beijing Autumn Rivalry 2026](https://www.worldcubeassociation.org/competitions/BeijingAutumnRivalry2026/results/by_person#2016KOLA02) |
 
 ### 3x3x3 One-Handed
 

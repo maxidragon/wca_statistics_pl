@@ -1,11 +1,11 @@
 ## World records count by person
 
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 | WRs | Person |
 | ---: | :--- |
 | 20 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) |
-| 16 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
+| 17 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 14 | [Marcin Kowalczyk](https://www.worldcubeassociation.org/persons/2011KOWA01) |
 | 9 | [Jonatan Kłosko](https://www.worldcubeassociation.org/persons/2013KOSK01) |
 | 5 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) |

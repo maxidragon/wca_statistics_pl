@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -113,7 +113,7 @@
 
 | Person | Result | Competition | Details |
 | :--- | ---: | :--- | :--- |
-| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **33.73** | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026) | 33.43, 29.49, 33.21, 34.56, 35.52 |
+| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **33.69** | [Malaysia Cube Championship 2026](https://www.worldcubeassociation.org/competitions/MalaysiaCubeChampionship2026) | 34.04, 33.51, 32.97, 33.96, 33.60 |
 | [Maciej Skowroński](https://www.worldcubeassociation.org/persons/2021SKOW01) | **43.27** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 42.18, 49.12, 42.98, 43.20, 43.62 |
 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | **45.12** | [Beskidy Cubing Days 2026](https://www.worldcubeassociation.org/competitions/BeskidyCubingDays2026) | 43.34, 42.43, 47.01, 51.02, 45.00 |
 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | **45.97** | [Warm Up Dębica 2026](https://www.worldcubeassociation.org/competitions/WarmUpDebica2026) | 51.96, 44.73, 45.16, 47.78, 44.96 |
@@ -128,7 +128,7 @@
 
 | Person | Result | Competition | Details |
 | :--- | ---: | :--- | :--- |
-| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **59.84** | [Beijing Autumn Rivalry 2026](https://www.worldcubeassociation.org/competitions/BeijingAutumnRivalry2026) | 59.84, 1:12.57, 1:05.68 |
+| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **56.61** | [Malaysia Cube Championship 2026](https://www.worldcubeassociation.org/competitions/MalaysiaCubeChampionship2026) | 1:08.75, 56.61, 1:11.54 |
 | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | **1:14.02** | [Kostelec NxN 2026](https://www.worldcubeassociation.org/competitions/KostelecNxN2026) | 1:14.02, 1:27.66, 1:25.75 |
 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | **1:16.02** | [Dębica Cubing Summer 2026](https://www.worldcubeassociation.org/competitions/DebicaCubingSummer2026) | 1:27.30, 1:29.77, 1:16.02 |
 | [Oliwier Tkaczyk](https://www.worldcubeassociation.org/persons/2017TKAC04) | **1:19.05** | [Kostelec Skewbing 2026](https://www.worldcubeassociation.org/competitions/KostelecSkewbing2026) | 1:19.05, 1:27.56, 1:31.55 |
@@ -143,7 +143,7 @@
 
 | Person | Result | Competition | Details |
 | :--- | ---: | :--- | :--- |
-| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **1:05.78** | [4x4 Off US-40 IL 2026](https://www.worldcubeassociation.org/competitions/4x4OffUS40IL2026) | 1:03.93, 1:05.72, 1:07.70 |
+| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **1:05.63** | [Malaysia Cube Championship 2026](https://www.worldcubeassociation.org/competitions/MalaysiaCubeChampionship2026) | 1:08.75, 56.61, 1:11.54 |
 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | **1:22.13** | [WLS Grudzień 2026](https://www.worldcubeassociation.org/competitions/WLSGrudzien2026) | 1:23.66, 1:19.53, 1:23.20 |
 | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | **1:22.48** | [Kostelec NxN 2026](https://www.worldcubeassociation.org/competitions/KostelecNxN2026) | 1:14.02, 1:27.66, 1:25.75 |
 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | **1:25.41** | [Dębica Cubing Summer 2026](https://www.worldcubeassociation.org/competitions/DebicaCubingSummer2026) | 1:33.14, 1:22.90, 1:20.19 |

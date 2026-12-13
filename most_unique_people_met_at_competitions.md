@@ -1,11 +1,11 @@
 ## Most unique people met at competitions
 
 *Note: Treats two people as having met when both recorded at least one result at the same competition. Co-competitors of any nationality are included and each is counted once, regardless of how many competitions they shared.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 | People met | Competitions | Person |
 | ---: | ---: | :--- |
-| 15195 | 206 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
+| 15337 | 207 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 11906 | 429 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
 | 11227 | 425 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | 9997 | 235 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |

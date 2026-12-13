@@ -1,7 +1,7 @@
 ## Potentially seen world records
 
 *Note: Potentially means that a person was on a competition and could see a world record being set.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 | WRs | Person |
 | ---: | :--- |
@@ -15,8 +15,8 @@
 | 73 | [Paweł Włoszek](https://www.worldcubeassociation.org/persons/2006WLOS01) |
 | 71 | [Piotr Kózka](https://www.worldcubeassociation.org/persons/2005KOZK01) |
 | 70 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) |
+| 62 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 61 | [Jakub Kipa](https://www.worldcubeassociation.org/persons/2010KIPA01) |
-| 61 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 59 | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) |
 | 57 | [Piotr Frankowski](https://www.worldcubeassociation.org/persons/2006FRAN01) |
 | 57 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |

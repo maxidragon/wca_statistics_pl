@@ -1,7 +1,7 @@
 ## Most competitions each year
 
 *Note: Only the 25 competitors with the most competitions are listed for each year.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### 2026
@@ -18,8 +18,8 @@
 | 34 | [Robert Ślesicki](https://www.worldcubeassociation.org/persons/2019SLES02) |
 | 33 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
 | 32 | [Antoni Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ04) |
+| 31 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 30 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
-| 30 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 30 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) |
 | 30 | [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) |
 | 29 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) |

@@ -1,7 +1,7 @@
 ## Most championships attended
 
 *Note: Only results achieved while representing Poland are included. Eligible championships are those whose title the competitor could win: World, European and Polish Championships. A competition that is a championship of several types counts once in the total, but in every breakdown column it belongs to. Up to the top 20 positions are listed for each category, so ties may add more rows.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### All championships
@@ -10,7 +10,7 @@
 | ---: | :--- | ---: | ---: | ---: | ---: |
 | 1 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 30 | 2 | 3 | 25 |
 | 2 | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) | 29 | 4 | 5 | 22 |
-| 3 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 28 | 3 | 7 | 20 |
+| 2 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 29 | 3 | 7 | 21 |
 | 4 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 24 | 2 | 4 | 19 |
 | 5 | [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) | 23 | 2 | 5 | 16 |
 | 5 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 23 | 1 | 4 | 18 |
@@ -167,7 +167,7 @@ _Total championships: 21_
 | ---: | :--- | ---: |
 | 1 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 25 |
 | 2 | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) | 22 |
-| 3 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 20 |
+| 3 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 21 |
 | 4 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 19 |
 | 5 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | 18 |
 | 5 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 18 |

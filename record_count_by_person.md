@@ -1,12 +1,12 @@
 ## Record count by person
 
 *Note: Each record is counted once, at its highest level: a world record is not counted again as a European or national record.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 | Person | Total | WR | ER | NR |
 | :--- | ---: | ---: | ---: | ---: |
+| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 137 | 17 | 66 | 54 |
 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 136 | 20 | 39 | 77 |
-| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 134 | 16 | 66 | 52 |
 | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) | 45 | 5 | 18 | 22 |
 | [Tomasz Żołnowski](https://www.worldcubeassociation.org/persons/2005ZOLN01) | 37 | 2 | 4 | 31 |
 | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) | 29 | 3 | 3 | 23 |

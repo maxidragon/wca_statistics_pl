@@ -1,6 +1,6 @@
 ## Most completed solves
 
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### Competition
@@ -44,7 +44,7 @@
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | **10461** | 11142 |
 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | **10264** | 10451 |
 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **9941** | 11494 |
-| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **9744** | 9916 |
+| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **9796** | 9968 |
 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) | **9640** | 9855 |
 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) | **9541** | 9751 |
 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | **9404** | 9742 |
@@ -57,7 +57,7 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| 2026 | **238236** | 252295 |
+| 2026 | **238288** | 252347 |
 | 2025 | **236931** | 249879 |
 | 2024 | **224448** | 235988 |
 | 2023 | **188218** | 198622 |
@@ -82,19 +82,19 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| 3x3x3 Cube | **399832** | 407740 |
+| 3x3x3 Cube | **399852** | 407760 |
 | 2x2x2 Cube | **260720** | 267868 |
 | Pyraminx | **201618** | 206951 |
 | Skewb | **143790** | 147466 |
-| 4x4x4 Cube | **136923** | 141596 |
+| 4x4x4 Cube | **136933** | 141606 |
 | 3x3x3 One-Handed | **110256** | 113802 |
 | Clock | **86672** | 100193 |
 | Megaminx | **68776** | 71515 |
-| 5x5x5 Cube | **66354** | 68688 |
+| 5x5x5 Cube | **66364** | 68698 |
 | Square-1 | **55238** | 57390 |
-| 6x6x6 Cube | **15899** | 16483 |
+| 6x6x6 Cube | **15905** | 16489 |
 | 3x3x3 Blindfolded | **14799** | 38875 |
-| 7x7x7 Cube | **13470** | 14067 |
+| 7x7x7 Cube | **13476** | 14073 |
 | 3x3x3 Fewest Moves | **7192** | 9427 |
 | Magic | **4230** | 4674 |
 | 3x3x3 Multi-Blind | **2534** | 3743 |

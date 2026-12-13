@@ -1,6 +1,6 @@
 ## Delegated to attended competition ratio each year (Poland)
 
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### 2026

@@ -1,7 +1,7 @@
 ## Most solves per year
 
 *Note: Only the 25 competitors with the most solves are listed for each year.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### 2026
@@ -29,8 +29,8 @@
 | **1459** | 1497 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) |
 | **1439** | 1577 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) |
 | **1415** | 1484 | [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) |
+| **1357** | 1366 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | **1345** | 1377 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) |
-| **1305** | 1314 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | **1302** | 1330 | [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) |
 | **1293** | 1346 | [Szymon Gabara](https://www.worldcubeassociation.org/persons/2023GABA01) |
 

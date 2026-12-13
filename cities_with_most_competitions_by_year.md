@@ -1,7 +1,7 @@
 ## Cities with the most competitions each year
 
 *Note: Only the 20 cities with the most competitions are listed for each year.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### 2026
@@ -9,7 +9,7 @@
 | Competitions | City |
 | ---: | :--- |
 | 14 | Warszawa |
-| 12 | Gdańsk |
+| 13 | Gdańsk |
 | 8 | Lublin |
 | 7 | Poznań |
 | 4 | Brzeziny |

@@ -1,6 +1,6 @@
 All statistics are computed only for competitors from Poland/Polish competitions.
 
-[Results](#results) (29) · [Records](#records) (12) · [Podiums & medals](#podiums) (21) · [Milestones](#milestones) (8) · [Competing](#competing) (25) · [Travel](#travel) (9) · [Delegating](#delegating) (25) · [Organizing](#organizing) (8) · [Competitions](#competitions) (17)
+[Results](#results) (29) · [Records](#records) (12) · [Podiums & medals](#podiums) (22) · [Milestones](#milestones) (8) · [Competing](#competing) (25) · [Travel](#travel) (9) · [Delegating](#delegating) (25) · [Organizing](#organizing) (8) · [Competitions](#competitions) (17)
 
 ## Results {#results}
 
@@ -58,6 +58,7 @@ All statistics are computed only for competitors from Poland/Polish competitions
 - [Best result not providing a podium](best_result_off_podium)
 - [Complete competition winners](complete_competition_winners)
 - [Highest percentage of competitions with at least one medal](highest_percentage_of_competitions_with_medal)
+- [Longest streak of Polish Championship podiums](longest_streak_of_polish_championship_podiums)
 - [Longest streak of podiums](longest_streak_of_podiums)
 - [Medals to competitions ratio](medals_competitions_ratio)
 - [Most 4th places](most_4th_places)

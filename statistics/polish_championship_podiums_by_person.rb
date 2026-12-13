@@ -18,17 +18,22 @@ class PolishChampionshipPodiumsByPerson < Statistic
       FROM (
         SELECT
           person_id,
-          SUM(IF(global_pos = 1, 1, 0)) gold_medals,
-          SUM(IF(global_pos = 2, 1, 0)) silver_medals,
-          SUM(IF(global_pos = 3, 1, 0)) bronze_medals
-        FROM results result
-        JOIN competitions competition ON competition.id = competition_id
-        JOIN championships ON championships.competition_id = result.competition_id
-        WHERE 1
-          AND round_type_id IN ('c', 'f')
-          AND best > 0
-          AND result.country_id = 'Poland'
-          AND championship_type = 'PL'
+          SUM(IF(polish_pos = 1, 1, 0)) gold_medals,
+          SUM(IF(polish_pos = 2, 1, 0)) silver_medals,
+          SUM(IF(polish_pos = 3, 1, 0)) bronze_medals
+        FROM (
+          -- Place among Polish citizens only, as for the championship title; ties share a place.
+          SELECT
+            person_id,
+            RANK() OVER (PARTITION BY result.competition_id, event_id ORDER BY global_pos) polish_pos
+          FROM results result
+          JOIN championships ON championships.competition_id = result.competition_id
+          WHERE 1
+            AND round_type_id IN ('c', 'f')
+            AND best > 0
+            AND result.country_id = 'Poland'
+            AND championship_type = 'PL'
+        ) AS polish_results
         GROUP BY person_id
       ) AS medals_by_country
       JOIN persons person ON person.wca_id = person_id AND sub_id = 1

@@ -22,7 +22,7 @@
 | [Mikołaj Dorosiński](https://www.worldcubeassociation.org/persons/2016DORO01) | 53.95 | 12.91 | 4.18 |
 | [Bartosz Brudnicki](https://www.worldcubeassociation.org/persons/2023BRUD01) | 52.38 | 12.32 | 4.25 |
 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | 28.40 | 6.64 | 4.28 |
-| [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) | 43.72 | 10.05 | 4.35 |
+| [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) | 43.58 | 10.05 | 4.34 |
 | [Jędrzej Topolski](https://www.worldcubeassociation.org/persons/2024TOPO01) | 40.98 | 9.29 | 4.41 |
 | [Adam Joachimiak](https://www.worldcubeassociation.org/persons/2026JOAC01) | 1:19.07 | 17.85 | 4.43 |
 

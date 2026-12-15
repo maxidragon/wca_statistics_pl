@@ -1,7 +1,7 @@
 ## Most % of competitions attended in the same voivodeship as the first competition of the competitor
 
 *Note: Counts how many Polish competitions a person attended in the same voivodeship where they had their first Polish competition. The ratio is computed against all competitions attended, including those abroad.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 | Person | First Competition | Voivodeship | Comps in Voivodeship | Total Comps | Ratio |
 | :--- | :--- | :--- | ---: | ---: | ---: |
@@ -27,19 +27,19 @@
 | [Sebastian Fornal](https://www.worldcubeassociation.org/persons/2022FORN02) | [Cube4fun in Świdnik 2022](https://www.worldcubeassociation.org/competitions/Cube4funinSwidnik2022) | Lubelskie | 14 | 14 | 100.0% |
 | [Jakub Bukowski](https://www.worldcubeassociation.org/persons/2017BUKO02) | [GLS Cup I 2017](https://www.worldcubeassociation.org/competitions/GLSCupI2017) | Pomorskie | 13 | 13 | 100.0% |
 | [Jonasz Chełmikowski](https://www.worldcubeassociation.org/persons/2025CHEL02) | [Gdańska Liga Speedcubingu III 2025](https://www.worldcubeassociation.org/competitions/GLSIII2025) | Pomorskie | 13 | 13 | 100.0% |
+| [Karol Szczeciński](https://www.worldcubeassociation.org/persons/2024SZCZ04) | [Cube Factory Rogów 2024](https://www.worldcubeassociation.org/competitions/CubeFactoryRogow2024) | Łódzkie | 13 | 13 | 100.0% |
 | [Piotr Nieczypor](https://www.worldcubeassociation.org/persons/2024NIEC01) | [Cube4fun Lublin on WEII 2024](https://www.worldcubeassociation.org/competitions/Cube4funLublinonWEII2024) | Lubelskie | 13 | 13 | 100.0% |
 | [Rafał Krawczyk](https://www.worldcubeassociation.org/persons/2019KRAW01) | [LLS II 2019](https://www.worldcubeassociation.org/competitions/LLSII2019) | Lubelskie | 13 | 13 | 100.0% |
 | [Jakub Brzeziński](https://www.worldcubeassociation.org/persons/2018BRZE01) | [LLS II 2018](https://www.worldcubeassociation.org/competitions/LLSII2018) | Lubelskie | 12 | 12 | 100.0% |
-| [Karol Szczeciński](https://www.worldcubeassociation.org/persons/2024SZCZ04) | [Cube Factory Rogów 2024](https://www.worldcubeassociation.org/competitions/CubeFactoryRogow2024) | Łódzkie | 12 | 12 | 100.0% |
 | [Wojciech Szymański](https://www.worldcubeassociation.org/persons/2022SZYM05) | [Gdańsk Open 2022](https://www.worldcubeassociation.org/competitions/GdanskOpen2022) | Pomorskie | 12 | 12 | 100.0% |
 | [Aniela Konopacka](https://www.worldcubeassociation.org/persons/2023KONO01) | [GLS II 2023](https://www.worldcubeassociation.org/competitions/GLSII2023) | Pomorskie | 11 | 11 | 100.0% |
 | [Antoni Kłos](https://www.worldcubeassociation.org/persons/2021KLOS01) | [September Speedcubing Tour Rzeszów 2021](https://www.worldcubeassociation.org/competitions/SSTRzeszow2021) | Podkarpackie | 11 | 11 | 100.0% |
 | [Grzegorz Łucki](https://www.worldcubeassociation.org/persons/2014UCKI01) | [Polish Open 2014](https://www.worldcubeassociation.org/competitions/PolishOpen2014) | Pomorskie | 11 | 11 | 100.0% |
+| [Ignacy Szczeciński](https://www.worldcubeassociation.org/persons/2024SZCZ03) | [Cube Factory Rogów 2024](https://www.worldcubeassociation.org/competitions/CubeFactoryRogow2024) | Łódzkie | 11 | 11 | 100.0% |
 | [Jakub Pawlak](https://www.worldcubeassociation.org/persons/2017PAWL02) | [GLS Cup V 2017](https://www.worldcubeassociation.org/competitions/GLSCupV2017) | Pomorskie | 11 | 11 | 100.0% |
 | [Julia Dąbrowska](https://www.worldcubeassociation.org/persons/2008ZYGO01) | [Gdansk Open 2008](https://www.worldcubeassociation.org/competitions/GdanskOpen2008) | Pomorskie | 11 | 11 | 100.0% |
 | [Szymon Glura](https://www.worldcubeassociation.org/persons/2017GLUR01) | [GLS Cup I 2017](https://www.worldcubeassociation.org/competitions/GLSCupI2017) | Pomorskie | 11 | 11 | 100.0% |
 | [Tymon Czerwiec](https://www.worldcubeassociation.org/persons/2024CZER02) | [Gdańska Liga Speedcubingu Final 2024](https://www.worldcubeassociation.org/competitions/GdanskaLigaSpeedcubinguFinal2024) | Pomorskie | 11 | 11 | 100.0% |
-| [Ignacy Szczeciński](https://www.worldcubeassociation.org/persons/2024SZCZ03) | [Cube Factory Rogów 2024](https://www.worldcubeassociation.org/competitions/CubeFactoryRogow2024) | Łódzkie | 10 | 10 | 100.0% |
 | [Jakub Dybek](https://www.worldcubeassociation.org/persons/2025DYBE01) | [Gdańska Liga Speedcubingu IV 2025](https://www.worldcubeassociation.org/competitions/GLSIV2025) | Pomorskie | 10 | 10 | 100.0% |
 | [Jakub Kamiński](https://www.worldcubeassociation.org/persons/2025KAMI01) | [Cube Factory League Jeżów 2025](https://www.worldcubeassociation.org/competitions/CubeFactoryLeagueJezow2025) | Łódzkie | 10 | 10 | 100.0% |
 | [Jan Guzek](https://www.worldcubeassociation.org/persons/2025GUZE01) | [Cube Factory League Rogów 2025](https://www.worldcubeassociation.org/competitions/CubeFactoryLeagueRogow2025) | Łódzkie | 10 | 10 | 100.0% |
@@ -60,6 +60,7 @@
 | [Ignacy Bukowski](https://www.worldcubeassociation.org/persons/2017BUKO01) | [GLS Cup I 2017](https://www.worldcubeassociation.org/competitions/GLSCupI2017) | Pomorskie | 9 | 9 | 100.0% |
 | [Jakub Naja](https://www.worldcubeassociation.org/persons/2018NAJA01) | [LLS II 2018](https://www.worldcubeassociation.org/competitions/LLSII2018) | Lubelskie | 9 | 9 | 100.0% |
 | [Julian Schier](https://www.worldcubeassociation.org/persons/2023SCHI21) | [Cube4fun Cubers Eve Tarnowskie Góry 2023](https://www.worldcubeassociation.org/competitions/Cube4funCubersEve2023) | Śląskie | 9 | 9 | 100.0% |
+| [Mateusz Szczeciński](https://www.worldcubeassociation.org/persons/2025SZCZ05) | [Cube Factory League Brzeziny Spring 2025](https://www.worldcubeassociation.org/competitions/CFLBrzezinySpring2025) | Łódzkie | 9 | 9 | 100.0% |
 | [Michał Korzeniowski](https://www.worldcubeassociation.org/persons/2023KORZ02) | [GLS V 2023](https://www.worldcubeassociation.org/competitions/GLSV2023) | Pomorskie | 9 | 9 | 100.0% |
 | [Samuel Czerwionka](https://www.worldcubeassociation.org/persons/2023CZER03) | [GLS III 2023](https://www.worldcubeassociation.org/competitions/GLSIII2023) | Pomorskie | 9 | 9 | 100.0% |
 | [Szymon Śliwiński](https://www.worldcubeassociation.org/persons/2013LIWI02) | [SLS Swierklany 2013](https://www.worldcubeassociation.org/competitions/SLSSwierklany2013) | Śląskie | 9 | 9 | 100.0% |
@@ -78,7 +79,6 @@
 | [Krzysztof Kiczela](https://www.worldcubeassociation.org/persons/2014KICZ01) | [GLS Winter 2014](https://www.worldcubeassociation.org/competitions/GLSWinter2014) | Pomorskie | 8 | 8 | 100.0% |
 | [Laura Kowalska](https://www.worldcubeassociation.org/persons/2015KOWA03) | [Polish Championship 2015](https://www.worldcubeassociation.org/competitions/PolishChampionship2015) | Pomorskie | 8 | 8 | 100.0% |
 | [Leon Białkowski](https://www.worldcubeassociation.org/persons/2022BIAL02) | [Gdańsk Open 2022](https://www.worldcubeassociation.org/competitions/GdanskOpen2022) | Pomorskie | 8 | 8 | 100.0% |
-| [Mateusz Szczeciński](https://www.worldcubeassociation.org/persons/2025SZCZ05) | [Cube Factory League Brzeziny Spring 2025](https://www.worldcubeassociation.org/competitions/CFLBrzezinySpring2025) | Łódzkie | 8 | 8 | 100.0% |
 | [Mieszko Masłowski](https://www.worldcubeassociation.org/persons/2013MASO01) | [Rybnik Open 2013](https://www.worldcubeassociation.org/competitions/RybnikOpen2013) | Śląskie | 8 | 8 | 100.0% |
 | [Nikodem Frejtak](https://www.worldcubeassociation.org/persons/2014FREJ02) | [PLS Marina 2014](https://www.worldcubeassociation.org/competitions/PLSMarina2014) | Pomorskie | 8 | 8 | 100.0% |
 | [Paweł Psykała](https://www.worldcubeassociation.org/persons/2013PSYK01) | [Polish Nationals 2013](https://www.worldcubeassociation.org/competitions/PolishNationals2013) | Śląskie | 8 | 8 | 100.0% |

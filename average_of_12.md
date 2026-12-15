@@ -1,7 +1,7 @@
 ## Average of 12
 
 *Note: 12 consecutive official attempts are considered. Only people from top 200 single are taken into account.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 
 ### 3x3x3 Cube
@@ -13,7 +13,7 @@
 | 5.15 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | 5.35, 5.29, 5.59, 5.51, 4.55, 4.82, 8.83, 4.93, 5.19, 4.72, 4.56, 5.51 |
 | 5.71 | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) | 5.65, 4.75, 5.58, 6.82, 5.78, 5.70, 5.44, 7.95, 5.64, 5.84, 4.87, 5.76 |
 | 5.87 | [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) | 6.01, 6.16, 5.99, 6.03, 8.10, 5.77, 6.19, 5.25, 5.59, 5.67, 5.75, 5.53 |
-| 5.97 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 6.71, 6.02, 6.21, 5.68, 6.06, 5.51, 5.65, 6.12, 6.15, 5.84, 5.41, 6.49 |
+| 5.93 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 6.02, 6.21, 5.68, 6.06, 5.51, 5.65, 6.12, 6.15, 5.84, 5.41, 6.49, 6.08 |
 | 6.13 | [Gabriel Rejdych](https://www.worldcubeassociation.org/persons/2020REJD01) | 6.13, 6.72, DNF, 7.69, 6.25, 6.44, 5.87, 5.83, 5.18, 6.03, 5.18, 5.18 |
 | 6.32 | [Szymon Musiał](https://www.worldcubeassociation.org/persons/2018MUSI03) | 5.40, 7.27, 5.46, 4.79, 5.52, 6.31, 7.42, 7.23, 6.64, 7.10, 6.23, 6.05 |
 | 6.38 | [Krzysztof Bloch](https://www.worldcubeassociation.org/persons/2019BLOC02) | 6.69, 6.03, 6.06, 5.89, 6.10, 7.38, 6.76, 5.83, 6.59, 7.61, 4.96, 6.46 |

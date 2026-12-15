@@ -1,7 +1,7 @@
 ## Average of 5
 
 *Note: 5 consecutive official attempts are considered. Only people from top 200 single are taken into account.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 
 ### 3x3x3 Cube
@@ -98,7 +98,7 @@
 
 | Ao5 | Person | Times |
 | ---: | :--- | :--- |
-| 18.18 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 18.14, DNF, 17.22, 17.16, 19.19 |
+| 17.85 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 18.24, DNF, 17.61, 17.70, 16.25 |
 | 18.24 | [Stanisław Szyszka](https://www.worldcubeassociation.org/persons/2016SZYS02) | 17.71, 18.51, 18.49, DNF, 17.28 |
 | 19.06 | [Adrian Dębski](https://www.worldcubeassociation.org/persons/2017DEBS01) | 20.85, 17.80, 18.18, 19.90, 19.09 |
 | 19.23 | [Dominik Kobinski](https://www.worldcubeassociation.org/persons/2019KOBI01) | 17.99, 18.14, 21.55, DNF, 17.14 |

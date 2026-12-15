@@ -1,6 +1,6 @@
 ## Most completed solves
 
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 
 ### Competition
@@ -32,23 +32,23 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **22188** | 23132 |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **22293** | 23247 |
 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | **17747** | 18458 |
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | **16754** | 17189 |
-| [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **13907** | 14979 |
-| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **13587** | 14278 |
+| [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **14021** | 15104 |
+| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **13629** | 14323 |
 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | **13490** | 13977 |
-| [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | **12704** | 13413 |
+| [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | **12822** | 13542 |
 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | **11672** | 12039 |
 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | **10794** | 11386 |
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | **10461** | 11142 |
 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | **10264** | 10451 |
-| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **9941** | 11494 |
+| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **9994** | 11560 |
 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **9796** | 9968 |
 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) | **9640** | 9855 |
 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) | **9541** | 9751 |
 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | **9404** | 9742 |
-| [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | **8260** | 9002 |
+| [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | **8343** | 9092 |
 | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) | **7956** | 8230 |
 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | **7690** | 8056 |
 | [Rafał Waryszak](https://www.worldcubeassociation.org/persons/2013WARY01) | **7523** | 7663 |
@@ -57,7 +57,7 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| 2026 | **238288** | 252347 |
+| 2026 | **242864** | 257295 |
 | 2025 | **236931** | 249879 |
 | 2024 | **224448** | 235988 |
 | 2023 | **188218** | 198622 |
@@ -82,18 +82,18 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| 3x3x3 Cube | **399852** | 407760 |
-| 2x2x2 Cube | **260720** | 267868 |
-| Pyraminx | **201618** | 206951 |
-| Skewb | **143790** | 147466 |
-| 4x4x4 Cube | **136933** | 141606 |
-| 3x3x3 One-Handed | **110256** | 113802 |
-| Clock | **86672** | 100193 |
-| Megaminx | **68776** | 71515 |
+| 3x3x3 Cube | **400708** | 408630 |
+| 2x2x2 Cube | **261405** | 268573 |
+| Pyraminx | **202212** | 207556 |
+| Skewb | **144311** | 148002 |
+| 4x4x4 Cube | **137446** | 142137 |
+| 3x3x3 One-Handed | **110703** | 114257 |
+| Clock | **87085** | 100667 |
+| Megaminx | **69201** | 71962 |
 | 5x5x5 Cube | **66364** | 68698 |
 | Square-1 | **55238** | 57390 |
 | 6x6x6 Cube | **15905** | 16489 |
-| 3x3x3 Blindfolded | **14799** | 38875 |
+| 3x3x3 Blindfolded | **14921** | 39200 |
 | 7x7x7 Cube | **13476** | 14073 |
 | 3x3x3 Fewest Moves | **7192** | 9427 |
 | Magic | **4230** | 4674 |

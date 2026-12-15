@@ -1,6 +1,6 @@
 ## Longest time from first competition to organizing one
 
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 | Days | Person | First competition | First organized |
 | ---: | :--- | :--- | :--- |

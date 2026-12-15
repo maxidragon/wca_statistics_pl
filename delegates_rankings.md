@@ -1,7 +1,7 @@
 ## Delegates rankings
 
 *Note: Only current delegates (including trainees) are taken into account.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -60,9 +60,9 @@
 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | **2.98** | [Cube4fun in Gorlice 2023](https://www.worldcubeassociation.org/competitions/Cube4funinGorlice2023) | 2.79, 3.11, 3.05, 2.68, 3.39 |
 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **3.24** | [CFL Brzeziny 2026](https://www.worldcubeassociation.org/competitions/CFLBrzeziny2026) | 3.96, 2.24, 2.55, 3.22, 5.67 |
 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | **3.35** | [Żory Cubing Mansion 2024](https://www.worldcubeassociation.org/competitions/ZoryCubingMansion2024) | 3.68, 2.59, 4.67, 2.14, 3.78 |
+| [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) | **3.55** | [CFL Final Stryków 2026](https://www.worldcubeassociation.org/competitions/CFLFinalStrykow2026) | 3.46, 3.46, 3.74, 3.29, 5.50 |
 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) | **3.62** | [CFL Brzeziny 2026](https://www.worldcubeassociation.org/competitions/CFLBrzeziny2026) | 4.44, 2.51, 5.28, 3.52, 2.90 |
 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | **3.64** | [CFL Brzeziny 2025](https://www.worldcubeassociation.org/competitions/CFLBrzeziny2025) | 4.27, 1.94, 3.80, 3.04, 4.09 |
-| [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) | **3.70** | [Polish Championship 2026](https://www.worldcubeassociation.org/competitions/PolishChampionship2026) | 16.09, 2.00, 3.42, 3.32, 4.36 |
 
 ### 4x4x4 Cube - Single
 
@@ -88,7 +88,7 @@
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | **31.58** | [Cube4fun Bełżyce 2023](https://www.worldcubeassociation.org/competitions/Cube4funBelzyceMultiEvents2023) | 29.64, 30.46, 37.05, 34.65, 28.73 |
 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | **34.43** | [Polish Championship 2026](https://www.worldcubeassociation.org/competitions/PolishChampionship2026) | 42.43, 33.11, 30.74, 37.15, 33.02 |
 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **36.56** | [Chorzów Cubing Days 2025](https://www.worldcubeassociation.org/competitions/ChorzowCubingDays2025) | 37.48, 35.51, 38.79, 34.46, 36.70 |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **36.93** | [Chorzów Cubing Days 2025](https://www.worldcubeassociation.org/competitions/ChorzowCubingDays2025) | 37.38, 40.27, 37.06, 36.00, 36.36 |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **36.87** | [CFL Final Stryków 2026](https://www.worldcubeassociation.org/competitions/CFLFinalStrykow2026) | 37.46, 37.21, 32.76, 35.94, 40.18 |
 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | **39.50** | [CFL Rogów Summer 2025](https://www.worldcubeassociation.org/competitions/CFLRogowSummer2025) | 37.96, 39.50, 38.85, 44.73, 40.15 |
 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | **40.19** | [Kielce Open 2026](https://www.worldcubeassociation.org/competitions/KielceOpen2026) | 34.62, 41.86, 43.36, 47.73, 35.36 |
 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) | **45.38** | [Silesian Cubing Pawłowice 2023](https://www.worldcubeassociation.org/competitions/SilesianCubingPawlowice2023) | 46.12, 42.82, 54.94, 42.10, 47.19 |
@@ -190,8 +190,8 @@
 | :--- | ---: | :--- | :--- |
 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **15.02** | [Cube Factory 2023](https://www.worldcubeassociation.org/competitions/CubeFactory2023) | DNF, 15.02, DNF |
 | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) | **23.34** | [Brizzon Side Open III 2026](https://www.worldcubeassociation.org/competitions/BrizzonSideOpenIII2026) | 23.34, 30.73, DNF, 50.94, DNF |
-| [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | **27.00** | [CFL Koluszki 2026](https://www.worldcubeassociation.org/competitions/CFLKoluszki2026) | DNF, 27.00, DNF, DNF, DNF |
-| [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) | **36.45** | [CFL Koluszki 2026](https://www.worldcubeassociation.org/competitions/CFLKoluszki2026) | 56.65, 43.89, DNF, DNF, 36.45 |
+| [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | **26.67** | [CFL Final Stryków 2026](https://www.worldcubeassociation.org/competitions/CFLFinalStrykow2026) | DNF, 26.67, DNF, DNF, DNF |
+| [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) | **26.72** | [CFL Final Stryków 2026](https://www.worldcubeassociation.org/competitions/CFLFinalStrykow2026) | 26.72, DNF, DNF, DNF, DNF |
 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | **52.98** | [Polish Championship 2021](https://www.worldcubeassociation.org/competitions/PolishChampionship2021) | DNF, 2:03.55, 52.98 |
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | **54.92** | [Gliwice Open 2025](https://www.worldcubeassociation.org/competitions/GliwiceOpen2025) | 2:08.97, DNF, 54.92 |
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | **59.22** | [III Project Warszawa 2019](https://www.worldcubeassociation.org/competitions/IIIProjectWarszawa2019) | 59.22, 1:51.62, 1:13.50 |
@@ -302,7 +302,7 @@
 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | **59.44** | [WIW at Opole 2026](https://www.worldcubeassociation.org/competitions/WIWatOpole2026) | 57.63, 1:00.85, 58.98, 58.48, 1:05.87 |
 | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) | **1:00.26** | [CFL Koluszki 2025](https://www.worldcubeassociation.org/competitions/CubeFactoryLeagueKoluszki2025) | 1:01.33, 58.09, 58.74, 1:02.14, 1:00.72 |
 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | **1:04.18** | [Lipnica Wielka Open 2026](https://www.worldcubeassociation.org/competitions/LipnicaWielkaOpen2026) | 1:02.80, 1:12.45, 1:05.24, 1:02.65, 1:04.51 |
-| [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | **1:10.35** | [Cube Factory League Jeżów 2026](https://www.worldcubeassociation.org/competitions/CubeFactoryLeagueJezow2026) | 1:26.29, 1:12.41, 1:06.96, 1:07.74, 1:10.91 |
+| [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | **1:09.83** | [CFL Final Stryków 2026](https://www.worldcubeassociation.org/competitions/CFLFinalStrykow2026) | 1:11.90, 1:11.47, 1:06.11, 1:06.10, 1:23.18 |
 
 ### Pyraminx - Single
 

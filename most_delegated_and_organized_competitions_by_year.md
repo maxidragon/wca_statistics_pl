@@ -1,7 +1,7 @@
 ## Most delegated and organized competitions each year
 
 *Note: This statistic shows how many of the competitions delegated by each Polish delegate in a given year were also organized by them.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 
 ### 2026
@@ -12,11 +12,11 @@
 | 14 | 17 | 82.4% | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
 | 27 | 33 | 81.8% | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
 | 4 | 5 | 80.0% | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) |
-| 15 | 24 | 62.5% | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
-| 12 | 22 | 54.5% | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
+| 16 | 25 | 64.0% | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
+| 13 | 23 | 56.5% | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
 | 3 | 6 | 50.0% | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
-| 15 | 45 | 33.3% | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
-| 5 | 15 | 33.3% | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) |
+| 15 | 46 | 32.6% | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
+| 5 | 16 | 31.3% | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) |
 | 1 | 31 | 3.2% | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) |
 | 0 | 2 | 0.0% | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) |
 | 0 | 11 | 0.0% | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) |

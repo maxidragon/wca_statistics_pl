@@ -1,7 +1,7 @@
 ## Highest registration fee at Polish competitions
 
 *Note: Only competitions with a PLN base fee are included.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 
 ### 2026
@@ -9,6 +9,7 @@
 | Fee | Competition | Date |
 | ---: | :--- | :--- |
 | 160.00 PLN | [Polish Championship 2026](https://www.worldcubeassociation.org/competitions/PolishChampionship2026) | 2026-11-20 |
+| 120.00 PLN | [CFL Final Stryków 2026](https://www.worldcubeassociation.org/competitions/CFLFinalStrykow2026) | 2026-12-12 |
 | 100.00 PLN | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026) | 2026-05-01 |
 | 100.00 PLN | [All Rounders Katowice II 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceII2026) | 2026-08-15 |
 | 100.00 PLN | [All Rounders Katowice III 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceIII2026) | 2026-10-31 |
@@ -17,7 +18,6 @@
 | 95.00 PLN | [GLS Gdańsk II 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskII2026) | 2026-03-21 |
 | 95.00 PLN | [Cube Factory League Jeżów 2026](https://www.worldcubeassociation.org/competitions/CubeFactoryLeagueJezow2026) | 2026-04-18 |
 | 95.00 PLN | [GLS Gdańsk III 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskIII2026) | 2026-04-25 |
-| 95.00 PLN | [GLS Gdańsk IV 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskIV2026) | 2026-05-16 |
 
 ### 2025
 

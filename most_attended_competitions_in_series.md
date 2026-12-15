@@ -1,7 +1,7 @@
 ## Most attended competitions in a series
 
 *Note: Only Polish competitions with posted results are included. Up to the top 20 positions are listed for each series, so ties may add more rows.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 
 ### BrizZon
@@ -208,32 +208,30 @@ _Total competitions: 16_
 | 15 | [Piotr Gabara](https://www.worldcubeassociation.org/persons/2024GABA02) | 7 |
 
 ### Cube Factory League
-_Total competitions: 25_
+_Total competitions: 26_
 
 | Position | Person | Competitions |
 | ---: | :--- | ---: |
-| 1 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 25 |
-| 1 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | 25 |
-| 3 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) | 24 |
-| 4 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 22 |
-| 5 | [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) | 17 |
-| 6 | [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) | 16 |
-| 6 | [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) | 16 |
-| 6 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 16 |
-| 6 | [Szymon Gabara](https://www.worldcubeassociation.org/persons/2023GABA01) | 16 |
-| 10 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 15 |
-| 10 | [Arkadiusz Żynel](https://www.worldcubeassociation.org/persons/2018ZYNE01) | 15 |
-| 10 | [Bartosz Dąbrowski](https://www.worldcubeassociation.org/persons/2023DABR07) | 15 |
-| 10 | [Jakub Majchrzak](https://www.worldcubeassociation.org/persons/2021MAJC01) | 15 |
-| 10 | [Julia Dąbrowska](https://www.worldcubeassociation.org/persons/2024DABR01) | 15 |
-| 10 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 15 |
-| 10 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 15 |
-| 10 | [Piotr Gabara](https://www.worldcubeassociation.org/persons/2024GABA02) | 15 |
-| 18 | [Adam Dojtrowski](https://www.worldcubeassociation.org/persons/2023DOJT02) | 14 |
-| 18 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 14 |
-| 18 | [Marek Dojtrowski](https://www.worldcubeassociation.org/persons/2023DOJT01) | 14 |
-| 18 | [Mateusz Gąsiorkiewicz](https://www.worldcubeassociation.org/persons/2016GASI04) | 14 |
-| 18 | [Tomasz Szubert](https://www.worldcubeassociation.org/persons/2022SZUB02) | 14 |
+| 1 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 26 |
+| 1 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | 26 |
+| 3 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) | 25 |
+| 4 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 23 |
+| 5 | [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) | 18 |
+| 6 | [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) | 17 |
+| 6 | [Szymon Gabara](https://www.worldcubeassociation.org/persons/2023GABA01) | 17 |
+| 8 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 16 |
+| 8 | [Arkadiusz Żynel](https://www.worldcubeassociation.org/persons/2018ZYNE01) | 16 |
+| 8 | [Bartosz Dąbrowski](https://www.worldcubeassociation.org/persons/2023DABR07) | 16 |
+| 8 | [Jakub Majchrzak](https://www.worldcubeassociation.org/persons/2021MAJC01) | 16 |
+| 8 | [Julia Dąbrowska](https://www.worldcubeassociation.org/persons/2024DABR01) | 16 |
+| 8 | [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) | 16 |
+| 8 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 16 |
+| 8 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 16 |
+| 8 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 16 |
+| 8 | [Piotr Gabara](https://www.worldcubeassociation.org/persons/2024GABA02) | 16 |
+| 18 | [Adam Dojtrowski](https://www.worldcubeassociation.org/persons/2023DOJT02) | 15 |
+| 18 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 15 |
+| 18 | [Marek Dojtrowski](https://www.worldcubeassociation.org/persons/2023DOJT01) | 15 |
 
 ### Szansa Cubing Open
 _Total competitions: 6_

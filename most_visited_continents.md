@@ -1,6 +1,6 @@
 ## Most visited continents
 
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 | Continents | Person |
 | ---: | :--- |

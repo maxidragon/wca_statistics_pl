@@ -1,17 +1,17 @@
 ## Highest average percentage of available attempts used
 
 *Note: For every competition, the available attempts are the sum of the expected solve counts of all its rounds, no matter which events the competitor signed up for. The used attempts are the ones they actually started (DNFs count, DNSs and attempts lost to a cutoff do not). The percentage is the average of those per-competition ratios, while the attempt counts are totals. Competitions abroad are included. Only Polish competitors with at least 20 competitions are included.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 | % | Person | Attempted | Available | Competitions |
 | ---: | :--- | ---: | ---: | ---: |
 | 92.54% | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) | 9751 | 10717 | 100 |
 | 91.14% | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 7764 | 8612 | 87 |
-| 89.39% | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 7375 | 8479 | 97 |
+| 89.43% | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 7502 | 8614 | 98 |
 | 86.62% | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | 4624 | 5393 | 53 |
 | 84.10% | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 6192 | 7673 | 91 |
+| 83.63% | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) | 4815 | 5967 | 58 |
 | 83.52% | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | 11386 | 13981 | 145 |
-| 83.35% | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) | 4680 | 5832 | 57 |
 | 82.94% | [Szymon Ciepiela](https://www.worldcubeassociation.org/persons/2022CIEP01) | 6339 | 7765 | 85 |
 | 82.25% | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 18458 | 23144 | 232 |
 | 81.55% | [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) | 5601 | 6825 | 71 |
@@ -22,24 +22,24 @@
 | 77.28% | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 9742 | 13205 | 143 |
 | 76.78% | [Filip Śliwa](https://www.worldcubeassociation.org/persons/2022SLIW01) | 4338 | 5762 | 57 |
 | 76.17% | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) | 7866 | 10552 | 114 |
-| 75.75% | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 13413 | 18413 | 206 |
-| 75.65% | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 14979 | 20794 | 235 |
-| 75.61% | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 6474 | 8842 | 94 |
-| 74.99% | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 23132 | 33126 | 425 |
+| 75.85% | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 13542 | 18548 | 207 |
+| 75.72% | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 15104 | 20929 | 236 |
+| 75.71% | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 6589 | 8977 | 95 |
+| 75.01% | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 23247 | 33261 | 426 |
 | 74.94% | [Ryszard Kędziora](https://www.worldcubeassociation.org/persons/2022KEDZ01) | 2926 | 3963 | 47 |
 | 74.62% | [Gabriel Rejdych](https://www.worldcubeassociation.org/persons/2020REJD01) | 6372 | 8907 | 95 |
 | 74.61% | [Maciej Czapiewski](https://www.worldcubeassociation.org/persons/2014CZAP01) | 4262 | 6151 | 62 |
 | 74.22% | [Antoni Polityło](https://www.worldcubeassociation.org/persons/2023POLI06) | 1245 | 1680 | 20 |
+| 74.12% | [Jakub Majchrzak](https://www.worldcubeassociation.org/persons/2021MAJC01) | 4280 | 6006 | 61 |
 | 73.96% | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) | 8230 | 11643 | 112 |
-| 73.88% | [Jakub Majchrzak](https://www.worldcubeassociation.org/persons/2021MAJC01) | 4160 | 5871 | 60 |
 | 73.51% | [Kacper Jędrzejuk](https://www.worldcubeassociation.org/persons/2019JEDR01) | 1017 | 1656 | 27 |
 | 73.47% | [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) | 6143 | 8964 | 108 |
 | 73.14% | [Mateusz Szulik](https://www.worldcubeassociation.org/persons/2017SZUL01) | 4898 | 6895 | 70 |
 | 72.52% | [Tomasz Cepil](https://www.worldcubeassociation.org/persons/2018CEPI01) | 4045 | 5941 | 64 |
 | 72.41% | [Jan Jędrzej Kasprzak](https://www.worldcubeassociation.org/persons/2022KASP03) | 2321 | 3379 | 36 |
+| 72.33% | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 6317 | 8980 | 92 |
 | 72.24% | [Michał Rzewuski](https://www.worldcubeassociation.org/persons/2014RZEW01) | 5959 | 8799 | 90 |
 | 72.24% | [Mateusz Wasil](https://www.worldcubeassociation.org/persons/2018WASI02) | 3181 | 4497 | 48 |
-| 72.22% | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 6206 | 8845 | 91 |
 | 71.80% | [Aleksander Sołonczak](https://www.worldcubeassociation.org/persons/2022SOLO01) | 6897 | 9720 | 95 |
 | 71.75% | [Emi Wójcik](https://www.worldcubeassociation.org/persons/2016WOJC04) | 5548 | 8068 | 91 |
 | 71.43% | [Marcin Wawiórko](https://www.worldcubeassociation.org/persons/2023WAWI01) | 2339 | 3430 | 46 |
@@ -48,7 +48,7 @@
 | 70.83% | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | 8056 | 11909 | 124 |
 | 70.64% | [Oliwier Tkaczyk](https://www.worldcubeassociation.org/persons/2017TKAC04) | 4215 | 6264 | 65 |
 | 70.61% | [Adam Chodyniecki](https://www.worldcubeassociation.org/persons/2017CHOD02) | 7442 | 11142 | 116 |
-| 70.21% | [Paweł Urbański](https://www.worldcubeassociation.org/persons/2022URBA02) | 3631 | 5379 | 55 |
+| 70.57% | [Paweł Urbański](https://www.worldcubeassociation.org/persons/2022URBA02) | 3753 | 5514 | 56 |
 | 69.55% | [Bruno Fromm](https://www.worldcubeassociation.org/persons/2023FROM01) | 1146 | 1685 | 20 |
 | 69.42% | [Karol Piskorek](https://www.worldcubeassociation.org/persons/2021PISK01) | 2930 | 4551 | 54 |
 | 69.16% | [Ignacy Malinowski](https://www.worldcubeassociation.org/persons/2021MALI02) | 5859 | 8695 | 85 |

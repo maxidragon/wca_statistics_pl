@@ -1,7 +1,7 @@
 ## Average size of competitions delegated
 
 *Note: Size is the number of competitors with at least one result. Every competition counts for each of its delegates, alone or in a team. Competitions abroad are included. Only Polish delegates with at least 3 competitions are listed.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 | Average competitors | Person | Competitions |
 | ---: | :--- | ---: |
@@ -18,8 +18,8 @@
 | 90.25 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | 4 |
 | 86.21 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) | 33 |
 | 85.83 | [Owidiusz Pryk](https://www.worldcubeassociation.org/persons/2008PRYK01) | 6 |
-| 85.60 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 217 |
-| 84.75 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 145 |
+| 85.68 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 218 |
+| 84.88 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 146 |
 | 84.33 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 21 |
 | 83.33 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | 3 |
 | 82.33 | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) | 73 |
@@ -28,8 +28,8 @@
 | 80.32 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | 60 |
 | 80.14 | [Radosław Drozdowicz](https://www.worldcubeassociation.org/persons/2012DROZ02) | 29 |
 | 79.86 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 7 |
-| 76.92 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 49 |
-| 76.68 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 37 |
+| 77.46 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 50 |
+| 77.39 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 38 |
 | 54.35 | [Zbigniew Zborowski](https://www.worldcubeassociation.org/persons/2003ZBOR02) | 17 |
 | 52.21 | [Adam Joks](https://www.worldcubeassociation.org/persons/2005JOKS01) | 14 |
 | 48.00 | [Stefan Łapicki](https://www.worldcubeassociation.org/persons/2006LAPI01) | 8 |

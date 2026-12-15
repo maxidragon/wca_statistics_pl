@@ -1,6 +1,6 @@
 ## Most competitions abroad
 
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 | Competitions | Person |
 | ---: | :--- |
@@ -18,8 +18,8 @@
 | 26 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 24 | [Bart Sekulski](https://www.worldcubeassociation.org/persons/2013SEKU01) |
 | 24 | [Arkadiusz Abramowski](https://www.worldcubeassociation.org/persons/2014ABRA01) |
+| 22 | [Szymon Plesniak](https://www.worldcubeassociation.org/persons/2024PLES01) |
 | 21 | [Adam Chodyniecki](https://www.worldcubeassociation.org/persons/2017CHOD02) |
-| 21 | [Szymon Plesniak](https://www.worldcubeassociation.org/persons/2024PLES01) |
 | 20 | [Moli Spirydowicz](https://www.worldcubeassociation.org/persons/2020SPIR01) |
 | 20 | [Marcin Karczmarz](https://www.worldcubeassociation.org/persons/2023KARC01) |
 | 19 | [Wiktor Zegadło](https://www.worldcubeassociation.org/persons/2017ZEGA01) |

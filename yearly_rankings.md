@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -12,11 +12,11 @@
 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **3.56** | [Głuszyca Open 2026](https://www.worldcubeassociation.org/competitions/GluszycaOpen2026) | 3.56, 5.86, 4.52, 5.61, 3.99 |
 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | **3.87** | [GLS Big Cubes Gdańsk 2026](https://www.worldcubeassociation.org/competitions/GLSBigCubesGdansk2026) | 5.86, 5.77, 4.92, 3.87, 5.19 |
 | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) | **4.18** | [Żory Open 2026](https://www.worldcubeassociation.org/competitions/ZoryOpen2026) | 6.52, 6.93, 6.30, 5.81, 4.18 |
+| [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | **4.45** | [CFL Final Stryków 2026](https://www.worldcubeassociation.org/competitions/CFLFinalStrykow2026) | 8.76, 4.45, 6.84, 6.47, 8.60 |
 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | **4.46** | [Puck Open 2026](https://www.worldcubeassociation.org/competitions/PuckOpen2026) | 9.85, 4.46, 10.99, 10.16, 7.80 |
 | [Wiktor Gugulski](https://www.worldcubeassociation.org/persons/2023GUGU01) | **4.49** | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026) | 8.96, 8.26, 7.74, 4.49, 9.99 |
 | [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) | **4.56** | [Cube Factory League Zgierz 2026](https://www.worldcubeassociation.org/competitions/CubeFactoryLeagueZgierz2026) | 6.10, 5.33, 4.56, 7.36, 7.29 |
 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | **4.63** | [C4F Nowa Sarzyna Summer 2026](https://www.worldcubeassociation.org/competitions/Cube4funNowaSarzynaSummer2026) | 4.63, 7.26, 6.48, 6.17, 7.34 |
-| [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | **4.69** | [Żmigród Open 2026](https://www.worldcubeassociation.org/competitions/ZmigrodOpen2026) | 4.69, 6.54, 6.62, 6.59, 8.39 |
 | [Gabriel Rejdych](https://www.worldcubeassociation.org/persons/2020REJD01) | **4.90** | [Chorzów Cubing Days 2026](https://www.worldcubeassociation.org/competitions/ChorzowCubingDays2026) | 6.43, 6.54, 7.66, 8.40, 4.90 |
 
 ### 3x3x3 Cube - Average
@@ -38,15 +38,15 @@
 
 | Person | Result | Competition | Details |
 | :--- | ---: | :--- | :--- |
+| [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | **0.44** | [CFL Final Stryków 2026](https://www.worldcubeassociation.org/competitions/CFLFinalStrykow2026) | 2.77, 1.77, 1.26, 0.44, 0.96 |
 | [Szymon Brągiel](https://www.worldcubeassociation.org/persons/2022BRAG03) | **0.45** | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026) | 3.81, 2.35, 0.45, 0.86, 5.01 |
 | [Igor Gładysz](https://www.worldcubeassociation.org/persons/2022GLAD01) | **0.51** | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026) | 1.43, 0.94, 0.51, 0.81, 2.05 |
 | [Aleksander Sołonczak](https://www.worldcubeassociation.org/persons/2022SOLO01) | **0.58** | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026) | DNF, 2.48, 0.58, 2.73, 3.91 |
-| [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | **0.59** | [GLS Gdańsk VI 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskVI2026) | 0.59, 1.40, 1.18, 0.98, DNF |
+| [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) | **0.60** | [CFL Final Stryków 2026](https://www.worldcubeassociation.org/competitions/CFLFinalStrykow2026) | 1.29, 1.55, 1.63, 0.60, 1.12 |
 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | **0.64** | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026) | 2.14, 1.50, 0.64, 2.01, 1.71 |
 | [Igor Łabędź](https://www.worldcubeassociation.org/persons/2021LABE01) | **0.65** | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026) | 1.28, 1.42, 0.65, 3.04, 1.28 |
 | [Tymon Martyński](https://www.worldcubeassociation.org/persons/2022MART79) | **0.66** | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026) | 2.04, 2.23, 0.66, 1.40, 2.35 |
 | [Stanisław Ożyński](https://www.worldcubeassociation.org/persons/2022OZYN01) | **0.68** | [Cube Factory Aleksandrów 2026](https://www.worldcubeassociation.org/competitions/CubeFactoryAleksandrow2026) | DNF, 9.08, 2.93, 2.10, 0.68 |
-| [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) | **0.72** | [CFL Brzeziny 2026](https://www.worldcubeassociation.org/competitions/CFLBrzeziny2026) | 2.28, 0.72, 1.64, 1.60, 1.33 |
 | [Bartosz Łebkowski](https://www.worldcubeassociation.org/persons/2021LEBK01) | **0.73** | [Cube Factory Aleksandrów 2026](https://www.worldcubeassociation.org/competitions/CubeFactoryAleksandrow2026) | 0.73, 2.37, 1.76, 2.61, 3.85 |
 
 ### 2x2x2 Cube - Average
@@ -61,8 +61,8 @@
 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | **1.13** | [Warm Up Niepołomice 2026](https://www.worldcubeassociation.org/competitions/WarmUpNiepolomice2026) | 0.65, 0.95, 1.40, 1.10, 1.34 |
 | [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) | **1.24** | [Gdańsk Cubing Day 2026](https://www.worldcubeassociation.org/competitions/GdanskCubingDay2026) | 1.06, 1.46, 1.05, 3.52, 1.20 |
 | [Szymon Ciepiela](https://www.worldcubeassociation.org/persons/2022CIEP01) | **1.27** | [Pilzno Cubing Holiday 2026](https://www.worldcubeassociation.org/competitions/PilznoCubingHoliday2026) | 1.33, 1.25, 0.85, 2.70, 1.22 |
+| [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) | **1.27** | [CFL Final Stryków 2026](https://www.worldcubeassociation.org/competitions/CFLFinalStrykow2026) | 1.30, 1.40, 2.29, 1.09, 1.11 |
 | [Igor Łabędź](https://www.worldcubeassociation.org/persons/2021LABE01) | **1.33** | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026) | 1.28, 1.42, 0.65, 3.04, 1.28 |
-| [Bartosz Łebkowski](https://www.worldcubeassociation.org/persons/2021LEBK01) | **1.36** | [Polish Championship 2026](https://www.worldcubeassociation.org/competitions/PolishChampionship2026) | 1.00, 1.12, 1.82, 2.79, 1.14 |
 
 ### 4x4x4 Cube - Single
 
@@ -193,7 +193,7 @@
 | [Marcin Chmielewski](https://www.worldcubeassociation.org/persons/2023CHMI01) | **15.75** | [CFL Koluszki 2026](https://www.worldcubeassociation.org/competitions/CFLKoluszki2026) | DNF, 15.75, DNF, DNF, DNF |
 | [Tomasz Cepil](https://www.worldcubeassociation.org/persons/2018CEPI01) | **15.85** | [All Rounders Katowice II 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceII2026) | 19.42, DNF, 15.85, DNF, DNF |
 | [Adrian Dębski](https://www.worldcubeassociation.org/persons/2017DEBS01) | **16.11** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 21.18, DNF, 21.98, 20.18, 16.11 |
-| [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) | **16.73** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | DNF, 16.73, DNF, DNF, 21.14 |
+| [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) | **16.48** | [CFL Final Stryków 2026](https://www.worldcubeassociation.org/competitions/CFLFinalStrykow2026) | 16.48, 29.40, 23.64, DNF, 26.08 |
 | [Dominik Kobinski](https://www.worldcubeassociation.org/persons/2019KOBI01) | **16.97** | [Poznań Mental Breakdown 2026](https://www.worldcubeassociation.org/competitions/PoznanMentalBreakdown2026) | 20.56, DNF, DNF, 20.74, 16.97 |
 | [Igor Szyszkowski](https://www.worldcubeassociation.org/persons/2025SZYS01) | **17.44** | [All Rounders Katowice II 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceII2026) | DNF, 19.81, 17.44, DNF, DNF |
 | [Mikołaj Morawski](https://www.worldcubeassociation.org/persons/2021MORA01) | **17.56** | [BrizZon Side Open 2026](https://www.worldcubeassociation.org/competitions/BrizZonSideOpen2026) | 17.56, DNF, DNF, 26.63, DNF |
@@ -252,12 +252,12 @@
 | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) | **6.32** | [Pilzno Cubing Holiday 2026](https://www.worldcubeassociation.org/competitions/PilznoCubingHoliday2026) | 9.58, 8.03, 9.17, 6.32, 9.71 |
 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | **6.70** | [Silesian Minx Fest 2026](https://www.worldcubeassociation.org/competitions/SilesianMinxFest2026) | DNF, 14.00, 16.44, 14.97, 6.70 |
 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) | **7.05** | [All Rounders Katowice III 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceIII2026) | 8.55, 12.62, 10.45, 7.05, 9.36 |
+| [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | **7.32** | [CFL Final Stryków 2026](https://www.worldcubeassociation.org/competitions/CFLFinalStrykow2026) | 11.14, 7.32, 14.20, 13.30, 9.82 |
 | [Nikodem Buda](https://www.worldcubeassociation.org/persons/2022BUDA01) | **7.54** | [Cube4fun Lublin Summer 2026](https://www.worldcubeassociation.org/competitions/Cube4funLublinSummer2026) | 16.34, 14.59, 13.10, 13.84, 7.54 |
 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | **7.71** | [Cube4fun in Bełchatów 2026](https://www.worldcubeassociation.org/competitions/Cube4funinBelchatow2026) | 10.43, 12.92, 10.29, 12.62, 7.71 |
 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | **8.18** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) | 13.42, 14.25, 12.56, 14.23, 8.18 |
 | [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) | **8.25** | [Mielec Cubing Days 2026](https://www.worldcubeassociation.org/competitions/MielecCubingDays2026) | 8.25, 9.96, 9.71, 14.78, 11.33 |
 | [Ryszard Kędziora](https://www.worldcubeassociation.org/persons/2022KEDZ01) | **8.31** | [Dragon Cubing XII 2026](https://www.worldcubeassociation.org/competitions/DragonCubingXII2026) | 16.38, 8.31, 11.20, 20.69, 14.25 |
-| [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | **8.48** | [Cube4fun Tylmanowa Winter 2026](https://www.worldcubeassociation.org/competitions/Cube4funTylmanowaWinter2026) | 8.48, 9.34, 10.59, 9.54, 14.48 |
 
 ### 3x3x3 One-Handed - Average
 
@@ -285,7 +285,7 @@
 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) | **27.93** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 39.01, 30.36, 27.93, 32.48, 29.85 |
 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | **28.22** | [GLS Gdańsk III 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskIII2026) | 34.67, 37.21, 28.22, 42.05, 38.66 |
 | [Ernest Seroczyński](https://www.worldcubeassociation.org/persons/2015SERO02) | **30.66** | [Olsztyn Spring Open 2026](https://www.worldcubeassociation.org/competitions/OlsztynSpringOpen2026) | 38.48, 30.66, 41.49, 36.85, 35.82 |
-| [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | **31.73** | [Polish Championship 2026](https://www.worldcubeassociation.org/competitions/PolishChampionship2026) | 43.52, 40.37, 38.45, 31.73, 39.48 |
+| [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | **30.99** | [CFL Final Stryków 2026](https://www.worldcubeassociation.org/competitions/CFLFinalStrykow2026) | 30.99, 36.49, 38.32, 35.90, 38.83 |
 | [Marcel Borkowski](https://www.worldcubeassociation.org/persons/2023BORK01) | **31.96** | [Edinburgh Megaminx Day 2026](https://www.worldcubeassociation.org/competitions/EdinburghMegaminxDay2026) | 38.69, DNF, 31.96, 38.62, 38.81 |
 | [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) | **32.87** | [BrizZon Side Open IV 2026](https://www.worldcubeassociation.org/competitions/BrizZonSideOpenIV2026) | 39.56, 32.87, 35.20, 40.59, 37.04 |
 

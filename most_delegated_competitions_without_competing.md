@@ -1,7 +1,7 @@
 ## Most delegated competitions without competing
 
 *Note: Counts the competitions where the delegate has no results. Only competitions with posted results are counted. Competitions abroad are included.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 | Without competing | Person | Delegated | Percentage | Competitions |
 | ---: | :--- | ---: | ---: | :--- |
@@ -13,8 +13,8 @@
 | 1 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 7 | 14.29% | [FMC Europe 2025](https://www.worldcubeassociation.org/competitions/FMCEurope2025) |
 | 1 | [Adam Joks](https://www.worldcubeassociation.org/persons/2005JOKS01) | 14 | 7.14% | [Gdansk Open 2008](https://www.worldcubeassociation.org/competitions/GdanskOpen2008) |
 | 1 | [Krzysztof Kuncki](https://www.worldcubeassociation.org/persons/2010KUNC01) | 18 | 5.56% | [Kielce Cube Attack 2014](https://www.worldcubeassociation.org/competitions/KielceCubeAttack2014) |
-| 1 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 37 | 2.70% | [PST: FMC Poznań 2025](https://www.worldcubeassociation.org/competitions/PSTFMCPoznan2025) |
-| 1 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 49 | 2.04% | [PST: FMC Poznań 2025](https://www.worldcubeassociation.org/competitions/PSTFMCPoznan2025) |
+| 1 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 38 | 2.63% | [PST: FMC Poznań 2025](https://www.worldcubeassociation.org/competitions/PSTFMCPoznan2025) |
+| 1 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 50 | 2.00% | [PST: FMC Poznań 2025](https://www.worldcubeassociation.org/competitions/PSTFMCPoznan2025) |
 | 1 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | 60 | 1.67% | [Please Be Quiet Opole 2025](https://www.worldcubeassociation.org/competitions/PleaseBeQuietOpole2025) |
 | 1 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 72 | 1.39% | [FMC Europe 2025](https://www.worldcubeassociation.org/competitions/FMCEurope2025) |
 

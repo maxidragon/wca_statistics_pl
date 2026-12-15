@@ -1,7 +1,7 @@
 ## Competitions per voivodeship
 
 *Note: Voivodeships are inferred from competition coordinates (approximate bounding box). *
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 
 ### Pomorskie
@@ -185,40 +185,40 @@ _Total competitions: 71_
 | [Kazimierz Cywiński](https://www.worldcubeassociation.org/persons/2022CYWI01) | 18 |
 
 ### Łódzkie
-_Total competitions: 61_
+_Total competitions: 62_
 
 | Person | Competitions |
 | :--- | ---: |
-| [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) | 50 |
-| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 48 |
-| [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | 43 |
-| [Szymon Gabara](https://www.worldcubeassociation.org/persons/2023GABA01) | 40 |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 40 |
-| [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 33 |
-| [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) | 32 |
-| [Jakub Majchrzak](https://www.worldcubeassociation.org/persons/2021MAJC01) | 32 |
-| [Marek Dojtrowski](https://www.worldcubeassociation.org/persons/2023DOJT01) | 31 |
-| [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 30 |
-| [Kazimierz Cieślak](https://www.worldcubeassociation.org/persons/2023CIES01) | 29 |
-| [Piotr Gabara](https://www.worldcubeassociation.org/persons/2024GABA02) | 28 |
-| [Adam Dojtrowski](https://www.worldcubeassociation.org/persons/2023DOJT02) | 28 |
-| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 28 |
-| [Bartosz Dąbrowski](https://www.worldcubeassociation.org/persons/2023DABR07) | 28 |
+| [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) | 51 |
+| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 49 |
+| [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | 44 |
+| [Szymon Gabara](https://www.worldcubeassociation.org/persons/2023GABA01) | 41 |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 41 |
+| [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 34 |
+| [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) | 33 |
+| [Jakub Majchrzak](https://www.worldcubeassociation.org/persons/2021MAJC01) | 33 |
+| [Marek Dojtrowski](https://www.worldcubeassociation.org/persons/2023DOJT01) | 32 |
+| [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 31 |
+| [Kazimierz Cieślak](https://www.worldcubeassociation.org/persons/2023CIES01) | 30 |
+| [Piotr Gabara](https://www.worldcubeassociation.org/persons/2024GABA02) | 29 |
+| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 29 |
+| [Adam Dojtrowski](https://www.worldcubeassociation.org/persons/2023DOJT02) | 29 |
+| [Bartosz Dąbrowski](https://www.worldcubeassociation.org/persons/2023DABR07) | 29 |
+| [Kacper Wiłkojć](https://www.worldcubeassociation.org/persons/2013WIKO01) | 28 |
+| [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) | 28 |
 | [Tomasz Szubert](https://www.worldcubeassociation.org/persons/2022SZUB02) | 28 |
-| [Kacper Wiłkojć](https://www.worldcubeassociation.org/persons/2013WIKO01) | 27 |
-| [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) | 27 |
+| [Mikołaj Morawski](https://www.worldcubeassociation.org/persons/2021MORA01) | 27 |
 | [Antoni Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ04) | 26 |
-| [Mikołaj Morawski](https://www.worldcubeassociation.org/persons/2021MORA01) | 26 |
-| [Julia Dąbrowska](https://www.worldcubeassociation.org/persons/2024DABR01) | 25 |
-| [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) | 24 |
+| [Julia Dąbrowska](https://www.worldcubeassociation.org/persons/2024DABR01) | 26 |
+| [Bartosz Łebkowski](https://www.worldcubeassociation.org/persons/2021LEBK01) | 24 |
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 24 |
-| [Robert Ślesicki](https://www.worldcubeassociation.org/persons/2019SLES02) | 23 |
-| [Bartosz Łebkowski](https://www.worldcubeassociation.org/persons/2021LEBK01) | 23 |
-| [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) | 23 |
-| [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 23 |
-| [Arkadiusz Żynel](https://www.worldcubeassociation.org/persons/2018ZYNE01) | 22 |
-| [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 22 |
-| [Szymon Grodzki](https://www.worldcubeassociation.org/persons/2020GROD01) | 22 |
+| [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) | 24 |
+| [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 24 |
+| [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) | 24 |
+| [Robert Ślesicki](https://www.worldcubeassociation.org/persons/2019SLES02) | 24 |
+| [Szymon Grodzki](https://www.worldcubeassociation.org/persons/2020GROD01) | 23 |
+| [Arkadiusz Żynel](https://www.worldcubeassociation.org/persons/2018ZYNE01) | 23 |
+| [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 23 |
 
 ### Podkarpackie
 _Total competitions: 49_

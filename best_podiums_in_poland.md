@@ -1,7 +1,7 @@
 ## Best podiums at Polish competitions
 
 *Note: Podiums at competitions held in Poland, regardless of the podium members' countries. Podium places with sum of best or average times depending on format.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 
 ### 3x3x3 Cube
@@ -31,8 +31,8 @@
 | [Puck Open 2026](https://www.worldcubeassociation.org/competitions/PuckOpen2026) | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) (1.20), [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) (1.21), [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) (1.42) | 3.83 |
 | [CFL Koluszki 2026](https://www.worldcubeassociation.org/competitions/CFLKoluszki2026) | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) (1.17), [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) (1.32), [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) (1.37) | 3.86 |
 | [Cube4fun in Bełchatów 2026](https://www.worldcubeassociation.org/competitions/Cube4funinBelchatow2026) | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) (1.17), [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) (1.25), [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) (1.45) | 3.87 |
+| [CFL Final Stryków 2026](https://www.worldcubeassociation.org/competitions/CFLFinalStrykow2026) | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) (1.27), [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) (1.32), [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) (1.33) | 3.92 |
 | [GLS Gdańsk Final 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskFinal2026) | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) (1.06), [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) (1.43), [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) (1.47) | 3.96 |
-| [CFL Brzeziny Spring 2025](https://www.worldcubeassociation.org/competitions/CFLBrzezinySpring2025) | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) (1.11), [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) (1.38), [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) (1.55) | 4.04 |
 
 ### 4x4x4 Cube
 
@@ -105,9 +105,9 @@
 | [BrizZon Side Open IV 2026](https://www.worldcubeassociation.org/competitions/BrizZonSideOpenIV2026) | [Marcin Chmielewski](https://www.worldcubeassociation.org/persons/2023CHMI01) (16.78), [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) (17.38), [Stanisław Szyszka](https://www.worldcubeassociation.org/persons/2016SZYS02) (17.56) | 51.72 |
 | [WIW at Opole 2026](https://www.worldcubeassociation.org/competitions/WIWatOpole2026) | [Stanisław Szyszka](https://www.worldcubeassociation.org/persons/2016SZYS02) (16.69), [Tomasz Cepil](https://www.worldcubeassociation.org/persons/2018CEPI01) (17.49), [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) (17.73) | 51.91 |
 | [Polish Championship 2024](https://www.worldcubeassociation.org/competitions/PolishChampionship2024) | [Stanisław Szyszka](https://www.worldcubeassociation.org/persons/2016SZYS02) (17.32), [Dominik Kobinski](https://www.worldcubeassociation.org/persons/2019KOBI01) (17.35), [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) (17.40) | 52.07 |
+| [CFL Final Stryków 2026](https://www.worldcubeassociation.org/competitions/CFLFinalStrykow2026) | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) (16.25), [Stanisław Szyszka](https://www.worldcubeassociation.org/persons/2016SZYS02) (18.24), [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) (18.83) | 53.32 |
 | [Brizzon Side Open III 2026](https://www.worldcubeassociation.org/competitions/BrizzonSideOpenIII2026) | [Stanisław Szyszka](https://www.worldcubeassociation.org/persons/2016SZYS02) (16.25), [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) (16.82), [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) (20.31) | 53.38 |
 | [Brizzon Sylwester Open 2025](https://www.worldcubeassociation.org/competitions/BrizzonSylwesterOpen2025) | [Adrian Dębski](https://www.worldcubeassociation.org/persons/2017DEBS01) (16.86), [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) (17.65), [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) (18.93) | 53.44 |
-| [Cube Factory League Rogów 2026](https://www.worldcubeassociation.org/competitions/CubeFactoryLeagueRogow2026) | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) (16.29), [Stanisław Szyszka](https://www.worldcubeassociation.org/persons/2016SZYS02) (18.44), [Mikołaj Morawski](https://www.worldcubeassociation.org/persons/2021MORA01) (18.76) | 53.49 |
 
 ### 3x3x3 Fewest Moves (Mean of 3)
 

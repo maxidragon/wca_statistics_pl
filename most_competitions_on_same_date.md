@@ -1,6 +1,6 @@
 ## Most years with competitions on the same calendar date
 
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 | Count | Person | Date | Years |
 | ---: | :--- | :--- | :--- |

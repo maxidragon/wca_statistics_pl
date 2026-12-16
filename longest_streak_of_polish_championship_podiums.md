@@ -1,7 +1,7 @@
 ## Longest streak of Polish Championship podiums
 
 *Note: Podiums in the same event at consecutive Polish Championships. Championships that did not hold the given event are ignored. Places are counted among Polish citizens only, as for the championship title. Results without any completed attempt are not eligible for podium. Streaks that reach the most recent Polish Championship have no end.*
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 | Count | Person | Event | Started at | Ended at |
 | ---: | :--- | :--- | :--- | :--- |

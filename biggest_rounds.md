@@ -1,6 +1,6 @@
 ## Biggest rounds in Poland
 
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 
 ### 3x3x3 Cube

@@ -1,6 +1,6 @@
 ## Most attended competitions in a single month (unique)
 
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 | Competitions | Person | Month | Year | List |
 | ---: | :--- | :--- | :--- | :--- |

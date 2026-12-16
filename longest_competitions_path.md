@@ -1,7 +1,7 @@
 ## Longest competitions path
 
 *Note: Calculated as the sum of direct distance between subsequent competitions.*
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 | Person | Distance |
 | :--- | ---: |

@@ -1,6 +1,6 @@
 ## Most finals
 
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 | Finals | Person |
 | ---: | :--- |

@@ -10,17 +10,17 @@
 | 27 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
 | 19 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) |
 | 16 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
-| 15 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
+| 16 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | 15 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
-| 14 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
+| 15 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
 | 13 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
 | 12 | [Klaudia Milewczyk](https://www.worldcubeassociation.org/persons/2022MILE05) |
 | 11 | [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) |
 | 11 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) |
 | 11 | [Piotr Gabara](https://www.worldcubeassociation.org/persons/2024GABA02) |
+| 10 | Warszawska Liga Speedcuberów |
 | 10 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) |
 | 10 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) |
-| 9 | Warszawska Liga Speedcuberów |
 | 8 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) |
 | 8 | [Julia Dąbrowska](https://www.worldcubeassociation.org/persons/2024DABR01) |
 | 7 | [Szymon Grodzki](https://www.worldcubeassociation.org/persons/2020GROD01) |
@@ -29,10 +29,10 @@
 | 6 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) |
 | 5 | [Moli Spirydowicz](https://www.worldcubeassociation.org/persons/2020SPIR01) |
 | 5 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) |
+| 4 | [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) |
 | 3 | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) |
 | 3 | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) |
 | 3 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
-| 3 | [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) |
 | 3 | [Arleta Tokarska](https://www.worldcubeassociation.org/persons/2025TOKA01) |
 | 3 | [Szymon Gabara](https://www.worldcubeassociation.org/persons/2023GABA01) |
 | 2 | [Aleksander Arefiew](https://www.worldcubeassociation.org/persons/2016AREF01) |

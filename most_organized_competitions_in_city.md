@@ -30,24 +30,24 @@ _Total competitions: 84_
 | Polskie Stowarzyszenie Speedcubingu | 1 |
 
 ### Warszawa
-_Total competitions: 60_
+_Total competitions: 61_
 
 | Person | Competitions |
 | :--- | ---: |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 20 |
-| [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 15 |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 21 |
+| [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 16 |
 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 13 |
 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | 11 |
 | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) | 11 |
-| Warszawska Liga Speedcuberów | 9 |
+| Warszawska Liga Speedcuberów | 10 |
 | [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) | 8 |
 | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) | 8 |
 | [Sylwester Jaroszewski](https://www.worldcubeassociation.org/persons/2014JARO01) | 7 |
 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 6 |
 | [Cyprian Kalbarczyk](https://www.worldcubeassociation.org/persons/2016KALB01) | 6 |
+| [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) | 5 |
 | Stowarzyszenie LIGA NIEZWYKŁYCH | 5 |
 | [Maksymilian Januszewski](https://www.worldcubeassociation.org/persons/2022JANU01) | 4 |
-| [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) | 4 |
 | [Mateusz Zieliński](https://www.worldcubeassociation.org/persons/2013ZIEL02) | 3 |
 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 2 |
 | [Tomasz Żołnowski](https://www.worldcubeassociation.org/persons/2005ZOLN01) | 2 |

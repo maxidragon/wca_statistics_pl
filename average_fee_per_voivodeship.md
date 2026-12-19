@@ -1,7 +1,7 @@
 ## Average registration fee per voivodeship
 
 *Note: Voivodeship is inferred from competition coordinates (approximate bounding box). Only PLN competitions are included.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 
 ### 2026
@@ -23,7 +23,7 @@
 | Podkarpackie | 61.40 PLN | 10 |
 | Opolskie | 60.00 PLN | 3 |
 | Wielkopolskie | 58.50 PLN | 10 |
-| Mazowieckie | 43.87 PLN | 15 |
+| Mazowieckie | 43.62 PLN | 16 |
 
 ### 2025
 

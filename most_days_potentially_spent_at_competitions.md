@@ -1,18 +1,18 @@
 ## Most days potentially spent at competitions
 
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 | Days | Person | Competitions |
 | ---: | :--- | ---: |
-| 783 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 426 |
-| 739 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 430 |
+| 784 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 427 |
+| 740 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 431 |
 | 551 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 280 |
 | 542 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 286 |
-| 460 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 236 |
+| 461 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 237 |
 | 457 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 232 |
-| 430 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 207 |
+| 431 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 208 |
 | 423 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 207 |
-| 407 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 239 |
+| 408 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 240 |
 | 392 | [Maksymilian Majcher](https://www.worldcubeassociation.org/persons/2011MAJC01) | 201 |
 | 352 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | 175 |
 | 348 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 208 |
@@ -26,11 +26,11 @@
 | 277 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | 145 |
 | 276 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | 155 |
 | 270 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) | 125 |
+| 265 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 144 |
 | 264 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | 124 |
-| 264 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 143 |
 | 257 | [Rafał Waryszak](https://www.worldcubeassociation.org/persons/2013WARY01) | 154 |
 | 257 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 122 |
-| 251 | [Arkadiusz Abramowski](https://www.worldcubeassociation.org/persons/2014ABRA01) | 142 |
+| 252 | [Arkadiusz Abramowski](https://www.worldcubeassociation.org/persons/2014ABRA01) | 143 |
 | 251 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | 139 |
 | 250 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) | 135 |
 | 248 | [Adam Chodyniecki](https://www.worldcubeassociation.org/persons/2017CHOD02) | 116 |
@@ -41,7 +41,7 @@
 | 235 | [Moli Spirydowicz](https://www.worldcubeassociation.org/persons/2020SPIR01) | 121 |
 | 233 | [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) | 108 |
 | 223 | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) | 109 |
-| 221 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | 117 |
+| 222 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | 118 |
 | 221 | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) | 114 |
 | 216 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | 110 |
 | 214 | [Marcin Jakubowski](https://www.worldcubeassociation.org/persons/2007JAKU01) | 124 |

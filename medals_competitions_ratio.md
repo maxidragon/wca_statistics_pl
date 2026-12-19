@@ -1,7 +1,7 @@
 ## Medals to competitions ratio
 
 *Note: Only Polish competitors included*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 | Person | Medals | Competitions | Ratio |
 | :--- | ---: | ---: | ---: |
@@ -22,12 +22,12 @@
 | [Kamil Zieliński](https://www.worldcubeassociation.org/persons/2008ZIEL01) | 87 | 34 | 2.56 |
 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 226 | 92 | 2.46 |
 | [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) | 164 | 71 | 2.31 |
-| [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 324 | 143 | 2.27 |
+| [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 325 | 144 | 2.26 |
 | [Piotr Kózka](https://www.worldcubeassociation.org/persons/2005KOZK01) | 185 | 82 | 2.26 |
 | [Adrian Dębski](https://www.worldcubeassociation.org/persons/2017DEBS01) | 94 | 43 | 2.19 |
 | [Maciej Czapiewski](https://www.worldcubeassociation.org/persons/2014CZAP01) | 135 | 62 | 2.18 |
 | [Marcin Kowalczyk](https://www.worldcubeassociation.org/persons/2011KOWA01) | 107 | 50 | 2.14 |
-| [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 193 | 91 | 2.12 |
+| [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 194 | 92 | 2.11 |
 | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) | 120 | 58 | 2.07 |
 
 

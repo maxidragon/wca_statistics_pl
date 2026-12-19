@@ -1,7 +1,7 @@
 ## Most sub-X results by event
 
 *Note: Counts competition averages below the threshold for speed events, singles for BLD events. For Multi-BLD, counts results with strictly more than the given number of points.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 
 ### 3x3x3 Cube
@@ -32,8 +32,8 @@
 | 253 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) |
 | 242 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) |
 | 239 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) |
+| 218 | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) |
 | 218 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) |
-| 217 | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) |
 | 211 | [Gabriel Rejdych](https://www.worldcubeassociation.org/persons/2020REJD01) |
 
 #### Sub 8
@@ -46,7 +46,7 @@
 | 218 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) |
 | 199 | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) |
 | 140 | [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) |
-| 134 | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) |
+| 135 | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) |
 | 134 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) |
 | 133 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) |
 | 132 | [Gabriel Rejdych](https://www.worldcubeassociation.org/persons/2020REJD01) |
@@ -596,14 +596,14 @@
 
 | Count | Person |
 | ---: | :--- |
-| 248 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) |
-| 238 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
+| 249 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) |
+| 239 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 169 | [Moli Spirydowicz](https://www.worldcubeassociation.org/persons/2020SPIR01) |
 | 144 | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) |
 | 137 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) |
 | 124 | [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) |
 | 107 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) |
-| 90 | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) |
+| 91 | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) |
 | 83 | [Maksymilian Misiak](https://www.worldcubeassociation.org/persons/2017MISI01) |
 | 77 | [Witold Sołtysik](https://www.worldcubeassociation.org/persons/2015SOLT03) |
 
@@ -611,8 +611,8 @@
 
 | Count | Person |
 | ---: | :--- |
-| 231 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) |
-| 174 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
+| 232 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) |
+| 175 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 131 | [Moli Spirydowicz](https://www.worldcubeassociation.org/persons/2020SPIR01) |
 | 95 | [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) |
 | 89 | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) |
@@ -620,14 +620,14 @@
 | 51 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) |
 | 44 | [Witold Sołtysik](https://www.worldcubeassociation.org/persons/2015SOLT03) |
 | 40 | [Maksymilian Misiak](https://www.worldcubeassociation.org/persons/2017MISI01) |
-| 37 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) |
+| 38 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) |
 
 #### Sub 8
 
 | Count | Person |
 | ---: | :--- |
-| 196 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) |
-| 70 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
+| 197 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) |
+| 71 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 40 | [Moli Spirydowicz](https://www.worldcubeassociation.org/persons/2020SPIR01) |
 | 29 | [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) |
 | 22 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) |

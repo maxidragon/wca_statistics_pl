@@ -1,7 +1,7 @@
 ## Competitions per voivodeship
 
 *Note: Voivodeships are inferred from competition coordinates (approximate bounding box). *
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 
 ### Pomorskie
@@ -77,40 +77,40 @@ _Total competitions: 83_
 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 28 |
 
 ### Mazowieckie
-_Total competitions: 79_
+_Total competitions: 80_
 
 | Person | Competitions |
 | :--- | ---: |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 61 |
-| [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 58 |
-| [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 47 |
-| [Arkadiusz Abramowski](https://www.worldcubeassociation.org/persons/2014ABRA01) | 46 |
-| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 43 |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 62 |
+| [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 59 |
+| [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 48 |
+| [Arkadiusz Abramowski](https://www.worldcubeassociation.org/persons/2014ABRA01) | 47 |
+| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 44 |
 | [Joanna Hołdakowska](https://www.worldcubeassociation.org/persons/2016HOLD04) | 35 |
+| [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 35 |
 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 34 |
-| [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 34 |
 | [Michał Denkiewicz](https://www.worldcubeassociation.org/persons/2021DENK01) | 33 |
-| [Robert Ślesicki](https://www.worldcubeassociation.org/persons/2019SLES02) | 32 |
+| [Robert Ślesicki](https://www.worldcubeassociation.org/persons/2019SLES02) | 33 |
 | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) | 32 |
 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) | 32 |
 | [Jakub Bartos](https://www.worldcubeassociation.org/persons/2014BART06) | 31 |
 | [Marcin Dołoto](https://www.worldcubeassociation.org/persons/2021DOLO01) | 29 |
-| [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) | 29 |
 | [Antoni Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ04) | 29 |
-| [Szymon Jaworski](https://www.worldcubeassociation.org/persons/2021JAWO01) | 28 |
+| [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) | 29 |
+| [Szymon Jaworski](https://www.worldcubeassociation.org/persons/2021JAWO01) | 29 |
+| [Bartosz Łebkowski](https://www.worldcubeassociation.org/persons/2021LEBK01) | 28 |
 | [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) | 28 |
-| [Bartosz Łebkowski](https://www.worldcubeassociation.org/persons/2021LEBK01) | 27 |
+| [Przemysław Kaleta](https://www.worldcubeassociation.org/persons/2012KALE01) | 26 |
 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 26 |
 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 26 |
-| [Przemysław Kaleta](https://www.worldcubeassociation.org/persons/2012KALE01) | 26 |
 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) | 25 |
 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 25 |
+| [Kacper Jędrzejuk](https://www.worldcubeassociation.org/persons/2019JEDR01) | 25 |
 | [Stanisław Ożyński](https://www.worldcubeassociation.org/persons/2022OZYN01) | 24 |
-| [Kacper Jędrzejuk](https://www.worldcubeassociation.org/persons/2019JEDR01) | 24 |
-| [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 23 |
+| [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 24 |
 | [Hubert Firek](https://www.worldcubeassociation.org/persons/2015FIRE01) | 23 |
+| [Victor Kiziukiewicz](https://www.worldcubeassociation.org/persons/2023KIZI01) | 23 |
 | [Krzysztof Pietrusiak](https://www.worldcubeassociation.org/persons/2019PIET01) | 23 |
-| [Victor Kiziukiewicz](https://www.worldcubeassociation.org/persons/2023KIZI01) | 22 |
 
 ### Lubelskie
 _Total competitions: 74_

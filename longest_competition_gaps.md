@@ -1,7 +1,7 @@
 ## Longest gaps between competitions
 
 *Note: Only includes people from Poland. For each person, only their longest gap between two consecutive competitions they attended (anywhere in the world) is shown. Only gaps of at least 5 years are shown.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 | Gap | Person | From | To |
 | ---: | :--- | :--- | :--- |
@@ -49,6 +49,7 @@
 | 6 years 10 months 11 days | [Piotr Tomczyk](https://www.worldcubeassociation.org/persons/2016TOMC01) | [GLS Cup I 2016](https://www.worldcubeassociation.org/competitions/GLSCupI2016) | [GLS I 2023](https://www.worldcubeassociation.org/competitions/GLSI2023) |
 | 6 years 10 months 10 days | [Sławomir Kapka](https://www.worldcubeassociation.org/persons/2010KAPK01) | [III Project Warszawa 2019](https://www.worldcubeassociation.org/competitions/IIIProjectWarszawa2019) | [Cube4fun Szansa Cubing 2026](https://www.worldcubeassociation.org/competitions/Cube4funSzansaCubing2026) |
 | 6 years 9 months 27 days | [Dominik Tomczyk](https://www.worldcubeassociation.org/persons/2015TOMC01) | [Santa Claus Cube Race 2016](https://www.worldcubeassociation.org/competitions/SantaClausCubeRace2016) | [Beskid Cubing 2023](https://www.worldcubeassociation.org/competitions/BeskidCubing2023) |
+| 6 years 9 months 24 days | [Adam Dawidziuk](https://www.worldcubeassociation.org/persons/2019DAWI03) | [LLS II 2020](https://www.worldcubeassociation.org/competitions/LLSII2020) | [WLS Grudzień II 2026](https://www.worldcubeassociation.org/competitions/WLSGrudzienII2026) |
 | 6 years 9 months 20 days | [Jakub Kraska](https://www.worldcubeassociation.org/persons/2014KRAS02) | [Kaliska Open 2015](https://www.worldcubeassociation.org/competitions/KaliskaOpen2015) | [UPP Poznań Cubing 2022](https://www.worldcubeassociation.org/competitions/UPPPoznanCubing2022) |
 | 6 years 9 months 14 days | [Kacper Chlebosz](https://www.worldcubeassociation.org/persons/2017CHLE01) | [Polish Open 2017](https://www.worldcubeassociation.org/competitions/PolishOpen2017) | [Wrocław Cubing Holiday 2024](https://www.worldcubeassociation.org/competitions/WroclawCubingHoliday2024) |
 | 6 years 7 months 18 days | [Jakub Potocki](https://www.worldcubeassociation.org/persons/2007POTO01) | [UK Open 2009](https://www.worldcubeassociation.org/competitions/UKOpen2009) | [Irish Championship 2016](https://www.worldcubeassociation.org/competitions/IrishChampionship2016) |

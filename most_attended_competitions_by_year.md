@@ -1,27 +1,27 @@
 ## Most competitions each year
 
 *Note: Only the 25 competitors with the most competitions are listed for each year.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 
 ### 2026
 
 | Competitions | Person |
 | ---: | :--- |
-| 103 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
-| 60 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
+| 104 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
+| 61 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | 39 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
+| 39 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 39 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) |
-| 38 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 37 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
-| 36 | [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) |
-| 35 | [Robert Ślesicki](https://www.worldcubeassociation.org/persons/2019SLES02) |
-| 34 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
+| 37 | [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) |
+| 36 | [Robert Ślesicki](https://www.worldcubeassociation.org/persons/2019SLES02) |
+| 35 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
+| 32 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) |
 | 32 | [Antoni Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ04) |
+| 31 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
 | 31 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
-| 31 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) |
 | 31 | [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) |
-| 30 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
 | 30 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) |
 | 29 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
 | 29 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) |
@@ -30,8 +30,8 @@
 | 26 | [Maksymilian Majcher](https://www.worldcubeassociation.org/persons/2011MAJC01) |
 | 26 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
 | 26 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) |
+| 26 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) |
 | 26 | [Paweł Urbański](https://www.worldcubeassociation.org/persons/2022URBA02) |
-| 25 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) |
 | 25 | [Michał Denkiewicz](https://www.worldcubeassociation.org/persons/2021DENK01) |
 
 ### 2025

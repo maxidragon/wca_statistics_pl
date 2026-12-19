@@ -1,7 +1,7 @@
 ## Delegates rankings
 
 *Note: Only current delegates (including trainees) are taken into account.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 
 ### 3x3x3 Cube - Single

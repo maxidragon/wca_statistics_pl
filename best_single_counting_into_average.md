@@ -1,6 +1,6 @@
 ## Best single counting into an average of 5
 
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 
 ### 3x3x3 Cube
@@ -147,8 +147,8 @@
 | 5.19 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | [Cube4fun DW Lublin II 2023](https://www.worldcubeassociation.org/competitions/Cube4funDWLublinII2023/results/by_person#2013KRAS02) |
 | 5.24 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | [Cube4fun Bielsko-Biała 2022](https://www.worldcubeassociation.org/competitions/Cube4funBielskoBiala2022/results/by_person#2013KRAS02) |
 | 5.28 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | [Polish Championship 2025](https://www.worldcubeassociation.org/competitions/PolishChampionship2025/results/by_person#2013KRAS02) |
-| 5.31 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | [Energy Cube Białołęka 2025](https://www.worldcubeassociation.org/competitions/EnergyCubeBialoleka2025/results/by_person#2013KRAS02) |
 | 5.31 | [Szymon Ciepiela](https://www.worldcubeassociation.org/persons/2022CIEP01) | [Dragon Cubing XII 2026](https://www.worldcubeassociation.org/competitions/DragonCubingXII2026/results/by_person#2022CIEP01) |
+| 5.31 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | [Energy Cube Białołęka 2025](https://www.worldcubeassociation.org/competitions/EnergyCubeBialoleka2025/results/by_person#2013KRAS02) |
 | 5.33 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/by_person#2013KRAS02) |
 | 5.34 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | [Beskidy Side Days 2022](https://www.worldcubeassociation.org/competitions/BeskidySideDays2022/results/by_person#2013KRAS02) |
 | 5.35 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | [Cube4fun DW Świdnik II 2023](https://www.worldcubeassociation.org/competitions/Cube4funDWSwidnikII2023/results/by_person#2013KRAS02) |

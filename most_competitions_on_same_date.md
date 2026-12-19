@@ -1,6 +1,6 @@
 ## Most years with competitions on the same calendar date
 
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 | Count | Person | Date | Years |
 | ---: | :--- | :--- | :--- |
@@ -44,8 +44,8 @@
 | 4 | [Arkadiusz Żynel](https://www.worldcubeassociation.org/persons/2018ZYNE01) | 2 May | 2022, 2024, 2025, 2026 |
 | 4 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | 31 May | 2014, 2024, 2025, 2026 |
 | 4 | [Dominik Czechowski](https://www.worldcubeassociation.org/persons/2013CZEC02) | 6 December | 2014, 2015, 2019, 2026 |
-| 4 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 2 May | 2022, 2024, 2025, 2026 |
 | 4 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 15 August | 2022, 2023, 2024, 2025 |
+| 4 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 2 May | 2022, 2024, 2025, 2026 |
 | 4 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 31 December | 2021, 2023, 2024, 2025 |
 | 4 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) | 9 December | 2016, 2017, 2018, 2025 |
 | 4 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) | 9 August | 2015, 2020, 2025, 2026 |

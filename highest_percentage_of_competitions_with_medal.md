@@ -1,12 +1,12 @@
 ## Highest percentage of competitions with at least one medal
 
 *Note: A medal means a top 3 place in a final of any event. Only Polish competitors with at least 10 competitions are included.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 | Share | With a medal | Competitions | Person |
 | ---: | ---: | ---: | :--- |
 | 100.0% | 50 | 50 | [Marcin Kowalczyk](https://www.worldcubeassociation.org/persons/2011KOWA01) |
-| 95.8% | 137 | 143 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) |
+| 95.8% | 138 | 144 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) |
 | 95.3% | 41 | 43 | [Adrian Dębski](https://www.worldcubeassociation.org/persons/2017DEBS01) |
 | 93.8% | 15 | 16 | [Rafał Guzewicz](https://www.worldcubeassociation.org/persons/2006GUZE01) |
 | 93.1% | 81 | 87 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) |
@@ -26,7 +26,7 @@
 | 88.1% | 96 | 109 | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) |
 | 87.9% | 51 | 58 | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) |
 | 86.0% | 43 | 50 | [Piotr Michał Padlewski](https://www.worldcubeassociation.org/persons/2008PADL01) |
-| 84.6% | 77 | 91 | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) |
+| 84.8% | 78 | 92 | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) |
 | 84.0% | 126 | 150 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) |
 | 83.7% | 41 | 49 | [Jakub Wolniewicz](https://www.worldcubeassociation.org/persons/2012WOLN01) |
 | 83.6% | 92 | 110 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
@@ -92,16 +92,16 @@
 | 58.8% | 10 | 17 | [Filip Pasławski](https://www.worldcubeassociation.org/persons/2013PASA01) |
 | 58.7% | 122 | 208 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) |
 | 58.6% | 17 | 29 | [Adam Jagła](https://www.worldcubeassociation.org/persons/2017JAGL01) |
-| 58.5% | 138 | 236 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
+| 58.2% | 138 | 237 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
 | 57.9% | 33 | 57 | [Filip Śliwa](https://www.worldcubeassociation.org/persons/2022SLIW01) |
 | 57.7% | 15 | 26 | [Wojciech Weremczuk](https://www.worldcubeassociation.org/persons/2014WERE01) |
 | 57.1% | 32 | 56 | [Paweł Urbański](https://www.worldcubeassociation.org/persons/2022URBA02) |
 | 56.6% | 30 | 53 | [Bart Sekulski](https://www.worldcubeassociation.org/persons/2013SEKU01) |
 | 56.5% | 13 | 23 | [Marcin Bloch](https://www.worldcubeassociation.org/persons/2013BLOC01) |
+| 56.3% | 54 | 96 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) |
 | 56.2% | 68 | 121 | [Moli Spirydowicz](https://www.worldcubeassociation.org/persons/2020SPIR01) |
 | 56.1% | 23 | 41 | [Rafał Studnicki](https://www.worldcubeassociation.org/persons/2005STUD01) |
 | 56.0% | 14 | 25 | [Tomasz Kiełbasa](https://www.worldcubeassociation.org/persons/2009KIEL01) |
-| 55.8% | 53 | 95 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) |
 | 55.6% | 69 | 124 | [Marcin Jakubowski](https://www.worldcubeassociation.org/persons/2007JAKU01) |
 | 55.6% | 25 | 45 | [Paweł Kowol](https://www.worldcubeassociation.org/persons/2011KOWO01) |
 | 55.6% | 10 | 18 | [Tomasz Seweryn](https://www.worldcubeassociation.org/persons/2006SEWE01) |

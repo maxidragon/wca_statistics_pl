@@ -1,7 +1,7 @@
 ## Average size of competitions organized
 
 *Note: Size is the number of competitors with at least one result. Every competition counts for each of its organizers, alone or in a team. Competitions abroad are included. Only Polish organizers with at least 3 competitions are listed.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 | Average competitors | Person | Competitions |
 | ---: | :--- | ---: |
@@ -65,7 +65,6 @@
 | 71.00 | [Marek Mendel](https://www.worldcubeassociation.org/persons/2016MEND29) | 6 |
 | 68.00 | [Arleta Tokarska](https://www.worldcubeassociation.org/persons/2025TOKA01) | 7 |
 | 65.75 | [Kamil Więcławek](https://www.worldcubeassociation.org/persons/2014WICA01) | 4 |
-| 65.25 | [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) | 4 |
 | 63.67 | [Grzegorz Pacewicz](https://www.worldcubeassociation.org/persons/2014PACE01) | 6 |
 | 62.33 | [Mateusz Zieliński](https://www.worldcubeassociation.org/persons/2013ZIEL02) | 3 |
 | 62.00 | [Michał Milówka](https://www.worldcubeassociation.org/persons/2013MILO02) | 3 |
@@ -76,10 +75,11 @@
 | 60.25 | [Antoni Osman](https://www.worldcubeassociation.org/persons/2024OSMA01) | 4 |
 | 60.00 | [Michał Robaczyk](https://www.worldcubeassociation.org/persons/2006ROBA01) | 5 |
 | 59.67 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) | 3 |
+| 59.60 | [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) | 5 |
 | 59.52 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | 31 |
-| 57.17 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 29 |
 | 56.67 | [Owidiusz Pryk](https://www.worldcubeassociation.org/persons/2008PRYK01) | 6 |
 | 56.56 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 82 |
+| 56.50 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 30 |
 | 55.60 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 5 |
 | 54.86 | [Przemysław Piątek](https://www.worldcubeassociation.org/persons/2013PITE01) | 7 |
 | 53.43 | [Moli Spirydowicz](https://www.worldcubeassociation.org/persons/2020SPIR01) | 14 |
@@ -95,7 +95,7 @@
 | 49.67 | [Mateusz Staniszewski](https://www.worldcubeassociation.org/persons/2018STAN03) | 3 |
 | 48.25 | [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) | 32 |
 | 47.75 | [Oliwier Tkaczyk](https://www.worldcubeassociation.org/persons/2017TKAC04) | 4 |
-| 47.63 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 60 |
+| 47.46 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 61 |
 | 47.33 | [Piotr Michał Padlewski](https://www.worldcubeassociation.org/persons/2008PADL01) | 3 |
 | 46.80 | [Stanisław Szyszka](https://www.worldcubeassociation.org/persons/2016SZYS02) | 5 |
 | 46.67 | [Kalina Jakubowska](https://www.worldcubeassociation.org/persons/2009BRZE01) | 9 |
@@ -105,7 +105,7 @@
 | 43.80 | [Krzysztof Kasprzak](https://www.worldcubeassociation.org/persons/2015KASP01) | 10 |
 | 42.86 | [Robert Cegiel](https://www.worldcubeassociation.org/persons/2017CEGI01) | 7 |
 | 41.86 | [Michał Wachowiak](https://www.worldcubeassociation.org/persons/2015WACH01) | 7 |
-| 37.56 | Warszawska Liga Speedcuberów | 9 |
+| 37.50 | Warszawska Liga Speedcuberów | 10 |
 | 36.33 | [Aleksander Arefiew](https://www.worldcubeassociation.org/persons/2016AREF01) | 3 |
 | 34.67 | [Szymon Kulpa](https://www.worldcubeassociation.org/persons/2023KULP02) | 3 |
 | 34.26 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 19 |

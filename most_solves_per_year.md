@@ -1,27 +1,27 @@
 ## Most solves per year
 
 *Note: Only the 25 competitors with the most solves are listed for each year.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 
 ### 2026
 
 | Solves | Attempts | Person |
 | ---: | ---: | :--- |
-| **3186** | 3392 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
-| **2515** | 2685 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
+| **3201** | 3407 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
+| **2530** | 2700 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | **2424** | 2455 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
-| **2290** | 2384 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
+| **2305** | 2399 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
 | **2118** | 2191 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
-| **2043** | 2142 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) |
+| **2058** | 2157 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) |
 | **1881** | 1942 | [Aleksander Sołonczak](https://www.worldcubeassociation.org/persons/2022SOLO01) |
 | **1870** | 1922 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) |
 | **1856** | 1929 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) |
 | **1761** | 1938 | [Paweł Urbański](https://www.worldcubeassociation.org/persons/2022URBA02) |
 | **1680** | 1733 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) |
 | **1661** | 1737 | [Szymon Ciepiela](https://www.worldcubeassociation.org/persons/2022CIEP01) |
+| **1636** | 1785 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
 | **1633** | 1715 | [Hubert Darłak](https://www.worldcubeassociation.org/persons/2023DARL03) |
-| **1626** | 1775 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
 | **1589** | 1753 | [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) |
 | **1580** | 1717 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) |
 | **1522** | 1667 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) |

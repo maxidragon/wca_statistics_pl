@@ -1,7 +1,7 @@
 ## Most attended competitions in a city
 
 *Note: Only Polish persons and Polish competitions with posted results are included.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 
 ### Gdańsk
@@ -41,40 +41,40 @@ _Total competitions: 84_
 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 30 |
 
 ### Warszawa
-_Total competitions: 60_
+_Total competitions: 61_
 
 | Person | Competitions |
 | :--- | ---: |
-| [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 50 |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 48 |
-| [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 41 |
-| [Arkadiusz Abramowski](https://www.worldcubeassociation.org/persons/2014ABRA01) | 36 |
-| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 33 |
+| [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 51 |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 49 |
+| [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 42 |
+| [Arkadiusz Abramowski](https://www.worldcubeassociation.org/persons/2014ABRA01) | 37 |
+| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 34 |
 | [Joanna Hołdakowska](https://www.worldcubeassociation.org/persons/2016HOLD04) | 30 |
 | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) | 28 |
 | [Jakub Bartos](https://www.worldcubeassociation.org/persons/2014BART06) | 27 |
 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) | 26 |
-| [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 24 |
-| [Antoni Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ04) | 24 |
+| [Robert Ślesicki](https://www.worldcubeassociation.org/persons/2019SLES02) | 25 |
+| [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 25 |
+| [Kacper Jędrzejuk](https://www.worldcubeassociation.org/persons/2019JEDR01) | 25 |
 | [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) | 24 |
-| [Kacper Jędrzejuk](https://www.worldcubeassociation.org/persons/2019JEDR01) | 24 |
 | [Michał Denkiewicz](https://www.worldcubeassociation.org/persons/2021DENK01) | 24 |
-| [Robert Ślesicki](https://www.worldcubeassociation.org/persons/2019SLES02) | 24 |
+| [Antoni Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ04) | 24 |
 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 23 |
-| [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) | 22 |
 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 22 |
+| [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) | 22 |
 | [Krzysztof Pietrusiak](https://www.worldcubeassociation.org/persons/2019PIET01) | 21 |
+| [Bartosz Łebkowski](https://www.worldcubeassociation.org/persons/2021LEBK01) | 20 |
+| [Szymon Jaworski](https://www.worldcubeassociation.org/persons/2021JAWO01) | 20 |
 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 20 |
-| [Szymon Jaworski](https://www.worldcubeassociation.org/persons/2021JAWO01) | 19 |
-| [Bartosz Łebkowski](https://www.worldcubeassociation.org/persons/2021LEBK01) | 19 |
-| [Marcin Dołoto](https://www.worldcubeassociation.org/persons/2021DOLO01) | 19 |
 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) | 19 |
+| [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 19 |
 | [Cyprian Kalbarczyk](https://www.worldcubeassociation.org/persons/2016KALB01) | 19 |
+| [Marcin Dołoto](https://www.worldcubeassociation.org/persons/2021DOLO01) | 19 |
+| [Victor Kiziukiewicz](https://www.worldcubeassociation.org/persons/2023KIZI01) | 19 |
 | [Stanisław Ożyński](https://www.worldcubeassociation.org/persons/2022OZYN01) | 18 |
-| [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | 18 |
-| [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 18 |
-| [Victor Kiziukiewicz](https://www.worldcubeassociation.org/persons/2023KIZI01) | 18 |
-| [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) | 18 |
+| [Mikołaj Salamon](https://www.worldcubeassociation.org/persons/2016SALA18) | 18 |
+| [Przemysław Kaleta](https://www.worldcubeassociation.org/persons/2012KALE01) | 18 |
 
 ### Poznań
 _Total competitions: 52_

@@ -1,7 +1,7 @@
 ## Best medal collection by event
 
 *Note: All medals are taken into account, no matter where the competition was held.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 
 ### 3x3x3 Cube
@@ -203,8 +203,8 @@
 
 | Total | Person | Gold | Silver | Bronze |
 | :--: | :--- | :--: | :--: | :--: |
-| **115** | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 107 | 5 | 3 |
-| **82** | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 36 | 32 | 14 |
+| **116** | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 107 | 6 | 3 |
+| **83** | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 37 | 32 | 14 |
 | **70** | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) | 17 | 34 | 19 |
 | **67** | [Moli Spirydowicz](https://www.worldcubeassociation.org/persons/2020SPIR01) | 19 | 24 | 24 |
 | **59** | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 23 | 21 | 15 |

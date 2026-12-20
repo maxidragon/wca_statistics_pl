@@ -6,8 +6,8 @@
 | Person | 3x3 OH | 3x3 | Ratio |
 | :--- | ---: | ---: | ---: |
 | [Tomasz Seweryn](https://www.worldcubeassociation.org/persons/2006SEWE01) | 19.57 | 17.22 | 1.14 |
-| [Hubert Badocha](https://www.worldcubeassociation.org/persons/2013BADO01) | 11.99 | 9.87 | 1.22 |
 | [Grzegorz Łucki](https://www.worldcubeassociation.org/persons/2013UCKI01) | 13.33 | 10.97 | 1.22 |
+| [Hubert Badocha](https://www.worldcubeassociation.org/persons/2013BADO01) | 11.99 | 9.87 | 1.22 |
 | [Piotr Zambrzycki](https://www.worldcubeassociation.org/persons/2018ZAMB02) | 39.73 | 32.20 | 1.23 |
 | [Karol Celmer](https://www.worldcubeassociation.org/persons/2011CELM01) | 26.32 | 21.10 | 1.25 |
 | [Igor Kowalczyk](https://www.worldcubeassociation.org/persons/2013KOWA04) | 12.41 | 9.86 | 1.26 |

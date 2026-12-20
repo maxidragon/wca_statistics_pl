@@ -25,9 +25,9 @@
 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 10 |
 | [Stefan Łapicki](https://www.worldcubeassociation.org/persons/2006LAPI01) | 8 |
 | [Adam Joks](https://www.worldcubeassociation.org/persons/2005JOKS01) | 5 |
+| [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | 5 |
 | [Owidiusz Pryk](https://www.worldcubeassociation.org/persons/2008PRYK01) | 5 |
-| [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | 4 |
-| [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | 4 |
+| [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | 5 |
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | 3 |
 | [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) | 3 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 3 |

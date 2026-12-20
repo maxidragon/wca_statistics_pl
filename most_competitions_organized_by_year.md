@@ -8,7 +8,7 @@
 | Organized | Person |
 | ---: | :--- |
 | 27 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
-| 19 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) |
+| 20 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) |
 | 16 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
 | 16 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | 15 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
@@ -19,8 +19,8 @@
 | 11 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) |
 | 11 | [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) |
 | 10 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) |
-| 10 | Warszawska Liga Speedcuberów |
 | 10 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) |
+| 10 | Warszawska Liga Speedcuberów |
 | 8 | [Julia Dąbrowska](https://www.worldcubeassociation.org/persons/2024DABR01) |
 | 8 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) |
 | 7 | [Szymon Grodzki](https://www.worldcubeassociation.org/persons/2020GROD01) |
@@ -37,6 +37,7 @@
 | 3 | [Szymon Gabara](https://www.worldcubeassociation.org/persons/2023GABA01) |
 | 2 | [Tobiasz Gładysz](https://www.worldcubeassociation.org/persons/2024GLAD02) |
 | 2 | [Tomasz Jarosz](https://www.worldcubeassociation.org/persons/2024JARO03) |
+| 2 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) |
 | 2 | [Robert Cegiel](https://www.worldcubeassociation.org/persons/2017CEGI01) |
 | 2 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) |
 | 2 | [Natan Suslowicz](https://www.worldcubeassociation.org/persons/2021SUSL01) |
@@ -49,8 +50,23 @@
 | 2 | [Aleksander Arefiew](https://www.worldcubeassociation.org/persons/2016AREF01) |
 | 1 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) |
 | 1 | [Robert Siniawski](https://www.worldcubeassociation.org/persons/2016SINI01) |
-| 1 | [Sylwester Jaroszewski](https://www.worldcubeassociation.org/persons/2014JARO01) |
-| 1 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
+| 1 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
+| 1 | [Stanisław Szyszka](https://www.worldcubeassociation.org/persons/2016SZYS02) |
+| 1 | [Michał Wachowiak](https://www.worldcubeassociation.org/persons/2015WACH01) |
+| 1 | [Felix Lewicki](https://www.worldcubeassociation.org/persons/2021LEWI03) |
+| 1 | [Adrian Pokojowczyk](https://www.worldcubeassociation.org/persons/2025POKO01) |
+| 1 | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) |
+| 1 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) |
+| 1 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) |
+| 1 | [Adam Brzana](https://www.worldcubeassociation.org/persons/2022BRZA01) |
+| 1 | [Krystian Fiołek](https://www.worldcubeassociation.org/persons/2022FIOL01) |
+| 1 | [Jan Jędrzej Kasprzak](https://www.worldcubeassociation.org/persons/2022KASP03) |
+| 1 | [Igor Marczak](https://www.worldcubeassociation.org/persons/2022MARC07) |
+| 1 | [Filip Śliwa](https://www.worldcubeassociation.org/persons/2022SLIW01) |
+| 1 | [Kamil Kiełkowski](https://www.worldcubeassociation.org/persons/2023KIEL02) |
+| 1 | [Kajtek Kwiatkowski](https://www.worldcubeassociation.org/persons/2023KWIA01) |
+| 1 | [Roksana Porucznik](https://www.worldcubeassociation.org/persons/2024PORU01) |
+| 1 | [Marcin Wawiórko](https://www.worldcubeassociation.org/persons/2023WAWI01) |
 | 1 | [Jan Wojcieszkiewicz](https://www.worldcubeassociation.org/persons/2023WOJC03) |
 | 1 | [Michał Selwesiuk](https://www.worldcubeassociation.org/persons/2023SELW01) |
 | 1 | [Hubert Seelieb](https://www.worldcubeassociation.org/persons/2023SEEL02) |
@@ -69,24 +85,8 @@
 | 1 | [Aleksander Okoń](https://www.worldcubeassociation.org/persons/2026OKON02) |
 | 1 | [Mateusz Rogowski](https://www.worldcubeassociation.org/persons/2026ROGO01) |
 | 1 | Polskie Stowarzyszenie Speedcubingu |
-| 1 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
-| 1 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) |
-| 1 | [Stanisław Szyszka](https://www.worldcubeassociation.org/persons/2016SZYS02) |
-| 1 | [Michał Wachowiak](https://www.worldcubeassociation.org/persons/2015WACH01) |
-| 1 | [Felix Lewicki](https://www.worldcubeassociation.org/persons/2021LEWI03) |
-| 1 | [Adrian Pokojowczyk](https://www.worldcubeassociation.org/persons/2025POKO01) |
-| 1 | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) |
-| 1 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) |
-| 1 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) |
-| 1 | [Adam Brzana](https://www.worldcubeassociation.org/persons/2022BRZA01) |
-| 1 | [Krystian Fiołek](https://www.worldcubeassociation.org/persons/2022FIOL01) |
-| 1 | [Jan Jędrzej Kasprzak](https://www.worldcubeassociation.org/persons/2022KASP03) |
-| 1 | [Igor Marczak](https://www.worldcubeassociation.org/persons/2022MARC07) |
-| 1 | [Filip Śliwa](https://www.worldcubeassociation.org/persons/2022SLIW01) |
-| 1 | [Kamil Kiełkowski](https://www.worldcubeassociation.org/persons/2023KIEL02) |
-| 1 | [Kajtek Kwiatkowski](https://www.worldcubeassociation.org/persons/2023KWIA01) |
-| 1 | [Roksana Porucznik](https://www.worldcubeassociation.org/persons/2024PORU01) |
-| 1 | [Marcin Wawiórko](https://www.worldcubeassociation.org/persons/2023WAWI01) |
+| 1 | [Sylwester Jaroszewski](https://www.worldcubeassociation.org/persons/2014JARO01) |
+| 1 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
 
 ### 2025
 
@@ -179,28 +179,25 @@
 | 22 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
 | 13 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) |
 | 10 | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) |
-| 8 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
 | 8 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
+| 8 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
 | 8 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
 | 7 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) |
 | 7 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) |
 | 7 | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) |
 | 7 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) |
 | 6 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
-| 5 | [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) |
 | 5 | [Moli Spirydowicz](https://www.worldcubeassociation.org/persons/2020SPIR01) |
 | 5 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) |
+| 5 | [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) |
 | 5 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
-| 4 | Stowarzyszenie LIGA NIEZWYKŁYCH |
 | 4 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
 | 4 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) |
 | 4 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) |
 | 4 | [Marta Radziwanowska](https://www.worldcubeassociation.org/persons/2022RADZ01) |
-| 3 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
+| 4 | Stowarzyszenie LIGA NIEZWYKŁYCH |
 | 3 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) |
-| 2 | [Piotr Gabara](https://www.worldcubeassociation.org/persons/2024GABA02) |
-| 2 | [Sylwester Jaroszewski](https://www.worldcubeassociation.org/persons/2014JARO01) |
-| 2 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
+| 3 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 2 | [Bartłomiej Krokos](https://www.worldcubeassociation.org/persons/2017KROK01) |
 | 2 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) |
 | 2 | [Robert Cegiel](https://www.worldcubeassociation.org/persons/2017CEGI01) |
@@ -214,6 +211,9 @@
 | 2 | [Janusz Łebkowski](https://www.worldcubeassociation.org/persons/2022LEBK01) |
 | 2 | [Tomasz Szubert](https://www.worldcubeassociation.org/persons/2022SZUB02) |
 | 2 | [Martyna Jarosz](https://www.worldcubeassociation.org/persons/2022JARO01) |
+| 2 | [Sylwester Jaroszewski](https://www.worldcubeassociation.org/persons/2014JARO01) |
+| 2 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
+| 2 | [Piotr Gabara](https://www.worldcubeassociation.org/persons/2024GABA02) |
 | 2 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) |
 | 2 | [Maksymilian Misiak](https://www.worldcubeassociation.org/persons/2017MISI01) |
 | 2 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) |
@@ -225,9 +225,6 @@
 | 1 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) |
 | 1 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
 | 1 | [Witold Sołtysik](https://www.worldcubeassociation.org/persons/2015SOLT03) |
-| 1 | Uniwersyteckie l Liceum Ogólnokształcące im. Juliusza Słowackiego |
-| 1 | [Daniel Śliwa](https://www.worldcubeassociation.org/persons/2024SLIW01) |
-| 1 | Andrzej Dyrka |
 | 1 | [Marcin Zabiegaj](https://www.worldcubeassociation.org/persons/2014ZABI01) |
 | 1 | [Jakub Hibszer](https://www.worldcubeassociation.org/persons/2018HIBS01) |
 | 1 | [Cyprian Kalbarczyk](https://www.worldcubeassociation.org/persons/2016KALB01) |
@@ -259,17 +256,20 @@
 | 1 | [Roksana Porucznik](https://www.worldcubeassociation.org/persons/2024PORU01) |
 | 1 | [Franciszek Ryba](https://www.worldcubeassociation.org/persons/2023RYBA02) |
 | 1 | [Ewa Piechocka](https://www.worldcubeassociation.org/persons/2023PIEC04) |
+| 1 | Uniwersyteckie l Liceum Ogólnokształcące im. Juliusza Słowackiego |
+| 1 | [Daniel Śliwa](https://www.worldcubeassociation.org/persons/2024SLIW01) |
+| 1 | Andrzej Dyrka |
 
 ### 2023
 
 | Organized | Person |
 | ---: | :--- |
 | 22 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) |
-| 12 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
 | 12 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
+| 12 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
 | 9 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) |
-| 8 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | 8 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) |
+| 8 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | 7 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) |
 | 7 | [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) |
 | 7 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
@@ -299,8 +299,6 @@
 | 1 | [Nikodem Tomaszuk](https://www.worldcubeassociation.org/persons/2018TOMA03) |
 | 1 | [Szymon Juroszek](https://www.worldcubeassociation.org/persons/2017JURO01) |
 | 1 | [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) |
-| 1 | [Ernest Zakrzewski](https://www.worldcubeassociation.org/persons/2011ZAKR01) |
-| 1 | [Witold Sołtysik](https://www.worldcubeassociation.org/persons/2015SOLT03) |
 | 1 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 1 | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) |
 | 1 | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) |
@@ -332,6 +330,8 @@
 | 1 | [Alicja Kowalska](https://www.worldcubeassociation.org/persons/2023KOWA02) |
 | 1 | Michał Kantor |
 | 1 | [Roksana Porucznik](https://www.worldcubeassociation.org/persons/2024PORU01) |
+| 1 | [Ernest Zakrzewski](https://www.worldcubeassociation.org/persons/2011ZAKR01) |
+| 1 | [Witold Sołtysik](https://www.worldcubeassociation.org/persons/2015SOLT03) |
 
 ### 2022
 

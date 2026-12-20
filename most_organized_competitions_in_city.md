@@ -387,15 +387,14 @@ _Total competitions: 6_
 | [Dominik Pasztetnik](https://www.worldcubeassociation.org/persons/2013PASZ01) | 1 |
 | [Radosław Ciuk](https://www.worldcubeassociation.org/persons/2013CIUK01) | 1 |
 
-### Siedlce
+### Świdnik
 _Total competitions: 6_
 
 | Person | Competitions |
 | :--- | ---: |
-| [Hubert Firek](https://www.worldcubeassociation.org/persons/2015FIRE01) | 4 |
-| [Filip Rudnicki](https://www.worldcubeassociation.org/persons/2021RUDN01) | 4 |
-| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 2 |
-| [Aleksander Mydlak](https://www.worldcubeassociation.org/persons/2022MYDL01) | 1 |
+| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 6 |
+| [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 1 |
+| [Przemysław Piątek](https://www.worldcubeassociation.org/persons/2013PITE01) | 1 |
 
 ### Bełchatów
 _Total competitions: 6_
@@ -410,14 +409,15 @@ _Total competitions: 6_
 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 1 |
 | [Zuzanna Nawrot](https://www.worldcubeassociation.org/persons/2025NAWR02) | 1 |
 
-### Świdnik
+### Siedlce
 _Total competitions: 6_
 
 | Person | Competitions |
 | :--- | ---: |
-| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 6 |
-| [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 1 |
-| [Przemysław Piątek](https://www.worldcubeassociation.org/persons/2013PITE01) | 1 |
+| [Hubert Firek](https://www.worldcubeassociation.org/persons/2015FIRE01) | 4 |
+| [Filip Rudnicki](https://www.worldcubeassociation.org/persons/2021RUDN01) | 4 |
+| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 2 |
+| [Aleksander Mydlak](https://www.worldcubeassociation.org/persons/2022MYDL01) | 1 |
 
 ### Chorzów
 _Total competitions: 6_
@@ -546,6 +546,18 @@ _Total competitions: 4_
 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 4 |
 | [Antoni Osman](https://www.worldcubeassociation.org/persons/2024OSMA01) | 4 |
 
+### Żyrardów
+_Total competitions: 4_
+
+| Person | Competitions |
+| :--- | ---: |
+| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 3 |
+| [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) | 3 |
+| [Sylwester Jaroszewski](https://www.worldcubeassociation.org/persons/2014JARO01) | 1 |
+| [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) | 1 |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 1 |
+| [Kamil Więcławek](https://www.worldcubeassociation.org/persons/2014WICA01) | 1 |
+
 ### Pawłowice
 _Total competitions: 4_
 
@@ -650,14 +662,6 @@ _Total competitions: 3_
 | [Rafał Krawczyk](https://www.worldcubeassociation.org/persons/2019KRAW01) | 1 |
 | [Wojciech Weremczuk](https://www.worldcubeassociation.org/persons/2014WERE01) | 1 |
 
-### Pabianice
-_Total competitions: 3_
-
-| Person | Competitions |
-| :--- | ---: |
-| [Michał Pawlak](https://www.worldcubeassociation.org/persons/2008PAWL03) | 2 |
-| [Marek Kurcyus](https://www.worldcubeassociation.org/persons/2005KURC01) | 1 |
-
 ### Tomaszów Mazowiecki
 _Total competitions: 3_
 
@@ -680,17 +684,13 @@ _Total competitions: 3_
 | [Tomasz Szubert](https://www.worldcubeassociation.org/persons/2022SZUB02) | 2 |
 | Stowarzyszenie LIGA NIEZWYKŁYCH | 1 |
 
-### Żyrardów
+### Pabianice
 _Total competitions: 3_
 
 | Person | Competitions |
 | :--- | ---: |
-| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 2 |
-| [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) | 2 |
-| [Sylwester Jaroszewski](https://www.worldcubeassociation.org/persons/2014JARO01) | 1 |
-| [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) | 1 |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 1 |
-| [Kamil Więcławek](https://www.worldcubeassociation.org/persons/2014WICA01) | 1 |
+| [Michał Pawlak](https://www.worldcubeassociation.org/persons/2008PAWL03) | 2 |
+| [Marek Kurcyus](https://www.worldcubeassociation.org/persons/2005KURC01) | 1 |
 
 ### Świerklany
 _Total competitions: 3_

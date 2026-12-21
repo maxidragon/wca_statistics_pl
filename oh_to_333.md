@@ -21,9 +21,9 @@
 | [Szczepan Rozwadowski](https://www.worldcubeassociation.org/persons/2025ROZW02) | 18.77 | 13.86 | 1.35 |
 | [Michał Korbacz](https://www.worldcubeassociation.org/persons/2008KORB01) | 26.77 | 19.59 | 1.37 |
 | [Krzysztof Żerucha](https://www.worldcubeassociation.org/persons/2008ZERU01) | 15.17 | 11.08 | 1.37 |
+| [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) | 8.80 | 6.40 | 1.38 |
 | [Piotr Michał Padlewski](https://www.worldcubeassociation.org/persons/2008PADL01) | 18.33 | 13.26 | 1.38 |
 | [Monika Gondorowicz](https://www.worldcubeassociation.org/persons/2014GOND02) | 21.91 | 15.82 | 1.39 |
-| [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) | 8.95 | 6.40 | 1.40 |
 | [Maciej Jagiełło](https://www.worldcubeassociation.org/persons/2009JAGI01) | 20.66 | 14.73 | 1.40 |
 
 

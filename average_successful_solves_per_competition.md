@@ -1,14 +1,14 @@
 ## Average number of successful solves per competition
 
 *Note: Counts successful individual attempts (value > 0). DNS and empty attempts are excluded. Minimum 20 competitions required.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | Person | Avg. successful | Total successful | Competitions |
 | :--- | ---: | ---: | ---: |
 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) | 95.41 | 9541 | 100 |
 | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | 85.34 | 4523 | 53 |
 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 84.22 | 7327 | 87 |
-| [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) | 79.28 | 4598 | 58 |
+| [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) | 79.75 | 4705 | 59 |
 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 76.50 | 17747 | 232 |
 | [Oskar Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2018HANU02) | 76.15 | 6930 | 91 |
 | [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) | 75.10 | 5332 | 71 |
@@ -22,18 +22,18 @@
 | [Aleksander Sołonczak](https://www.worldcubeassociation.org/persons/2022SOLO01) | 70.05 | 6655 | 95 |
 | [Natan Suslowicz](https://www.worldcubeassociation.org/persons/2021SUSL01) | 69.58 | 3340 | 48 |
 | [Mateusz Szulik](https://www.worldcubeassociation.org/persons/2017SZUL01) | 68.41 | 4789 | 70 |
-| [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 67.51 | 6211 | 92 |
+| [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 67.65 | 6291 | 93 |
 | [Michał Mlostek](https://www.worldcubeassociation.org/persons/2015MLOS01) | 67.09 | 4562 | 68 |
 | [Maciej Czapiewski](https://www.worldcubeassociation.org/persons/2014CZAP01) | 67.03 | 4156 | 62 |
 | [Ignacy Malinowski](https://www.worldcubeassociation.org/persons/2021MALI02) | 66.34 | 5639 | 85 |
 | [Maciej Skowroński](https://www.worldcubeassociation.org/persons/2021SKOW01) | 66.33 | 2587 | 39 |
-| [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 65.74 | 6311 | 96 |
+| [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 66.13 | 6415 | 97 |
 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 65.41 | 9419 | 144 |
-| [Jakub Majchrzak](https://www.worldcubeassociation.org/persons/2021MAJC01) | 65.16 | 3975 | 61 |
+| [Jakub Majchrzak](https://www.worldcubeassociation.org/persons/2021MAJC01) | 65.35 | 4052 | 62 |
 | [Jakub Wolniewicz](https://www.worldcubeassociation.org/persons/2012WOLN01) | 65.08 | 3189 | 49 |
 | [Igor Łabędź](https://www.worldcubeassociation.org/persons/2021LABE01) | 65.00 | 4550 | 70 |
-| [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 64.62 | 5945 | 92 |
 | [Szymon Malinowski](https://www.worldcubeassociation.org/persons/2013MALI03) | 64.51 | 5612 | 87 |
+| [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 64.30 | 5980 | 93 |
 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) | 64.27 | 9640 | 150 |
 | [Jakub Grzybowski](https://www.worldcubeassociation.org/persons/2017GRZY02) | 64.15 | 1668 | 26 |
 | [Grzegorz Chudzik](https://www.worldcubeassociation.org/persons/2018CHUD02) | 63.89 | 1789 | 28 |
@@ -53,7 +53,7 @@
 | [Adam Janiszewski](https://www.worldcubeassociation.org/persons/2022JANI01) | 60.83 | 1825 | 30 |
 | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) | 60.82 | 6629 | 109 |
 | [Piotr Michał Padlewski](https://www.worldcubeassociation.org/persons/2008PADL01) | 60.46 | 3023 | 50 |
-| [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) | 60.40 | 5376 | 89 |
+| [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) | 60.40 | 5436 | 90 |
 | [Ryszard Kędziora](https://www.worldcubeassociation.org/persons/2022KEDZ01) | 60.32 | 2835 | 47 |
 
 

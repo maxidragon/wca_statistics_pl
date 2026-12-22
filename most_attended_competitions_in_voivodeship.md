@@ -1,44 +1,44 @@
 ## Competitions per voivodeship
 
 *Note: Voivodeships are inferred from competition coordinates (approximate bounding box). *
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### Pomorskie
-_Total competitions: 107_
+_Total competitions: 108_
 
 | Person | Competitions |
 | :--- | ---: |
 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | 94 |
 | [Marcin Stachura](https://www.worldcubeassociation.org/persons/2011STAC01) | 73 |
+| [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) | 70 |
 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 69 |
-| [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) | 69 |
 | [Karolina Wiącek](https://www.worldcubeassociation.org/persons/2008WIAC01) | 64 |
 | [Marcin Jakubowski](https://www.worldcubeassociation.org/persons/2007JAKU01) | 64 |
 | [Kalina Jakubowska](https://www.worldcubeassociation.org/persons/2009BRZE01) | 58 |
-| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 54 |
+| [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) | 55 |
 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 54 |
-| [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) | 54 |
 | [Oskar Kaczmarek](https://www.worldcubeassociation.org/persons/2013KACZ01) | 54 |
-| [Igor Ośmiałowski](https://www.worldcubeassociation.org/persons/2014OMIA01) | 52 |
-| [Marek Pepke](https://www.worldcubeassociation.org/persons/2008PEPK01) | 51 |
+| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 54 |
+| [Igor Ośmiałowski](https://www.worldcubeassociation.org/persons/2014OMIA01) | 53 |
+| [Marek Pepke](https://www.worldcubeassociation.org/persons/2008PEPK01) | 52 |
 | [Patrycja Michalska](https://www.worldcubeassociation.org/persons/2013MICH02) | 49 |
 | [Grzegorz Pacewicz](https://www.worldcubeassociation.org/persons/2014PACE01) | 48 |
 | [Kacper Grzelakowski](https://www.worldcubeassociation.org/persons/2017GRZE01) | 47 |
 | [Kamil Pawlak](https://www.worldcubeassociation.org/persons/2006PAWL01) | 47 |
 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | 46 |
+| [Przemysław Kanarski](https://www.worldcubeassociation.org/persons/2019KANA04) | 42 |
 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | 41 |
-| [Przemysław Kanarski](https://www.worldcubeassociation.org/persons/2019KANA04) | 41 |
 | [Piotr Frankowski](https://www.worldcubeassociation.org/persons/2006FRAN01) | 41 |
 | [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) | 39 |
-| [Owidiusz Pryk](https://www.worldcubeassociation.org/persons/2008PRYK01) | 37 |
 | [Cezary Mach](https://www.worldcubeassociation.org/persons/2018MACH04) | 37 |
+| [Owidiusz Pryk](https://www.worldcubeassociation.org/persons/2008PRYK01) | 37 |
+| [Julian Helowicz](https://www.worldcubeassociation.org/persons/2023HELO01) | 37 |
 | [Alan Żeromski](https://www.worldcubeassociation.org/persons/2018ZERO01) | 37 |
-| [Julian Helowicz](https://www.worldcubeassociation.org/persons/2023HELO01) | 36 |
-| [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 36 |
+| [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 37 |
 | [Sebastian Kowalewski](https://www.worldcubeassociation.org/persons/2013KOWA01) | 35 |
 | [Joanna Kierznikiewicz](https://www.worldcubeassociation.org/persons/2022KIER01) | 35 |
-| [Tomasz Żołnowski](https://www.worldcubeassociation.org/persons/2005ZOLN01) | 34 |
+| [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 34 |
 
 ### Śląskie
 _Total competitions: 83_
@@ -77,7 +77,7 @@ _Total competitions: 83_
 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 28 |
 
 ### Mazowieckie
-_Total competitions: 80_
+_Total competitions: 81_
 
 | Person | Competitions |
 | :--- | ---: |
@@ -85,31 +85,31 @@ _Total competitions: 80_
 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 59 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 48 |
 | [Arkadiusz Abramowski](https://www.worldcubeassociation.org/persons/2014ABRA01) | 47 |
-| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 44 |
+| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 45 |
+| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 35 |
 | [Joanna Hołdakowska](https://www.worldcubeassociation.org/persons/2016HOLD04) | 35 |
 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 35 |
-| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 34 |
-| [Michał Denkiewicz](https://www.worldcubeassociation.org/persons/2021DENK01) | 33 |
-| [Robert Ślesicki](https://www.worldcubeassociation.org/persons/2019SLES02) | 33 |
+| [Robert Ślesicki](https://www.worldcubeassociation.org/persons/2019SLES02) | 34 |
+| [Michał Denkiewicz](https://www.worldcubeassociation.org/persons/2021DENK01) | 34 |
+| [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) | 33 |
 | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) | 32 |
-| [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) | 32 |
 | [Jakub Bartos](https://www.worldcubeassociation.org/persons/2014BART06) | 31 |
+| [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) | 30 |
+| [Szymon Jaworski](https://www.worldcubeassociation.org/persons/2021JAWO01) | 30 |
+| [Antoni Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ04) | 30 |
+| [Bartosz Łebkowski](https://www.worldcubeassociation.org/persons/2021LEBK01) | 29 |
 | [Marcin Dołoto](https://www.worldcubeassociation.org/persons/2021DOLO01) | 29 |
-| [Antoni Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ04) | 29 |
-| [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) | 29 |
-| [Szymon Jaworski](https://www.worldcubeassociation.org/persons/2021JAWO01) | 29 |
-| [Bartosz Łebkowski](https://www.worldcubeassociation.org/persons/2021LEBK01) | 28 |
 | [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) | 28 |
+| [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) | 26 |
 | [Przemysław Kaleta](https://www.worldcubeassociation.org/persons/2012KALE01) | 26 |
 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 26 |
 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 26 |
-| [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) | 25 |
+| [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 25 |
 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 25 |
 | [Kacper Jędrzejuk](https://www.worldcubeassociation.org/persons/2019JEDR01) | 25 |
 | [Stanisław Ożyński](https://www.worldcubeassociation.org/persons/2022OZYN01) | 24 |
-| [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 24 |
-| [Hubert Firek](https://www.worldcubeassociation.org/persons/2015FIRE01) | 23 |
-| [Victor Kiziukiewicz](https://www.worldcubeassociation.org/persons/2023KIZI01) | 23 |
+| [Victor Kiziukiewicz](https://www.worldcubeassociation.org/persons/2023KIZI01) | 24 |
+| [Hubert Firek](https://www.worldcubeassociation.org/persons/2015FIRE01) | 24 |
 | [Krzysztof Pietrusiak](https://www.worldcubeassociation.org/persons/2019PIET01) | 23 |
 
 ### Lubelskie

@@ -1,7 +1,7 @@
 ## Most records delegated
 
 *Note: Counts records achieved in competitions where the Polish Delegate was listed.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | Records | WR | CR | NR | Delegate |
 | ---: | ---: | ---: | ---: | :--- |
@@ -12,8 +12,8 @@
 | 164 | 16 | 19 | 129 | [Zbigniew Zborowski](https://www.worldcubeassociation.org/persons/2003ZBOR02) |
 | 159 | 11 | 8 | 140 | [Piotr Trząski](https://www.worldcubeassociation.org/persons/2012TRZA01) |
 | 134 | 4 | 25 | 105 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
+| 133 | 6 | 10 | 117 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) |
 | 131 | 2 | 14 | 115 | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) |
-| 130 | 5 | 10 | 115 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) |
 | 107 | 4 | 2 | 101 | [Radosław Drozdowicz](https://www.worldcubeassociation.org/persons/2012DROZ02) |
 | 99 | 10 | 13 | 76 | [Tomasz Żołnowski](https://www.worldcubeassociation.org/persons/2005ZOLN01) |
 | 94 | 12 | 15 | 67 | [Adam Joks](https://www.worldcubeassociation.org/persons/2005JOKS01) |
@@ -27,11 +27,11 @@
 | 20 | 3 | 6 | 11 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) |
 | 19 | 4 | 7 | 8 | [Stefan Łapicki](https://www.worldcubeassociation.org/persons/2006LAPI01) |
 | 6 | 1 | 0 | 5 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
+| 5 | 2 | 0 | 3 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) |
 | 5 | 1 | 3 | 1 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) |
+| 5 | 2 | 0 | 3 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) |
 | 3 | 1 | 1 | 1 | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) |
 | 2 | 0 | 1 | 1 | [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) |
-| 2 | 1 | 0 | 1 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) |
-| 2 | 1 | 0 | 1 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) |
 | 1 | 0 | 0 | 1 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) |
 
 

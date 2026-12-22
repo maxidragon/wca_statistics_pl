@@ -1,6 +1,6 @@
 ## Most competitions organized each year
 
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### 2026

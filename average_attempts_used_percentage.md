@@ -1,7 +1,7 @@
 ## Highest average percentage of available attempts used
 
 *Note: For every competition, the available attempts are the sum of the expected solve counts of all its rounds, no matter which events the competitor signed up for. The used attempts are the ones they actually started (DNFs count, DNSs and attempts lost to a cutoff do not). The percentage is the average of those per-competition ratios, while the attempt counts are totals. Competitions abroad are included. Only Polish competitors with at least 20 competitions are included.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | % | Person | Attempted | Available | Competitions |
 | ---: | :--- | ---: | ---: | ---: |
@@ -9,8 +9,8 @@
 | 91.14% | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 7764 | 8612 | 87 |
 | 89.43% | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 7502 | 8614 | 98 |
 | 86.62% | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | 4624 | 5393 | 53 |
-| 84.28% | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 6207 | 7688 | 92 |
-| 83.63% | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) | 4815 | 5967 | 58 |
+| 84.44% | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 6242 | 7723 | 93 |
+| 83.91% | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) | 4926 | 6078 | 59 |
 | 83.52% | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | 11386 | 13981 | 145 |
 | 82.94% | [Szymon Ciepiela](https://www.worldcubeassociation.org/persons/2022CIEP01) | 6339 | 7765 | 85 |
 | 82.25% | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 18458 | 23144 | 232 |
@@ -22,8 +22,8 @@
 | 77.44% | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 9757 | 13220 | 144 |
 | 76.78% | [Filip Śliwa](https://www.worldcubeassociation.org/persons/2022SLIW01) | 4338 | 5762 | 57 |
 | 76.17% | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) | 7866 | 10552 | 114 |
+| 76.16% | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 6710 | 9103 | 97 |
 | 75.96% | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 13557 | 18563 | 208 |
-| 75.96% | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 6604 | 8992 | 96 |
 | 75.69% | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 15114 | 20944 | 237 |
 | 75.07% | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 23262 | 33276 | 427 |
 | 74.94% | [Ryszard Kędziora](https://www.worldcubeassociation.org/persons/2022KEDZ01) | 2926 | 3963 | 47 |
@@ -31,18 +31,18 @@
 | 74.61% | [Maciej Czapiewski](https://www.worldcubeassociation.org/persons/2014CZAP01) | 4262 | 6151 | 62 |
 | 74.45% | [Kacper Jędrzejuk](https://www.worldcubeassociation.org/persons/2019JEDR01) | 1032 | 1671 | 28 |
 | 74.22% | [Antoni Polityło](https://www.worldcubeassociation.org/persons/2023POLI06) | 1245 | 1680 | 20 |
-| 74.12% | [Jakub Majchrzak](https://www.worldcubeassociation.org/persons/2021MAJC01) | 4280 | 6006 | 61 |
+| 74.10% | [Jakub Majchrzak](https://www.worldcubeassociation.org/persons/2021MAJC01) | 4361 | 6117 | 62 |
 | 73.96% | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) | 8230 | 11643 | 112 |
 | 73.47% | [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) | 6143 | 8964 | 108 |
 | 73.14% | [Mateusz Szulik](https://www.worldcubeassociation.org/persons/2017SZUL01) | 4898 | 6895 | 70 |
 | 72.52% | [Tomasz Cepil](https://www.worldcubeassociation.org/persons/2018CEPI01) | 4045 | 5941 | 64 |
 | 72.41% | [Jan Jędrzej Kasprzak](https://www.worldcubeassociation.org/persons/2022KASP03) | 2321 | 3379 | 36 |
-| 72.33% | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 6317 | 8980 | 92 |
+| 72.34% | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 6398 | 9091 | 93 |
 | 72.24% | [Michał Rzewuski](https://www.worldcubeassociation.org/persons/2014RZEW01) | 5959 | 8799 | 90 |
 | 72.24% | [Mateusz Wasil](https://www.worldcubeassociation.org/persons/2018WASI02) | 3181 | 4497 | 48 |
+| 72.04% | [Marcin Wawiórko](https://www.worldcubeassociation.org/persons/2023WAWI01) | 2374 | 3465 | 47 |
 | 71.80% | [Aleksander Sołonczak](https://www.worldcubeassociation.org/persons/2022SOLO01) | 6897 | 9720 | 95 |
 | 71.75% | [Emi Wójcik](https://www.worldcubeassociation.org/persons/2016WOJC04) | 5548 | 8068 | 91 |
-| 71.43% | [Marcin Wawiórko](https://www.worldcubeassociation.org/persons/2023WAWI01) | 2339 | 3430 | 46 |
 | 71.24% | [Szymon Malinowski](https://www.worldcubeassociation.org/persons/2013MALI03) | 5674 | 8201 | 87 |
 | 70.95% | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 13992 | 19811 | 240 |
 | 70.83% | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | 8056 | 11909 | 124 |
@@ -54,7 +54,7 @@
 | 69.16% | [Ignacy Malinowski](https://www.worldcubeassociation.org/persons/2021MALI02) | 5859 | 8695 | 85 |
 | 69.06% | [Michał Mlostek](https://www.worldcubeassociation.org/persons/2015MLOS01) | 4743 | 7162 | 68 |
 | 68.98% | [Dawid Kowalczyk](https://www.worldcubeassociation.org/persons/2023KOWA07) | 1381 | 2130 | 29 |
-| 68.41% | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 17189 | 26250 | 286 |
+| 68.46% | [Victor Kiziukiewicz](https://www.worldcubeassociation.org/persons/2023KIZI01) | 1960 | 3321 | 40 |
 
 
 <a href="https://github.com/maxidragon/wca_statistics_pl" class="github-corner" aria-label="View source on Github"><svg width="80" height="80" viewBox="0 0 250 250" style="fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;" aria-hidden="true"><path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a><style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>

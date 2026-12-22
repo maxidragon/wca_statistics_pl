@@ -1,7 +1,7 @@
 ## Most delegated and organized competitions each year
 
 *Note: This statistic shows how many of the competitions delegated by each Polish delegate in a given year were also organized by them.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### 2026
@@ -9,9 +9,9 @@
 | Delegated & organized | Delegated | Share | Person |
 | ---: | ---: | ---: | :--- |
 | 1 | 1 | 100.0% | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) |
-| 14 | 17 | 82.4% | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
+| 15 | 18 | 83.3% | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
 | 27 | 33 | 81.8% | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
-| 4 | 5 | 80.0% | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) |
+| 4 | 6 | 66.7% | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) |
 | 16 | 25 | 64.0% | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
 | 4 | 7 | 57.1% | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
 | 13 | 23 | 56.5% | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
@@ -19,12 +19,12 @@
 | 5 | 16 | 31.3% | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) |
 | 1 | 31 | 3.2% | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) |
 | 0 | 2 | 0.0% | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) |
-| 0 | 11 | 0.0% | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) |
+| 0 | 12 | 0.0% | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) |
 | 0 | 3 | 0.0% | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) |
-| 0 | 4 | 0.0% | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) |
+| 0 | 5 | 0.0% | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) |
 | 0 | 3 | 0.0% | [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) |
 | 0 | 3 | 0.0% | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) |
-| 0 | 4 | 0.0% | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) |
+| 0 | 5 | 0.0% | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) |
 
 ### 2025
 

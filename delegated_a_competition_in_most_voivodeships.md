@@ -1,7 +1,7 @@
 ## Delegated competitions in most voivodeships in Poland
 
 *Note: Voivodeships are inferred from competition coordinates (approximate bounding box). Only Polish delegates and Polish competitions with posted results are included.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | Delegate | Delegated | Missed | Missed Voivodeships | Completed At |
 | :--- | ---: | ---: | :--- | :--- |
@@ -25,9 +25,9 @@
 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) | 7 | 9 | kujawsko-pomorskie, lubelskie, lubuskie, małopolskie, podkarpackie, podlaskie, wielkopolskie, śląskie, świętokrzyskie |  |
 | [Piotr Kózka](https://www.worldcubeassociation.org/persons/2005KOZK01) | 6 | 10 | dolnośląskie, kujawsko-pomorskie, lubelskie, lubuskie, podkarpackie, podlaskie, warmińsko-mazurskie, wielkopolskie, zachodniopomorskie, świętokrzyskie |  |
 | [Adam Joks](https://www.worldcubeassociation.org/persons/2005JOKS01) | 5 | 11 | lubelskie, lubuskie, małopolskie, opolskie, podkarpackie, podlaskie, warmińsko-mazurskie, zachodniopomorskie, łódzkie, śląskie, świętokrzyskie |  |
+| [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | 5 | 11 | dolnośląskie, kujawsko-pomorskie, lubelskie, lubuskie, małopolskie, podlaskie, warmińsko-mazurskie, wielkopolskie, zachodniopomorskie, łódzkie, świętokrzyskie |  |
 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | 4 | 12 | dolnośląskie, kujawsko-pomorskie, lubelskie, lubuskie, małopolskie, podlaskie, warmińsko-mazurskie, wielkopolskie, zachodniopomorskie, łódzkie, śląskie, świętokrzyskie |  |
 | [Owidiusz Pryk](https://www.worldcubeassociation.org/persons/2008PRYK01) | 4 | 12 | dolnośląskie, lubuskie, mazowieckie, małopolskie, opolskie, podkarpackie, podlaskie, warmińsko-mazurskie, wielkopolskie, zachodniopomorskie, łódzkie, świętokrzyskie |  |
-| [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | 4 | 12 | dolnośląskie, kujawsko-pomorskie, lubelskie, lubuskie, mazowieckie, małopolskie, podlaskie, warmińsko-mazurskie, wielkopolskie, zachodniopomorskie, łódzkie, świętokrzyskie |  |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 3 | 13 | dolnośląskie, kujawsko-pomorskie, lubuskie, małopolskie, opolskie, podkarpackie, podlaskie, warmińsko-mazurskie, wielkopolskie, zachodniopomorskie, łódzkie, śląskie, świętokrzyskie |  |
 | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) | 2 | 14 | dolnośląskie, kujawsko-pomorskie, lubelskie, lubuskie, mazowieckie, małopolskie, opolskie, podkarpackie, podlaskie, warmińsko-mazurskie, wielkopolskie, zachodniopomorskie, śląskie, świętokrzyskie |  |
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | 2 | 14 | dolnośląskie, kujawsko-pomorskie, lubelskie, lubuskie, mazowieckie, małopolskie, podkarpackie, podlaskie, pomorskie, warmińsko-mazurskie, wielkopolskie, zachodniopomorskie, łódzkie, świętokrzyskie |  |

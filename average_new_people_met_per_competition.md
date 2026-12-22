@@ -1,7 +1,7 @@
 ## Highest average number of new people met per competition
 
 *Note: Divides all unique co-competitors met across a competitor's career by their number of competitions. A co-competitor is someone of any nationality who recorded a result at the same competition, and each person counts only once. Minimum 20 competitions required.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | Avg. new people | Unique people | Competitions | Person |
 | ---: | ---: | ---: | :--- |
@@ -17,7 +17,7 @@
 | 92.91 | 2137 | 23 | [Aleksy Stojek](https://www.worldcubeassociation.org/persons/2023STOJ04) |
 | 90.55 | 1811 | 20 | [Adrian Rodziewicz](https://www.worldcubeassociation.org/persons/2023RODZ01) |
 | 89.83 | 2066 | 23 | [Aleksander Dryjański](https://www.worldcubeassociation.org/persons/2023DRYJ01) |
-| 89.39 | 2056 | 23 | [Borys Pałczyński](https://www.worldcubeassociation.org/persons/2023PALC01) |
+| 89.79 | 2155 | 24 | [Borys Pałczyński](https://www.worldcubeassociation.org/persons/2023PALC01) |
 | 89.18 | 4459 | 50 | [Michał Kopeć](https://www.worldcubeassociation.org/persons/2020KOPE01) |
 | 88.95 | 1779 | 20 | [Bartosz Krzysztoszek](https://www.worldcubeassociation.org/persons/2017KRZY01) |
 | 84.55 | 1860 | 22 | [Remigiusz Wingert](https://www.worldcubeassociation.org/persons/2024WING03) |
@@ -26,13 +26,13 @@
 | 81.90 | 1720 | 21 | [Marcin Popławski](https://www.worldcubeassociation.org/persons/2014POPA01) |
 | 81.85 | 2210 | 27 | [Stefan Pokrycki](https://www.worldcubeassociation.org/persons/2024POKR01) |
 | 80.96 | 1862 | 23 | [Maksym Wingert](https://www.worldcubeassociation.org/persons/2024WING02) |
-| 80.71 | 4681 | 58 | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) |
 | 80.29 | 1927 | 24 | [Antoni Firlej](https://www.worldcubeassociation.org/persons/2023FIRL01) |
+| 80.10 | 4726 | 59 | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) |
 | 79.83 | 2315 | 29 | [Tomasz Odelga](https://www.worldcubeassociation.org/persons/2021ODEL01) |
 | 78.04 | 2107 | 27 | [Tomek Thinlay](https://www.worldcubeassociation.org/persons/2025THIN01) |
 | 78.02 | 3823 | 49 | [Przemysław Malinowski](https://www.worldcubeassociation.org/persons/2022MALI01) |
 | 76.86 | 3766 | 49 | [Jarosław Chodyniecki](https://www.worldcubeassociation.org/persons/2018CHOD01) |
-| 76.59 | 2987 | 39 | [Victor Kiziukiewicz](https://www.worldcubeassociation.org/persons/2023KIZI01) |
+| 75.58 | 3023 | 40 | [Victor Kiziukiewicz](https://www.worldcubeassociation.org/persons/2023KIZI01) |
 | 75.12 | 2554 | 34 | [Marta Radziwanowska](https://www.worldcubeassociation.org/persons/2022RADZ01) |
 | 74.52 | 1714 | 23 | [Felix Rejent](https://www.worldcubeassociation.org/persons/2022REJE01) |
 | 74.52 | 1714 | 23 | [Gustaw Rejent](https://www.worldcubeassociation.org/persons/2022REJE02) |
@@ -48,8 +48,8 @@
 | 71.42 | 2357 | 33 | [Bartosz Bździel](https://www.worldcubeassociation.org/persons/2010BZDZ01) |
 | 70.53 | 7053 | 100 | [Jakub Hibszer](https://www.worldcubeassociation.org/persons/2018HIBS01) |
 | 69.95 | 1469 | 21 | [Wiktor Zegadło](https://www.worldcubeassociation.org/persons/2017ZEGA01) |
-| 69.35 | 4508 | 65 | [Ada Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD01) |
 | 69.32 | 1525 | 22 | [Szymon Plesniak](https://www.worldcubeassociation.org/persons/2024PLES01) |
+| 69.24 | 4570 | 66 | [Ada Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD01) |
 | 68.17 | 4840 | 71 | [Eryk Kasperek](https://www.worldcubeassociation.org/persons/2021KASP01) |
 | 66.66 | 2133 | 32 | [Szymon Musiał](https://www.worldcubeassociation.org/persons/2018MUSI03) |
 | 65.94 | 2374 | 36 | [Jan Jędrzej Kasprzak](https://www.worldcubeassociation.org/persons/2022KASP03) |
@@ -57,7 +57,7 @@
 | 65.72 | 1643 | 25 | [Patryk Szewczyk](https://www.worldcubeassociation.org/persons/2012SZEW01) |
 | 65.41 | 1439 | 22 | [Paweł Wojciechowski](https://www.worldcubeassociation.org/persons/2016WOJC02) |
 | 65.15 | 2215 | 34 | [Mikołaj Świątek](https://www.worldcubeassociation.org/persons/2023SWIA01) |
-| 64.46 | 5737 | 89 | [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) |
+| 64.40 | 5796 | 90 | [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) |
 | 64.39 | 2318 | 36 | [Krystian Kalicki](https://www.worldcubeassociation.org/persons/2023KALI10) |
 | 64.12 | 2052 | 32 | [Zofia Węgrzynowska](https://www.worldcubeassociation.org/persons/2024WEGR01) |
 | 63.98 | 3455 | 54 | [Ernest Zakrzewski](https://www.worldcubeassociation.org/persons/2011ZAKR01) |
@@ -67,9 +67,9 @@
 | 62.81 | 5339 | 85 | [Ignacy Malinowski](https://www.worldcubeassociation.org/persons/2021MALI02) |
 | 62.70 | 7775 | 124 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) |
 | 61.84 | 2288 | 37 | [Adam Gottscholl](https://www.worldcubeassociation.org/persons/2013GOTT01) |
-| 61.33 | 5642 | 92 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) |
-| 61.18 | 2325 | 38 | [Nikodem Olik](https://www.worldcubeassociation.org/persons/2024OLIK01) |
+| 61.27 | 5698 | 93 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) |
 | 61.09 | 2138 | 35 | [Maksymilian Sysak](https://www.worldcubeassociation.org/persons/2024SYSA01) |
+| 60.95 | 2377 | 39 | [Nikodem Olik](https://www.worldcubeassociation.org/persons/2024OLIK01) |
 | 60.76 | 1276 | 21 | [Mikołaj Zubowicz](https://www.worldcubeassociation.org/persons/2015ZUBO01) |
 | 60.36 | 1328 | 22 | [Filip Zowczak](https://www.worldcubeassociation.org/persons/2012ZOWC01) |
 | 59.76 | 2271 | 38 | [Dominik Unijewski](https://www.worldcubeassociation.org/persons/2017UNIJ01) |
@@ -80,7 +80,7 @@
 | 58.60 | 3106 | 53 | [Bart Sekulski](https://www.worldcubeassociation.org/persons/2013SEKU01) |
 | 58.11 | 2208 | 38 | [Aleksander Skrzypczak](https://www.worldcubeassociation.org/persons/2024SKRZ01) |
 | 57.95 | 1217 | 21 | [Filip Wyczyński](https://www.worldcubeassociation.org/persons/2018WYCZ01) |
-| 57.48 | 1667 | 29 | [Mikołaj Molski](https://www.worldcubeassociation.org/persons/2015MOLS01) |
+| 57.73 | 1732 | 30 | [Mikołaj Molski](https://www.worldcubeassociation.org/persons/2015MOLS01) |
 | 57.35 | 4301 | 75 | [Aleksander Arefiew](https://www.worldcubeassociation.org/persons/2016AREF01) |
 | 57.02 | 5189 | 91 | [Radosław Drozdowicz](https://www.worldcubeassociation.org/persons/2012DROZ02) |
 | 56.83 | 3296 | 58 | [Stanisław Dąbrowski](https://www.worldcubeassociation.org/persons/2016DABR03) |
@@ -99,10 +99,10 @@
 | 55.59 | 1612 | 29 | [Marcin Karczmarz](https://www.worldcubeassociation.org/persons/2023KARC01) |
 | 55.30 | 8295 | 150 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) |
 | 55.30 | 2212 | 40 | [Tymon Sozański](https://www.worldcubeassociation.org/persons/2022SOZA01) |
-| 55.28 | 4588 | 83 | [Michał Denkiewicz](https://www.worldcubeassociation.org/persons/2021DENK01) |
 | 55.05 | 1211 | 22 | [Dominik Pasztetnik](https://www.worldcubeassociation.org/persons/2013PASZ01) |
+| 54.95 | 4616 | 84 | [Michał Denkiewicz](https://www.worldcubeassociation.org/persons/2021DENK01) |
 | 54.89 | 2086 | 38 | [Igor Wojciech Wawrzynski](https://www.worldcubeassociation.org/persons/2019WAWR01) |
-| 54.73 | 1204 | 22 | [Krzysztof Grabowski](https://www.worldcubeassociation.org/persons/2021GRAB01) |
+| 54.87 | 1262 | 23 | [Krzysztof Grabowski](https://www.worldcubeassociation.org/persons/2021GRAB01) |
 | 54.54 | 1527 | 28 | [Wojciech Wójcik](https://www.worldcubeassociation.org/persons/2013WOJC03) |
 | 54.51 | 6323 | 116 | [Adam Chodyniecki](https://www.worldcubeassociation.org/persons/2017CHOD02) |
 

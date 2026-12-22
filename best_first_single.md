@@ -1,7 +1,7 @@
 ## Best first single
 
 *Note: In other words, it's the best first time done when participating for the first time in the given event.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### 3x3x3 Cube
@@ -32,7 +32,7 @@
 | 2.38 | [Gabriel Kopciuch](https://www.worldcubeassociation.org/persons/2023KOPC01) |
 | 2.41 | [Wiktoria Kulesz](https://www.worldcubeassociation.org/persons/2022KULE02) |
 | 2.67 | [Mateusz Łaziński](https://www.worldcubeassociation.org/persons/2022LAZI02) |
-| 2.69 | [Jakub Żogała](https://www.worldcubeassociation.org/persons/2021ZOGA01) |
+| 2.69 | [Andrzej Moskal](https://www.worldcubeassociation.org/persons/2022MOSK01) |
 
 ### 4x4x4 Cube
 
@@ -118,11 +118,11 @@
 | 29 | [Ignacy Malinowski](https://www.worldcubeassociation.org/persons/2021MALI02) |
 | 29 | [Krzysztof Pietrusiak](https://www.worldcubeassociation.org/persons/2019PIET01) |
 | 30 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) |
+| 31 | [Witold Kordos](https://www.worldcubeassociation.org/persons/2016KORD01) |
 | 31 | [Emi Wójcik](https://www.worldcubeassociation.org/persons/2016WOJC04) |
+| 31 | [Krzysztof Boguszewski](https://www.worldcubeassociation.org/persons/2019BOGU01) |
 | 31 | [Karol Micał](https://www.worldcubeassociation.org/persons/2022MICA03) |
 | 31 | [Anonymous](https://www.worldcubeassociation.org/persons/2017ANON13) |
-| 31 | [Witold Kordos](https://www.worldcubeassociation.org/persons/2016KORD01) |
-| 31 | [Krzysztof Boguszewski](https://www.worldcubeassociation.org/persons/2019BOGU01) |
 
 ### 3x3x3 One-Handed
 
@@ -207,12 +207,12 @@
 | 12.53 | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) |
 | 12.65 | [Szymon Kornatowski](https://www.worldcubeassociation.org/persons/2017KORN03) |
 | 13.59 | [Franciszek Syguła](https://www.worldcubeassociation.org/persons/2022SYGU01) |
+| 14.04 | [Tomasz Kucharski](https://www.worldcubeassociation.org/persons/2024KUCH02) |
 | 15.26 | [Bartosz Kobyliński](https://www.worldcubeassociation.org/persons/2019KOBY01) |
 | 15.39 | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) |
 | 16.91 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) |
 | 17.07 | [Przemysław Rudziak](https://www.worldcubeassociation.org/persons/2020RUDZ02) |
 | 17.08 | [Mateusz Hardejewicz](https://www.worldcubeassociation.org/persons/2023HARD15) |
-| 17.20 | [Tobiasz Urbanowicz](https://www.worldcubeassociation.org/persons/2019URBA01) |
 
 ### 4x4x4 Blindfolded
 

@@ -1,7 +1,7 @@
 ## Most records per delegated competition
 
 *Note: Only Polish delegates included.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | Ratio | Records | Competitions | Delegate |
 | ---: | ---: | ---: | :--- |
@@ -18,20 +18,20 @@
 | 2.53 | 182 | 72 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) |
 | 2.38 | 19 | 8 | [Stefan Łapicki](https://www.worldcubeassociation.org/persons/2006LAPI01) |
 | 2.03 | 445 | 219 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
-| 2.00 | 130 | 65 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) |
+| 2.02 | 133 | 66 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) |
 | 1.79 | 131 | 73 | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) |
 | 1.74 | 250 | 144 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
-| 1.00 | 5 | 5 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) |
+| 1.00 | 5 | 5 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) |
 | 1.00 | 1 | 1 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) |
 | 1.00 | 3 | 3 | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) |
+| 1.00 | 5 | 5 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) |
 | 0.93 | 56 | 60 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) |
 | 0.92 | 134 | 146 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
+| 0.83 | 5 | 6 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) |
 | 0.75 | 6 | 8 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
 | 0.67 | 2 | 3 | [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) |
-| 0.61 | 20 | 33 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
+| 0.59 | 20 | 34 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
 | 0.53 | 20 | 38 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) |
-| 0.50 | 2 | 4 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) |
-| 0.50 | 2 | 4 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) |
 | 0.48 | 24 | 50 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
 
 

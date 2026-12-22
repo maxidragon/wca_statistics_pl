@@ -1,7 +1,7 @@
 ## Average of 5
 
 *Note: 5 consecutive official attempts are considered. Only people from top 200 single are taken into account.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### 3x3x3 Cube
@@ -23,7 +23,7 @@
 
 | Ao5 | Person | Times |
 | ---: | :--- | :--- |
-| 0.86 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 0.81, 0.77, 1.08, 0.89, 0.89 |
+| 0.83 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 0.84, DNF, 0.65, 0.73, 0.93 |
 | 0.93 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | 0.91, 1.39, 0.90, 0.94, 0.95 |
 | 0.99 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 0.93, 0.65, 0.95, 1.40, 1.10 |
 | 1.06 | [Igor Gładysz](https://www.worldcubeassociation.org/persons/2022GLAD01) | 0.97, 1.00, 2.00, 1.07, 1.11 |
@@ -69,12 +69,12 @@
 | Ao5 | Person | Times |
 | ---: | :--- | :--- |
 | 1:05.56 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 1:04.67, 1:03.99, 1:10.90, 1:08.01, 1:02.36 |
+| 1:23.30 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 1:19.53, 1:23.20, 1:26.50, 1:24.74, 1:21.96 |
 | 1:23.69 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 1:22.90, 1:20.19, 1:33.59, 1:20.97, 1:27.19 |
 | 1:24.17 | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | 1:25.02, 1:26.17, 1:15.21, 1:32.17, 1:21.32 |
-| 1:25.39 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 1:31.14, 1:29.32, 1:23.66, 1:19.53, 1:23.20 |
 | 1:26.10 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 1:26.22, 1:24.92, 1:26.49, 1:36.90, 1:25.60 |
 | 1:26.33 | [Maciej Skowroński](https://www.worldcubeassociation.org/persons/2021SKOW01) | 1:21.22, 1:28.52, 1:29.24, 1:29.97, 1:19.96 |
-| 1:26.73 | [Jan Woźniak](https://www.worldcubeassociation.org/persons/2021WOZN01) | 1:31.48, 1:23.32, 1:29.64, 1:27.22, 1:19.73 |
+| 1:26.62 | [Jan Woźniak](https://www.worldcubeassociation.org/persons/2021WOZN01) | 1:27.22, 1:19.73, 1:33.62, 1:27.06, 1:25.58 |
 | 1:28.48 | [Mateusz Szulik](https://www.worldcubeassociation.org/persons/2017SZUL01) | 1:30.44, 1:26.02, 1:36.10, 1:26.64, 1:28.37 |
 | 1:28.96 | [Oliwier Tkaczyk](https://www.worldcubeassociation.org/persons/2017TKAC04) | 1:27.88, 1:38.60, 1:31.44, 1:19.05, 1:27.56 |
 | 1:29.98 | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 1:31.05, 1:37.35, 1:26.50, 1:26.96, 1:31.93 |
@@ -85,9 +85,9 @@
 | ---: | :--- | :--- |
 | 1:41.35 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 1:51.35, 1:40.86, 1:34.32, 1:40.80, 1:42.38 |
 | 2:03.43 | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | 2:10.17, 2:04.38, 1:59.51, 2:05.78, 2:00.14 |
+| 2:08.39 | [Jan Woźniak](https://www.worldcubeassociation.org/persons/2021WOZN01) | 2:19.81, 2:12.23, 2:09.11, 2:03.79, 2:03.82 |
 | 2:08.45 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 2:19.91, 2:11.06, 2:05.74, 2:08.56, 2:01.02 |
 | 2:09.44 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 2:11.55, 2:17.52, 2:08.81, 2:03.03, 2:07.97 |
-| 2:10.42 | [Jan Woźniak](https://www.worldcubeassociation.org/persons/2021WOZN01) | 2:01.31, 2:13.17, 2:08.46, 2:12.93, 2:09.87 |
 | 2:11.56 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 2:15.11, 2:11.00, 2:12.81, 2:10.88, 2:08.39 |
 | 2:13.73 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 2:11.32, 2:16.79, 2:13.08, 2:39.40, 2:07.11 |
 | 2:18.60 | [Gabriel Rejdych](https://www.worldcubeassociation.org/persons/2020REJD01) | 2:15.06, 2:19.12, 2:35.08, 2:21.62, 2:12.97 |

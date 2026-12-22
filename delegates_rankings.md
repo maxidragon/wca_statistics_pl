@@ -1,7 +1,7 @@
 ## Delegates rankings
 
 *Note: Only current delegates (including trainees) are taken into account.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -286,7 +286,7 @@
 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | **52.78** | [Stork Cubing Przygodzice 2026](https://www.worldcubeassociation.org/competitions/StorkCubingPrzygodzice2026) | 52.78, 56.07, DNF, 1:01.72, 58.82 |
 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | **53.64** | [Warsaw Cube Masters 2023](https://www.worldcubeassociation.org/competitions/WarsawCubeMasters2023) | 1:02.09, 1:08.90, 1:01.64, 53.64, 1:01.98 |
 | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) | **53.68** | [WIW at Opole 2026](https://www.worldcubeassociation.org/competitions/WIWatOpole2026) | 1:05.59, 53.68, 1:05.34, 1:14.60, 1:10.82 |
-| [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | **58.68** | [Warm Up Dębica 2026](https://www.worldcubeassociation.org/competitions/WarmUpDebica2026) | 1:10.40, 1:03.51, 1:08.99, 58.68, 1:04.27 |
+| [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | **56.50** | [Cube4fun Żyrardów 2026](https://www.worldcubeassociation.org/competitions/Cube4funZyrardow2026) | 1:07.54, 56.50, 1:09.32, 1:05.26, 1:12.24 |
 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | **58.79** | [BrizZon Side Open II 2026](https://www.worldcubeassociation.org/competitions/BrizZonSideOpenII2026) | 1:12.97, 1:12.28, 1:14.69, 58.79, 1:14.56 |
 
 ### Megaminx - Average
@@ -332,7 +332,7 @@
 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) | **4.87** | [WCA European Championship 2022](https://www.worldcubeassociation.org/competitions/Euro2022) | 6.48, 5.32, 5.16, 4.06, 4.12 |
 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | **4.99** | [Olsztyn Spring Open 2026](https://www.worldcubeassociation.org/competitions/OlsztynSpringOpen2026) | 5.90, 4.38, 4.69, 3.83, 11.95 |
 | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) | **5.00** | [Cube Factory League Zgierz 2026](https://www.worldcubeassociation.org/competitions/CubeFactoryLeagueZgierz2026) | 13.04, 4.91, 5.60, 4.44, 4.50 |
-| [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | **5.89** | [Dragon Cubing 2023](https://www.worldcubeassociation.org/competitions/DragonCubing2023) | 3.80, 5.25, 5.71, 6.72, 6.96 |
+| [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | **5.84** | [Cube4fun Żyrardów 2026](https://www.worldcubeassociation.org/competitions/Cube4funZyrardow2026) | 6.46, 5.31, 7.49, 4.91, 5.74 |
 
 ### Clock - Single
 
@@ -375,8 +375,8 @@
 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | **2.05** | [Giżycko Open 2023](https://www.worldcubeassociation.org/competitions/GizyckoOpen2023) | 6.72, 8.03, 5.86, 2.05, 7.93 |
 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **2.16** | [Polish Championship 2022](https://www.worldcubeassociation.org/competitions/PolishChampionship2022) | 2.16, 7.29, 2.41, 6.01, 4.15 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **2.23** | [WLS Marzec 2026](https://www.worldcubeassociation.org/competitions/WLSMarzec2026) | 3.56, 4.17, 3.53, 2.23, 6.84 |
+| [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | **2.47** | [Cube4fun Żyrardów 2026](https://www.worldcubeassociation.org/competitions/Cube4funZyrardow2026) | 2.47, 5.76, 8.52, 5.55, 5.16 |
 | [Hubert Hanusiak](https://www.worldcubeassociation.org/persons/2013HANU01) | **2.74** | [WLS Marzec 2026](https://www.worldcubeassociation.org/competitions/WLSMarzec2026) | 2.74, 15.94, 6.82, 12.17, 5.50 |
-| [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) | **3.08** | [Opole Cubing Day 2026](https://www.worldcubeassociation.org/competitions/OpoleCubingDay2026) | 4.99, 5.94, 3.08, 6.31, 6.57 |
 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **3.30** | [CFL Brzeziny Spring Open 2024](https://www.worldcubeassociation.org/competitions/CFLBrzezinySpringOpen2024) | 17.62, 3.30, 7.88, 19.28, 13.31 |
 
 ### Skewb - Average

@@ -1,6 +1,6 @@
 ## Most completed solves
 
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### Competition
@@ -36,10 +36,10 @@
 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | **17747** | 18458 |
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | **16754** | 17189 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | **14031** | 15114 |
-| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **13644** | 14338 |
+| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | **13676** | 14370 |
 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | **13505** | 13992 |
 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | **12837** | 13557 |
-| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | **11672** | 12039 |
+| [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | **11699** | 12070 |
 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | **10794** | 11386 |
 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) | **10461** | 11142 |
 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | **10264** | 10451 |
@@ -57,7 +57,7 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| 2026 | **243267** | 257703 |
+| 2026 | **249585** | 264396 |
 | 2025 | **236931** | 249879 |
 | 2024 | **224448** | 235988 |
 | 2023 | **188218** | 198622 |
@@ -82,22 +82,22 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| 3x3x3 Cube | **400878** | 408800 |
-| 2x2x2 Cube | **261405** | 268573 |
-| Pyraminx | **202212** | 207556 |
-| Skewb | **144311** | 148002 |
-| 4x4x4 Cube | **137446** | 142137 |
-| 3x3x3 One-Handed | **110839** | 114396 |
-| Clock | **87085** | 100667 |
-| Megaminx | **69201** | 71962 |
-| 5x5x5 Cube | **66364** | 68698 |
-| Square-1 | **55335** | 57489 |
-| 6x6x6 Cube | **15905** | 16489 |
-| 3x3x3 Blindfolded | **14921** | 39200 |
-| 7x7x7 Cube | **13476** | 14073 |
+| 3x3x3 Cube | **402229** | 410175 |
+| 2x2x2 Cube | **262169** | 269358 |
+| Pyraminx | **202885** | 208241 |
+| Skewb | **144850** | 148557 |
+| 4x4x4 Cube | **138031** | 142738 |
+| 3x3x3 One-Handed | **111458** | 115034 |
+| Clock | **87558** | 101213 |
+| Megaminx | **69660** | 72455 |
+| 5x5x5 Cube | **66718** | 69082 |
+| Square-1 | **55641** | 57814 |
+| 6x6x6 Cube | **16007** | 16595 |
+| 3x3x3 Blindfolded | **14944** | 39323 |
+| 7x7x7 Cube | **13546** | 14149 |
 | 3x3x3 Fewest Moves | **7192** | 9427 |
 | Magic | **4230** | 4674 |
-| 3x3x3 Multi-Blind | **2534** | 3743 |
+| 3x3x3 Multi-Blind | **2534** | 3744 |
 | 3x3x3 With Feet | **2450** | 2650 |
 | Master Magic | **2181** | 2238 |
 | 4x4x4 Blindfolded | **916** | 3030 |

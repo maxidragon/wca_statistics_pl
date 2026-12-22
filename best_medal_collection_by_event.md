@@ -1,7 +1,7 @@
 ## Best medal collection by event
 
 *Note: All medals are taken into account, no matter where the competition was held.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### 3x3x3 Cube
@@ -13,7 +13,7 @@
 | **86** | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | 46 | 36 | 4 |
 | **81** | [Tomasz Żołnowski](https://www.worldcubeassociation.org/persons/2005ZOLN01) | 41 | 29 | 11 |
 | **77** | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) | 54 | 18 | 5 |
-| **66** | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 38 | 22 | 6 |
+| **67** | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 39 | 22 | 6 |
 | **62** | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) | 49 | 8 | 5 |
 | **59** | [Michał Rzewuski](https://www.worldcubeassociation.org/persons/2014RZEW01) | 34 | 19 | 6 |
 | **48** | [Przemysław Kaleta](https://www.worldcubeassociation.org/persons/2012KALE01) | 18 | 17 | 13 |
@@ -24,7 +24,7 @@
 | Total | Person | Gold | Silver | Bronze |
 | :--: | :--- | :--: | :--: | :--: |
 | **102** | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 35 | 38 | 29 |
-| **75** | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 57 | 13 | 5 |
+| **76** | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 58 | 13 | 5 |
 | **75** | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 14 | 36 | 25 |
 | **61** | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 41 | 13 | 7 |
 | **61** | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) | 37 | 16 | 8 |
@@ -75,8 +75,8 @@
 | **26** | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 16 | 7 | 3 |
 | **25** | [Szymon Malinowski](https://www.worldcubeassociation.org/persons/2013MALI03) | 2 | 12 | 11 |
 | **21** | [Mateusz Szulik](https://www.worldcubeassociation.org/persons/2017SZUL01) | 7 | 4 | 10 |
+| **19** | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 11 | 5 | 3 |
 | **19** | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) | 1 | 5 | 13 |
-| **18** | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 10 | 5 | 3 |
 | **16** | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | 8 | 2 | 6 |
 
 ### 7x7x7 Cube
@@ -90,7 +90,7 @@
 | **31** | [Szymon Malinowski](https://www.worldcubeassociation.org/persons/2013MALI03) | 6 | 19 | 6 |
 | **25** | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 12 | 6 | 7 |
 | **20** | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) | 11 | 6 | 3 |
-| **17** | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 8 | 8 | 1 |
+| **18** | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 9 | 8 | 1 |
 | **16** | [Mateusz Szulik](https://www.worldcubeassociation.org/persons/2017SZUL01) | 4 | 5 | 7 |
 | **15** | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 2 | 8 | 5 |
 
@@ -129,11 +129,11 @@
 | Total | Person | Gold | Silver | Bronze |
 | :--: | :--- | :--: | :--: | :--: |
 | **162** | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 76 | 54 | 32 |
-| **95** | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) | 68 | 20 | 7 |
+| **96** | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) | 69 | 20 | 7 |
 | **87** | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) | 63 | 19 | 5 |
 | **86** | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 14 | 40 | 32 |
 | **68** | [Przemysław Kaleta](https://www.worldcubeassociation.org/persons/2012KALE01) | 40 | 20 | 8 |
-| **43** | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 28 | 8 | 7 |
+| **44** | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) | 28 | 9 | 7 |
 | **41** | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) | 23 | 15 | 3 |
 | **39** | [Michał Rzewuski](https://www.worldcubeassociation.org/persons/2014RZEW01) | 16 | 14 | 9 |
 | **36** | [Igor Gładysz](https://www.worldcubeassociation.org/persons/2022GLAD01) | 25 | 5 | 6 |
@@ -166,7 +166,7 @@
 | **58** | [Dominik Górny](https://www.worldcubeassociation.org/persons/2015GORN01) | 26 | 17 | 15 |
 | **53** | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) | 12 | 24 | 17 |
 | **51** | [Owidiusz Pryk](https://www.worldcubeassociation.org/persons/2008PRYK01) | 19 | 24 | 8 |
-| **44** | [Jakub Majchrzak](https://www.worldcubeassociation.org/persons/2021MAJC01) | 23 | 12 | 9 |
+| **45** | [Jakub Majchrzak](https://www.worldcubeassociation.org/persons/2021MAJC01) | 23 | 13 | 9 |
 | **43** | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 18 | 11 | 14 |
 
 ### Clock
@@ -193,9 +193,9 @@
 | **64** | [Oskar Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2018HANU02) | 38 | 17 | 9 |
 | **61** | [Michał Rzewuski](https://www.worldcubeassociation.org/persons/2014RZEW01) | 47 | 11 | 3 |
 | **58** | [Jonatan Kłosko](https://www.worldcubeassociation.org/persons/2013KOSK01) | 25 | 19 | 14 |
-| **54** | [Michał Denkiewicz](https://www.worldcubeassociation.org/persons/2021DENK01) | 25 | 20 | 9 |
+| **55** | [Michał Denkiewicz](https://www.worldcubeassociation.org/persons/2021DENK01) | 25 | 21 | 9 |
 | **49** | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 17 | 20 | 12 |
-| **47** | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) | 26 | 11 | 10 |
+| **48** | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) | 27 | 11 | 10 |
 | **42** | [Cezary Mach](https://www.worldcubeassociation.org/persons/2018MACH04) | 24 | 14 | 4 |
 | **40** | [Kacper Górecki](https://www.worldcubeassociation.org/persons/2021GORE01) | 20 | 12 | 8 |
 
@@ -206,13 +206,13 @@
 | **116** | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | 107 | 6 | 3 |
 | **83** | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 37 | 32 | 14 |
 | **70** | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) | 17 | 34 | 19 |
-| **67** | [Moli Spirydowicz](https://www.worldcubeassociation.org/persons/2020SPIR01) | 19 | 24 | 24 |
+| **68** | [Moli Spirydowicz](https://www.worldcubeassociation.org/persons/2020SPIR01) | 20 | 24 | 24 |
 | **59** | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 23 | 21 | 15 |
 | **41** | [Piotr Michał Padlewski](https://www.worldcubeassociation.org/persons/2008PADL01) | 32 | 6 | 3 |
 | **40** | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | 10 | 14 | 16 |
 | **39** | [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) | 10 | 19 | 10 |
 | **35** | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) | 2 | 16 | 17 |
-| **30** | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 9 | 15 | 6 |
+| **31** | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) | 9 | 16 | 6 |
 
 ### 4x4x4 Blindfolded
 

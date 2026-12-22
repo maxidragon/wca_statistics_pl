@@ -1,7 +1,7 @@
 ## Most % of competitions attended in the same voivodeship as the first competition of the competitor
 
 *Note: Counts how many Polish competitions a person attended in the same voivodeship where they had their first Polish competition. The ratio is computed against all competitions attended, including those abroad.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | Person | First Competition | Voivodeship | Comps in Voivodeship | Total Comps | Ratio |
 | :--- | :--- | :--- | ---: | ---: | ---: |
@@ -68,6 +68,7 @@
 | [Tomasz Przyczyna](https://www.worldcubeassociation.org/persons/2017PRZY01) | [Staszic Open 2017](https://www.worldcubeassociation.org/competitions/StaszicOpen2017) | Lubelskie | 9 | 9 | 100.0% |
 | [Tomasz Suchowirski](https://www.worldcubeassociation.org/persons/2025SUCH02) | [Gdańska Liga Speedcubingu IV 2025](https://www.worldcubeassociation.org/competitions/GLSIV2025) | Pomorskie | 9 | 9 | 100.0% |
 | [Alan Lisewski](https://www.worldcubeassociation.org/persons/2019LISE01) | [GLS Cup I 2019](https://www.worldcubeassociation.org/competitions/GLSCupI2019) | Pomorskie | 8 | 8 | 100.0% |
+| [Antoni Dziwulski](https://www.worldcubeassociation.org/persons/2023DZIW01) | [GLS II 2023](https://www.worldcubeassociation.org/competitions/GLSII2023) | Pomorskie | 8 | 8 | 100.0% |
 | [Bartłomiej Maj](https://www.worldcubeassociation.org/persons/2018MAJB01) | [Project Zamość 2018](https://www.worldcubeassociation.org/competitions/ProjectZamosc2018) | Lubelskie | 8 | 8 | 100.0% |
 | [Denis Frejtak](https://www.worldcubeassociation.org/persons/2014FREJ01) | [PLS Marina 2014](https://www.worldcubeassociation.org/competitions/PLSMarina2014) | Pomorskie | 8 | 8 | 100.0% |
 | [Hubert Wiśniewski](https://www.worldcubeassociation.org/persons/2008WISN01) | [WSTIH Open 2008](https://www.worldcubeassociation.org/competitions/WSTIHOpen2008) | Pomorskie | 8 | 8 | 100.0% |
@@ -89,11 +90,9 @@
 | [Tymoteusz Pelcer](https://www.worldcubeassociation.org/persons/2026PELC01) | [GLS Gdańsk III 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskIII2026) | Pomorskie | 8 | 8 | 100.0% |
 | [Wiktor Grzelak](https://www.worldcubeassociation.org/persons/2026GRZE02) | [WLS Marzec 2026](https://www.worldcubeassociation.org/competitions/WLSMarzec2026) | Mazowieckie | 8 | 8 | 100.0% |
 | [Wojciech Gaik](https://www.worldcubeassociation.org/persons/2013GAIK01) | [Rybnik Open 2013](https://www.worldcubeassociation.org/competitions/RybnikOpen2013) | Śląskie | 8 | 8 | 100.0% |
-| [Adam Drążkiewicz](https://www.worldcubeassociation.org/persons/2025DRAZ01) | [Cube4fun in Lublin 2025](https://www.worldcubeassociation.org/competitions/Cube4funinLublin2025) | Lubelskie | 7 | 7 | 100.0% |
 | [Adam Mierzewski](https://www.worldcubeassociation.org/persons/2023MIER01) | [GLS II 2023](https://www.worldcubeassociation.org/competitions/GLSII2023) | Pomorskie | 7 | 7 | 100.0% |
 | [Adam Urbańczyk](https://www.worldcubeassociation.org/persons/2025URBA02) | [Żory Open 2025](https://www.worldcubeassociation.org/competitions/ZoryOpen2025) | Śląskie | 7 | 7 | 100.0% |
 | [Andrzej Guzek](https://www.worldcubeassociation.org/persons/2025GUZE03) | [Cube Factory League Jeżów 2025](https://www.worldcubeassociation.org/competitions/CubeFactoryLeagueJezow2025) | Łódzkie | 7 | 7 | 100.0% |
-| [Antoni Dziwulski](https://www.worldcubeassociation.org/persons/2023DZIW01) | [GLS II 2023](https://www.worldcubeassociation.org/competitions/GLSII2023) | Pomorskie | 7 | 7 | 100.0% |
 | [Bartłomiej Klimeczek](https://www.worldcubeassociation.org/persons/2013KLIM03) | [SLS Jastrzebie 2013](https://www.worldcubeassociation.org/competitions/SLSJastrzebie2013) | Śląskie | 7 | 7 | 100.0% |
 | [Dawid Łukasik](https://www.worldcubeassociation.org/persons/2024LUKA03) | [CFL Brzeziny Spring Open 2024](https://www.worldcubeassociation.org/competitions/CFLBrzezinySpringOpen2024) | Łódzkie | 7 | 7 | 100.0% |
 | [Dorian Bajorek](https://www.worldcubeassociation.org/persons/2013BAJO01) | [Rybnik Open 2013](https://www.worldcubeassociation.org/competitions/RybnikOpen2013) | Śląskie | 7 | 7 | 100.0% |
@@ -105,6 +104,7 @@
 | [Jan Jakubowski](https://www.worldcubeassociation.org/persons/2017JAKU01) | [GLS Cup V 2017](https://www.worldcubeassociation.org/competitions/GLSCupV2017) | Pomorskie | 7 | 7 | 100.0% |
 | [Jan Śliwka](https://www.worldcubeassociation.org/persons/2013LIWK01) | [SLS Jastrzebie 2013](https://www.worldcubeassociation.org/competitions/SLSJastrzebie2013) | Śląskie | 7 | 7 | 100.0% |
 | [Juliusz Adamowicz](https://www.worldcubeassociation.org/persons/2015ADAM09) | [Gdańsk Rubik's Cube Day 2015](https://www.worldcubeassociation.org/competitions/GdanskRubiksCubeDay2015) | Pomorskie | 7 | 7 | 100.0% |
+| [Kacper Kosiński](https://www.worldcubeassociation.org/persons/2024KOSI02) | [Dębica Cubing Winter 2024](https://www.worldcubeassociation.org/competitions/DebicaCubingWinter2024) | Podkarpackie | 7 | 7 | 100.0% |
 
 
 <a href="https://github.com/maxidragon/wca_statistics_pl" class="github-corner" aria-label="View source on Github"><svg width="80" height="80" viewBox="0 0 250 250" style="fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;" aria-hidden="true"><path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a><style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>

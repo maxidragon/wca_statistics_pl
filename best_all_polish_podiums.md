@@ -1,7 +1,7 @@
 ## Best all-Polish podiums
 
 *Note: Podiums at any competition where all three podium places were taken by people representing Poland. Podium places with sum of best or average times depending on format.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### 3x3x3 Cube
@@ -76,8 +76,8 @@
 | [Dębica Cubing Summer 2026](https://www.worldcubeassociation.org/competitions/DebicaCubingSummer2026) | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) (1:24.36), [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) (1:25.41), [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) (1:35.46) | 4:25.23 |
 | [Cube4fun in Bełchatów 2024](https://www.worldcubeassociation.org/competitions/Cube4funinBelchatow2024) | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) (1:18.06), [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) (1:34.70), [Adam Łyskawa](https://www.worldcubeassociation.org/persons/2017LYSK01) (1:36.01) | 4:28.77 |
 | [Polish Championship 2023](https://www.worldcubeassociation.org/competitions/PolishChampionship2023) | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) (1:13.48), [Maciej Skowroński](https://www.worldcubeassociation.org/persons/2021SKOW01) (1:37.65), [Mateusz Szulik](https://www.worldcubeassociation.org/persons/2017SZUL01) (1:37.82) | 4:28.95 |
+| [Cube4fun Żyrardów 2026](https://www.worldcubeassociation.org/competitions/Cube4funZyrardow2026) | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) (1:24.40), [Jan Woźniak](https://www.worldcubeassociation.org/persons/2021WOZN01) (1:28.75), [Hubert Kwasigroch](https://www.worldcubeassociation.org/persons/2014KWAS01) (1:37.06) | 4:30.21 |
 | [Puck Open 2026](https://www.worldcubeassociation.org/competitions/PuckOpen2026) | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) (1:27.99), [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) (1:31.30), [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) (1:31.40) | 4:30.69 |
-| [Chorzów Cubing Days 2026](https://www.worldcubeassociation.org/competitions/ChorzowCubingDays2026) | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) (1:29.66), [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) (1:32.22), [Gabriel Rejdych](https://www.worldcubeassociation.org/persons/2020REJD01) (1:35.04) | 4:36.92 |
 
 ### 7x7x7 Cube
 
@@ -87,12 +87,12 @@
 | [Cube4fun in Bełchatów 2026](https://www.worldcubeassociation.org/competitions/Cube4funinBelchatow2026) | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) (1:45.40), [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) (2:22.75), [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) (2:23.40) | 6:31.55 |
 | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026) | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) (2:07.76), [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) (2:10.48), [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) (2:16.75) | 6:34.99 |
 | [Energy Cube Białołęka 2025](https://www.worldcubeassociation.org/competitions/EnergyCubeBialoleka2025) | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) (1:53.53), [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) (2:16.60), [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) (2:26.96) | 6:37.09 |
+| [Cube4fun Żyrardów 2026](https://www.worldcubeassociation.org/competitions/Cube4funZyrardow2026) | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) (2:05.31), [Jan Woźniak](https://www.worldcubeassociation.org/persons/2021WOZN01) (2:05.57), [Adam Łyskawa](https://www.worldcubeassociation.org/persons/2017LYSK01) (2:32.36) | 6:43.24 |
 | [Polish Championship 2023](https://www.worldcubeassociation.org/competitions/PolishChampionship2023) | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) (2:03.21), [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) (2:16.66), [Mateusz Szulik](https://www.worldcubeassociation.org/persons/2017SZUL01) (2:25.57) | 6:45.44 |
 | [Cube4fun in Barcin 2026](https://www.worldcubeassociation.org/competitions/Cube4funinBarcin2026) | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) (2:04.69), [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) (2:22.88), [Adam Łyskawa](https://www.worldcubeassociation.org/persons/2017LYSK01) (2:24.54) | 6:52.11 |
 | [Cube4fun in Bełchatów 2025](https://www.worldcubeassociation.org/competitions/Cube4funinBelchatow2025) | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) (1:58.42), [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) (2:24.56), [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) (2:29.77) | 6:52.75 |
 | [Polish Open 2025](https://www.worldcubeassociation.org/competitions/PolishOpen2025) | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) (2:14.52), [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) (2:20.71), [Gabriel Rejdych](https://www.worldcubeassociation.org/persons/2020REJD01) (2:21.55) | 6:56.78 |
 | [Cube4fun in Bełchatów 2024](https://www.worldcubeassociation.org/competitions/Cube4funinBelchatow2024) | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) (1:56.85), [Adam Łyskawa](https://www.worldcubeassociation.org/persons/2017LYSK01) (2:28.81), [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) (2:33.80) | 6:59.46 |
-| [C4F Nowa Sarzyna Summer 2026](https://www.worldcubeassociation.org/competitions/Cube4funNowaSarzynaSummer2026) | [Jan Woźniak](https://www.worldcubeassociation.org/persons/2021WOZN01) (2:11.56), [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) (2:11.64), [Aleksander Sołonczak](https://www.worldcubeassociation.org/persons/2022SOLO01) (2:36.81) | 7:00.01 |
 
 ### 3x3x3 Blindfolded
 

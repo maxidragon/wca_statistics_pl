@@ -1,7 +1,7 @@
 ## Average size of competitions organized
 
 *Note: Size is the number of competitors with at least one result. Every competition counts for each of its organizers, alone or in a team. Competitions abroad are included. Only Polish organizers with at least 3 competitions are listed.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | Average competitors | Person | Competitions |
 | ---: | :--- | ---: |
@@ -20,17 +20,17 @@
 | 119.75 | [Filip Śliwa](https://www.worldcubeassociation.org/persons/2022SLIW01) | 4 |
 | 119.54 | [Piotr Trząski](https://www.worldcubeassociation.org/persons/2012TRZA01) | 13 |
 | 115.17 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) | 29 |
+| 112.00 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) | 6 |
 | 108.91 | [Radosław Ciuk](https://www.worldcubeassociation.org/persons/2013CIUK01) | 23 |
 | 107.50 | [Szymon Juroszek](https://www.worldcubeassociation.org/persons/2017JURO01) | 4 |
-| 104.83 | [Klaudia Milewczyk](https://www.worldcubeassociation.org/persons/2022MILE05) | 18 |
 | 102.50 | [Błażej Morgała](https://www.worldcubeassociation.org/persons/2006MORG01) | 6 |
+| 101.42 | [Klaudia Milewczyk](https://www.worldcubeassociation.org/persons/2022MILE05) | 19 |
 | 99.75 | [Sylwester Jaroszewski](https://www.worldcubeassociation.org/persons/2014JARO01) | 24 |
-| 99.60 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) | 5 |
 | 98.78 | [Julia Dąbrowska](https://www.worldcubeassociation.org/persons/2024DABR01) | 9 |
-| 98.41 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) | 22 |
 | 98.00 | [Błażej Cichy](https://www.worldcubeassociation.org/persons/2012CICH01) | 3 |
 | 97.00 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 6 |
 | 96.00 | [Filip Rudnicki](https://www.worldcubeassociation.org/persons/2021RUDN01) | 4 |
+| 95.87 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) | 23 |
 | 93.46 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | 87 |
 | 93.00 | [Tomasz Jarosz](https://www.worldcubeassociation.org/persons/2024JARO03) | 3 |
 | 92.60 | [Marek Kurcyus](https://www.worldcubeassociation.org/persons/2005KURC01) | 5 |
@@ -54,9 +54,9 @@
 | 76.33 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | 3 |
 | 75.75 | [Kajtek Kwiatkowski](https://www.worldcubeassociation.org/persons/2023KWIA01) | 4 |
 | 74.71 | [Martyna Jarosz](https://www.worldcubeassociation.org/persons/2022JARO01) | 7 |
+| 73.91 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 150 |
 | 73.75 | [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) | 4 |
 | 73.50 | [Krzysztof Kuncki](https://www.worldcubeassociation.org/persons/2010KUNC01) | 4 |
-| 73.24 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 149 |
 | 72.25 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 4 |
 | 71.75 | [Zbigniew Zborowski](https://www.worldcubeassociation.org/persons/2003ZBOR02) | 4 |
 | 71.25 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 8 |

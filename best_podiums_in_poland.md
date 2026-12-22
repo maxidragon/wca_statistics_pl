@@ -1,7 +1,7 @@
 ## Best podiums at Polish competitions
 
 *Note: Podiums at competitions held in Poland, regardless of the podium members' countries. Podium places with sum of best or average times depending on format.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### 3x3x3 Cube
@@ -90,9 +90,9 @@
 | [Cube4fun in Bełchatów 2026](https://www.worldcubeassociation.org/competitions/Cube4funinBelchatow2026) | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) (1:45.40), [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) (2:22.75), [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) (2:23.40) | 6:31.55 |
 | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026) | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) (2:07.76), [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) (2:10.48), [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) (2:16.75) | 6:34.99 |
 | [Energy Cube Białołęka 2025](https://www.worldcubeassociation.org/competitions/EnergyCubeBialoleka2025) | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) (1:53.53), [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) (2:16.60), [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) (2:26.96) | 6:37.09 |
+| [Cube4fun Żyrardów 2026](https://www.worldcubeassociation.org/competitions/Cube4funZyrardow2026) | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) (2:05.31), [Jan Woźniak](https://www.worldcubeassociation.org/persons/2021WOZN01) (2:05.57), [Adam Łyskawa](https://www.worldcubeassociation.org/persons/2017LYSK01) (2:32.36) | 6:43.24 |
 | [GLS Big Cubes Gdańsk 2026](https://www.worldcubeassociation.org/competitions/GLSBigCubesGdansk2026) | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) (2:09.77), [Ihor Sukhovatenko (Ігор Суховатенко)](https://www.worldcubeassociation.org/persons/2017SUKH02) (2:13.55), [Paweł Urbański](https://www.worldcubeassociation.org/persons/2022URBA02) (2:21.47) | 6:44.79 |
 | [Polish Championship 2023](https://www.worldcubeassociation.org/competitions/PolishChampionship2023) | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) (2:03.21), [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) (2:16.66), [Mateusz Szulik](https://www.worldcubeassociation.org/persons/2017SZUL01) (2:25.57) | 6:45.44 |
-| [Project Kedzierzyn-Kozle 2021](https://www.worldcubeassociation.org/competitions/ProjectKedzierzynKozle2021) | [János Bereczki](https://www.worldcubeassociation.org/persons/2018BERE01) (2:06.82), [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) (2:19.18), [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) (2:21.74) | 6:47.74 |
 
 ### 3x3x3 Blindfolded
 
@@ -156,6 +156,7 @@
 | Competition | Podium | Total |
 | :--- | :--- | ---: |
 | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026) | [Igor Gładysz](https://www.worldcubeassociation.org/persons/2022GLAD01) (9.09), [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) (9.43), [Jonas Pilhöfer](https://www.worldcubeassociation.org/persons/2019PILH01) (9.66) | 28.18 |
+| [Cube4fun Żyrardów 2026](https://www.worldcubeassociation.org/competitions/Cube4funZyrardow2026) | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) (8.80), [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) (9.49), [Artem Zhdamirov](https://www.worldcubeassociation.org/persons/2022ZHDA01) (10.04) | 28.33 |
 | [Cube Zone Katowice 2025](https://www.worldcubeassociation.org/competitions/CubeZoneKatowice2025) | [Igor Gładysz](https://www.worldcubeassociation.org/persons/2022GLAD01) (9.03), [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) (9.68), [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) (9.79) | 28.50 |
 | [Żory Open 2026](https://www.worldcubeassociation.org/competitions/ZoryOpen2026) | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) (8.55), [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) (10.15), [Igor Gładysz](https://www.worldcubeassociation.org/persons/2022GLAD01) (10.49) | 29.19 |
 | [Warm Up Dębica 2026](https://www.worldcubeassociation.org/competitions/WarmUpDebica2026) | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) (8.38), [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) (9.37), [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) (11.48) | 29.23 |
@@ -164,7 +165,6 @@
 | [Polish Championship 2025](https://www.worldcubeassociation.org/competitions/PolishChampionship2025) | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) (9.60), [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) (10.14), [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) (10.15) | 29.89 |
 | [Beskidy Side Days 2025](https://www.worldcubeassociation.org/competitions/BeskidySideDays2025) | [Igor Gładysz](https://www.worldcubeassociation.org/persons/2022GLAD01) (9.62), [Jonas Pilhöfer](https://www.worldcubeassociation.org/persons/2019PILH01) (9.80), [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) (10.77) | 30.19 |
 | [All Rounders Katowice II 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceII2026) | [Igor Gładysz](https://www.worldcubeassociation.org/persons/2022GLAD01) (8.59), [Kajetan Opach](https://www.worldcubeassociation.org/persons/2018OPAC01) (10.44), [Jan Woźniak](https://www.worldcubeassociation.org/persons/2021WOZN01) (11.27) | 30.30 |
-| [Gift Packs Niepołomice 2025](https://www.worldcubeassociation.org/competitions/GiftPacksNiepolomice2025) | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) (8.53), [Igor Gładysz](https://www.worldcubeassociation.org/persons/2022GLAD01) (9.26), [Szymon Ciepiela](https://www.worldcubeassociation.org/persons/2022CIEP01) (12.59) | 30.38 |
 
 ### Megaminx
 

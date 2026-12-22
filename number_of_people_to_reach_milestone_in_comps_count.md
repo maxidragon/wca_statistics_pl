@@ -1,13 +1,13 @@
 ## Number of people to reach milestone in competitions count
 
 *Note: Only Polish competitors are taken into account.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | Competitions | Persons |
 | :--- | ---: |
-| >= 1 | 7087 |
+| >= 1 | 7111 |
 | >= 50 | 194 |
-| >= 100 | 55 |
+| >= 100 | 56 |
 | >= 150 | 18 |
 | >= 200 | 11 |
 | >= 250 | 4 |

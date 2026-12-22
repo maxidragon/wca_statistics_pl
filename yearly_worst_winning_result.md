@@ -1,7 +1,7 @@
 ## Worst result providing a win by year at Polish competitions
 
 *Note: Only finals at competitions held in Poland are taken into account, regardless of the winners' countries. Results where the main statistic is DNF are ignored. Each year is considered separately.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### 2026
@@ -150,8 +150,8 @@
 | [Yurii Hnidko (Юрій Гнідко)](https://www.worldcubeassociation.org/persons/2016HNID02) | 11.37 | **13.12** | [Cube4fun Lublin Spring 2026](https://www.worldcubeassociation.org/competitions/Cube4funLublinSpring2026/results/podiums#e333oh) |
 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 11.36 | **12.99** | [Cube4fun in Lublin 2026](https://www.worldcubeassociation.org/competitions/Cube4funinLublin2026/results/podiums#e333oh) |
 | [Mateusz Korolkiewicz](https://www.worldcubeassociation.org/persons/2024KORO03) | 11.70 | **12.88** | [Lipnica Wielka Open 2026](https://www.worldcubeassociation.org/competitions/LipnicaWielkaOpen2026/results/podiums#e333oh) |
+| [Igor Ośmiałowski](https://www.worldcubeassociation.org/persons/2014OMIA01) | 11.64 | **12.61** | [Mega Saturday Gdańsk 2026](https://www.worldcubeassociation.org/competitions/MegaSaturdayGdansk2026/results/podiums#e333oh) |
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 11.90 | **12.40** | [Opole Cubing Day 2026](https://www.worldcubeassociation.org/competitions/OpoleCubingDay2026/results/podiums#e333oh) |
-| [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 9.77 | **12.13** | [Cube4fun DW Zbuczyn 2026](https://www.worldcubeassociation.org/competitions/Cube4funDWZbuczyn2026/results/podiums#e333oh) |
 
 #### Megaminx
 
@@ -163,10 +163,10 @@
 | [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) | 38.38 | **45.07** | [BrizZon Side Open 2026](https://www.worldcubeassociation.org/competitions/BrizZonSideOpen2026/results/podiums#eminx) |
 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 39.29 | **42.64** | [CF Goes Crazy II Brzeziny 2026](https://www.worldcubeassociation.org/competitions/CFGoesCrazyIIBrzeziny2026/results/podiums#eminx) |
 | [Jędrzej Topolski](https://www.worldcubeassociation.org/persons/2024TOPO01) | 40.98 | **42.58** | [Koszalin Open 2026](https://www.worldcubeassociation.org/competitions/KoszalinOpen2026/results/podiums#eminx) |
+| [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 33.93 | **42.14** | [Cube4fun Żyrardów 2026](https://www.worldcubeassociation.org/competitions/Cube4funZyrardow2026/results/podiums#eminx) |
 | [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) | 39.13 | **41.74** | [WLS Styczeń 2026](https://www.worldcubeassociation.org/competitions/WLSStyczen2026/results/podiums#eminx) |
 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 34.67 | **41.74** | [WLS Czerwiec 2026](https://www.worldcubeassociation.org/competitions/WLSCzerwiec2026/results/podiums#eminx) |
 | [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) | 36.77 | **41.72** | [PSS Side Day Gdańsk 2026](https://www.worldcubeassociation.org/competitions/PSSSideDayGdansk2026/results/podiums#eminx) |
-| [Oskar Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2018HANU02) | 38.76 | **41.66** | [Cube Factory League Kalisz 2026](https://www.worldcubeassociation.org/competitions/CubeFactoryLeagueKalisz2026/results/podiums#eminx) |
 
 #### Pyraminx
 

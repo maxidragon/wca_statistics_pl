@@ -1,7 +1,7 @@
 ## Most % of successful solves in each event
 
 *Note: Counts individual attempt values. A successful attempt has value > 0 (not DNF). DNS attempts are excluded. Minimum 10 attempts required.*
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 
 ### 3x3x3 Cube
@@ -13,7 +13,7 @@
 | 100.00% | 335 | 335 | [Krzysztof Michałek](https://www.worldcubeassociation.org/persons/2022MICH01) |
 | 100.00% | 310 | 310 | [Dominik Żabiński](https://www.worldcubeassociation.org/persons/2022ZABI01) |
 | 100.00% | 270 | 270 | [Borys Pałczyński](https://www.worldcubeassociation.org/persons/2023PALC01) |
-| 100.00% | 255 | 255 | [Arkadiusz Dubicki](https://www.worldcubeassociation.org/persons/2023DUBI01) |
+| 100.00% | 265 | 265 | [Arkadiusz Dubicki](https://www.worldcubeassociation.org/persons/2023DUBI01) |
 | 100.00% | 235 | 235 | [Oskar Sobusiak](https://www.worldcubeassociation.org/persons/2025SOBU01) |
 | 100.00% | 230 | 230 | [Damian Malinowski](https://www.worldcubeassociation.org/persons/2015MALI01) |
 | 100.00% | 220 | 220 | [Tomasz Kiełbasa](https://www.worldcubeassociation.org/persons/2009KIEL01) |
@@ -170,10 +170,10 @@
 | 63.95% | 298 | 466 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
 | 63.92% | 186 | 291 | [Bartłomiej Owczarek](https://www.worldcubeassociation.org/persons/2013OWCZ01) |
 | 63.16% | 156 | 247 | [Adrian Dębski](https://www.worldcubeassociation.org/persons/2017DEBS01) |
-| 62.28% | 104 | 167 | [Szymon Ruksza](https://www.worldcubeassociation.org/persons/2013RUKS01) |
 | 61.54% | 8 | 13 | [Kamil Wroński](https://www.worldcubeassociation.org/persons/2019WRON01) |
 | 61.35% | 327 | 533 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
 | 61.29% | 171 | 279 | [Marcin Kowalczyk](https://www.worldcubeassociation.org/persons/2011KOWA01) |
+| 61.05% | 105 | 172 | [Szymon Ruksza](https://www.worldcubeassociation.org/persons/2013RUKS01) |
 | 60.32% | 38 | 63 | [Mikołaj Salamon](https://www.worldcubeassociation.org/persons/2016SALA18) |
 | 60.00% | 9 | 15 | [Kamil Łukaszewski](https://www.worldcubeassociation.org/persons/2017LUKA02) |
 | 59.73% | 132 | 221 | [Karol Piskorek](https://www.worldcubeassociation.org/persons/2021PISK01) |
@@ -200,8 +200,8 @@
 | 94.12% | 16 | 17 | [Marcin Wawiórko](https://www.worldcubeassociation.org/persons/2023WAWI01) |
 | 93.33% | 182 | 195 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
 | 93.33% | 84 | 90 | [Piotr Kózka](https://www.worldcubeassociation.org/persons/2005KOZK01) |
+| 93.02% | 80 | 86 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 92.96% | 66 | 71 | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) |
-| 92.94% | 79 | 85 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 92.59% | 25 | 27 | [Michał Wojcieszek](https://www.worldcubeassociation.org/persons/2015WOJC02) |
 
 ### 3x3x3 One-Handed
@@ -418,7 +418,7 @@
 | 95.24% | 20 | 21 | [Tomasz Tokarski](https://www.worldcubeassociation.org/persons/2012TOKA02) |
 | 94.87% | 37 | 39 | [Bartosz Bździel](https://www.worldcubeassociation.org/persons/2010BZDZ01) |
 | 94.83% | 55 | 58 | [Adrian Dębski](https://www.worldcubeassociation.org/persons/2017DEBS01) |
-| 92.86% | 13 | 14 | [Szymon Ruksza](https://www.worldcubeassociation.org/persons/2013RUKS01) |
+| 93.33% | 14 | 15 | [Szymon Ruksza](https://www.worldcubeassociation.org/persons/2013RUKS01) |
 | 92.68% | 38 | 41 | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) |
 | 92.31% | 12 | 13 | [Mikołaj Salamon](https://www.worldcubeassociation.org/persons/2016SALA18) |
 | 91.30% | 21 | 23 | [Radosław Drozdowicz](https://www.worldcubeassociation.org/persons/2012DROZ02) |

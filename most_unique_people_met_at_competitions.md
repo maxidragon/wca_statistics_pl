@@ -1,7 +1,7 @@
 ## Most unique people met at competitions
 
 *Note: Treats two people as having met when both recorded at least one result at the same competition. Co-competitors of any nationality are included and each is counted once, regardless of how many competitions they shared.*
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 | People met | Competitions | Person |
 | ---: | ---: | :--- |
@@ -9,7 +9,7 @@
 | 11944 | 433 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
 | 11231 | 427 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | 10008 | 237 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
-| 8642 | 208 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
+| 8693 | 209 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 8495 | 280 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
 | 8295 | 150 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) |
 | 8137 | 232 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
@@ -18,12 +18,12 @@
 | 7594 | 286 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
 | 7053 | 100 | [Jakub Hibszer](https://www.worldcubeassociation.org/persons/2018HIBS01) |
 | 6638 | 149 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) |
-| 6570 | 240 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
+| 6626 | 241 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
 | 6323 | 116 | [Adam Chodyniecki](https://www.worldcubeassociation.org/persons/2017CHOD02) |
-| 6201 | 59 | [Joanna Dubicka](https://www.worldcubeassociation.org/persons/2018DUBI04) |
+| 6256 | 60 | [Joanna Dubicka](https://www.worldcubeassociation.org/persons/2018DUBI04) |
 | 6192 | 56 | [Jakub Turczyk](https://www.worldcubeassociation.org/persons/2022TURC02) |
+| 6049 | 56 | [Arkadiusz Dubicki](https://www.worldcubeassociation.org/persons/2023DUBI01) |
 | 6005 | 209 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) |
-| 5994 | 55 | [Arkadiusz Dubicki](https://www.worldcubeassociation.org/persons/2023DUBI01) |
 | 5987 | 125 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) |
 | 5923 | 82 | [Dominik Górny](https://www.worldcubeassociation.org/persons/2015GORN01) |
 | 5812 | 91 | [Oskar Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2018HANU02) |

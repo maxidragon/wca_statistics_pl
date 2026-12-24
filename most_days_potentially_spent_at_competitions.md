@@ -1,6 +1,6 @@
 ## Most days potentially spent at competitions
 
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 | Days | Person | Competitions |
 | ---: | :--- | ---: |
@@ -10,9 +10,9 @@
 | 542 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 286 |
 | 461 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 237 |
 | 457 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 232 |
-| 431 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 208 |
+| 434 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 209 |
 | 423 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 207 |
-| 408 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 240 |
+| 411 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 241 |
 | 392 | [Maksymilian Majcher](https://www.worldcubeassociation.org/persons/2011MAJC01) | 201 |
 | 352 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | 175 |
 | 350 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 209 |

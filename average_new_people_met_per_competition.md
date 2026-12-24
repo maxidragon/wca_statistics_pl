@@ -1,15 +1,15 @@
 ## Highest average number of new people met per competition
 
 *Note: Divides all unique co-competitors met across a competitor's career by their number of competitions. A co-competitor is someone of any nationality who recorded a result at the same competition, and each person counts only once. Minimum 20 competitions required.*
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 | Avg. new people | Unique people | Competitions | Person |
 | ---: | ---: | ---: | :--- |
 | 188.55 | 3771 | 20 | [Ignacy Chodarcewicz](https://www.worldcubeassociation.org/persons/2023CHOD04) |
 | 143.74 | 4456 | 31 | [Maja Turczyk](https://www.worldcubeassociation.org/persons/2022TURC05) |
 | 110.57 | 6192 | 56 | [Jakub Turczyk](https://www.worldcubeassociation.org/persons/2022TURC02) |
-| 108.98 | 5994 | 55 | [Arkadiusz Dubicki](https://www.worldcubeassociation.org/persons/2023DUBI01) |
-| 105.10 | 6201 | 59 | [Joanna Dubicka](https://www.worldcubeassociation.org/persons/2018DUBI04) |
+| 108.02 | 6049 | 56 | [Arkadiusz Dubicki](https://www.worldcubeassociation.org/persons/2023DUBI01) |
+| 104.27 | 6256 | 60 | [Joanna Dubicka](https://www.worldcubeassociation.org/persons/2018DUBI04) |
 | 101.10 | 3943 | 39 | [Maciej Skowroński](https://www.worldcubeassociation.org/persons/2021SKOW01) |
 | 100.49 | 4321 | 43 | [Adrian Dębski](https://www.worldcubeassociation.org/persons/2017DEBS01) |
 | 97.24 | 2042 | 21 | [Antoni Orłowski](https://www.worldcubeassociation.org/persons/2024ORLO02) |

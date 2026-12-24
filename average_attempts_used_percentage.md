@@ -1,7 +1,7 @@
 ## Highest average percentage of available attempts used
 
 *Note: For every competition, the available attempts are the sum of the expected solve counts of all its rounds, no matter which events the competitor signed up for. The used attempts are the ones they actually started (DNFs count, DNSs and attempts lost to a cutoff do not). The percentage is the average of those per-competition ratios, while the attempt counts are totals. Competitions abroad are included. Only Polish competitors with at least 20 competitions are included.*
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 | % | Person | Attempted | Available | Competitions |
 | ---: | :--- | ---: | ---: | ---: |
@@ -23,7 +23,7 @@
 | 76.78% | [Filip Śliwa](https://www.worldcubeassociation.org/persons/2022SLIW01) | 4338 | 5762 | 57 |
 | 76.17% | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) | 7866 | 10552 | 114 |
 | 76.16% | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 6710 | 9103 | 97 |
-| 75.96% | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 13557 | 18563 | 208 |
+| 75.98% | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 13638 | 18664 | 209 |
 | 75.69% | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 15114 | 20944 | 237 |
 | 75.07% | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 23262 | 33276 | 427 |
 | 74.94% | [Ryszard Kędziora](https://www.worldcubeassociation.org/persons/2022KEDZ01) | 2926 | 3963 | 47 |
@@ -44,7 +44,7 @@
 | 71.80% | [Aleksander Sołonczak](https://www.worldcubeassociation.org/persons/2022SOLO01) | 6897 | 9720 | 95 |
 | 71.75% | [Emi Wójcik](https://www.worldcubeassociation.org/persons/2016WOJC04) | 5548 | 8068 | 91 |
 | 71.24% | [Szymon Malinowski](https://www.worldcubeassociation.org/persons/2013MALI03) | 5674 | 8201 | 87 |
-| 70.95% | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 13992 | 19811 | 240 |
+| 70.86% | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 14042 | 19912 | 241 |
 | 70.83% | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | 8056 | 11909 | 124 |
 | 70.64% | [Oliwier Tkaczyk](https://www.worldcubeassociation.org/persons/2017TKAC04) | 4215 | 6264 | 65 |
 | 70.61% | [Adam Chodyniecki](https://www.worldcubeassociation.org/persons/2017CHOD02) | 7442 | 11142 | 116 |

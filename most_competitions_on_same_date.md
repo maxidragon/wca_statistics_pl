@@ -1,21 +1,21 @@
 ## Most years with competitions on the same calendar date
 
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 | Count | Person | Date | Years |
 | ---: | :--- | :--- | :--- |
 | 6 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 15 August | 2021, 2022, 2023, 2024, 2025, 2026 |
-| 5 | [Arkadiusz Żynel](https://www.worldcubeassociation.org/persons/2018ZYNE01) | 1 May | 2022, 2023, 2024, 2025, 2026 |
 | 5 | [Arkadiusz Żynel](https://www.worldcubeassociation.org/persons/2018ZYNE01) | 31 December | 2021, 2022, 2023, 2024, 2025 |
+| 5 | [Arkadiusz Żynel](https://www.worldcubeassociation.org/persons/2018ZYNE01) | 1 May | 2022, 2023, 2024, 2025, 2026 |
 | 5 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 1 May | 2022, 2023, 2024, 2025, 2026 |
 | 5 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 31 December | 2021, 2022, 2023, 2024, 2025 |
 | 5 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 15 August | 2021, 2022, 2023, 2024, 2026 |
-| 5 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) | 1 May | 2022, 2023, 2024, 2025, 2026 |
-| 5 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) | 15 August | 2021, 2022, 2023, 2024, 2025 |
 | 5 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) | 31 December | 2021, 2022, 2023, 2024, 2025 |
+| 5 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) | 15 August | 2021, 2022, 2023, 2024, 2025 |
+| 5 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) | 1 May | 2022, 2023, 2024, 2025, 2026 |
 | 5 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 19 July | 2015, 2016, 2018, 2025, 2026 |
-| 5 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 6 December | 2014, 2015, 2019, 2025, 2026 |
 | 5 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 31 December | 2021, 2022, 2023, 2024, 2025 |
+| 5 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 6 December | 2014, 2015, 2019, 2025, 2026 |
 | 5 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 1 May | 2022, 2023, 2024, 2025, 2026 |
 | 5 | [Maksymilian Majcher](https://www.worldcubeassociation.org/persons/2011MAJC01) | 4 August | 2012, 2018, 2024, 2025, 2026 |
 | 5 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | 6 December | 2014, 2015, 2019, 2025, 2026 |
@@ -31,8 +31,8 @@
 | 5 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 8 August | 2015, 2020, 2021, 2024, 2026 |
 | 5 | [Szymon Grodzki](https://www.worldcubeassociation.org/persons/2020GROD01) | 1 May | 2022, 2023, 2024, 2025, 2026 |
 | 5 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 31 May | 2014, 2015, 2024, 2025, 2026 |
-| 4 | [Adam Chodyniecki](https://www.worldcubeassociation.org/persons/2017CHOD02) | 8 December | 2018, 2019, 2023, 2024 |
 | 4 | [Adam Chodyniecki](https://www.worldcubeassociation.org/persons/2017CHOD02) | 6 October | 2018, 2019, 2023, 2024 |
+| 4 | [Adam Chodyniecki](https://www.worldcubeassociation.org/persons/2017CHOD02) | 8 December | 2018, 2019, 2023, 2024 |
 | 4 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | 9 November | 2013, 2014, 2019, 2024 |
 | 4 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | 11 October | 2009, 2015, 2019, 2026 |
 | 4 | [Adrian Dębski](https://www.worldcubeassociation.org/persons/2017DEBS01) | 31 December | 2021, 2022, 2024, 2025 |

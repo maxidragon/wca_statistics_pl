@@ -1,7 +1,7 @@
 ## Most solves per year
 
 *Note: Only the 25 competitors with the most solves are listed for each year.*
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 
 ### 2026
@@ -9,7 +9,7 @@
 | Solves | Attempts | Person |
 | ---: | ---: | :--- |
 | **3201** | 3407 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
-| **2530** | 2700 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
+| **2606** | 2781 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | **2424** | 2455 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
 | **2337** | 2431 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
 | **2162** | 2263 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) |

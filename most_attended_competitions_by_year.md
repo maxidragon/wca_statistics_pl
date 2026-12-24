@@ -1,7 +1,7 @@
 ## Most competitions each year
 
 *Note: Only the 25 competitors with the most competitions are listed for each year.*
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 
 ### 2026
@@ -10,8 +10,8 @@
 | ---: | :--- |
 | 106 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
 | 61 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
+| 40 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 39 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
-| 39 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 39 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) |
 | 37 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
 | 37 | [Robert Ślesicki](https://www.worldcubeassociation.org/persons/2019SLES02) |
@@ -19,8 +19,8 @@
 | 35 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
 | 34 | [Antoni Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ04) |
 | 33 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) |
+| 32 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
 | 32 | [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) |
-| 31 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
 | 31 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) |
 | 31 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 30 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) |

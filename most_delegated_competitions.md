@@ -1,11 +1,11 @@
 ## Most delegated competitions
 
 *Note: Trainee, Junior and Full count competitions by the status the delegate held on the competition's first day; Regional and Senior Delegates count as Full. The WCA keeps status history only since 2024, so delegates appointed earlier count as Full for all their competitions, and competitions delegated without a recorded role count as Unknown.*
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 | Delegated | Person | Trainee | Junior | Full | Unknown | List on WCA |
 | ---: | :--- | ---: | ---: | ---: | ---: | :--: |
-| 219 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 0 | 0 | 219 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=1686) |
+| 220 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 0 | 0 | 220 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=1686) |
 | 146 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 0 | 0 | 146 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=81510) |
 | 144 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 0 | 0 | 144 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=15338) |
 | 78 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) | 0 | 0 | 0 | 78 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=293) |

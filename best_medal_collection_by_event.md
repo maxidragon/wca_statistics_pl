@@ -1,7 +1,7 @@
 ## Best medal collection by event
 
 *Note: All medals are taken into account, no matter where the competition was held.*
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 
 ### 3x3x3 Cube
@@ -38,7 +38,7 @@
 
 | Total | Person | Gold | Silver | Bronze |
 | :--: | :--- | :--: | :--: | :--: |
-| **134** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 118 | 13 | 3 |
+| **136** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 120 | 13 | 3 |
 | **116** | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 46 | 40 | 30 |
 | **92** | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 30 | 33 | 29 |
 | **83** | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 18 | 34 | 31 |
@@ -54,7 +54,7 @@
 | Total | Person | Gold | Silver | Bronze |
 | :--: | :--- | :--: | :--: | :--: |
 | **129** | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 99 | 20 | 10 |
-| **99** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 93 | 4 | 2 |
+| **100** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 94 | 4 | 2 |
 | **81** | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 18 | 39 | 24 |
 | **70** | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 10 | 30 | 30 |
 | **52** | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 32 | 13 | 7 |
@@ -113,7 +113,7 @@
 
 | Total | Person | Gold | Silver | Bronze |
 | :--: | :--- | :--: | :--: | :--: |
-| **67** | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | 51 | 12 | 4 |
+| **68** | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | 51 | 13 | 4 |
 | **54** | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) | 20 | 25 | 9 |
 | **30** | [Marcin Stachura](https://www.worldcubeassociation.org/persons/2011STAC01) | 17 | 10 | 3 |
 | **28** | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 17 | 6 | 5 |

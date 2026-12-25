@@ -1,7 +1,7 @@
 ## Average size of competitions delegated
 
 *Note: Size is the number of competitors with at least one result. Every competition counts for each of its delegates, alone or in a team. Competitions abroad are included. Only Polish delegates with at least 3 competitions are listed.*
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 | Average competitors | Person | Competitions |
 | ---: | :--- | ---: |
@@ -16,8 +16,8 @@
 | 101.41 | [Piotr Trząski](https://www.worldcubeassociation.org/persons/2012TRZA01) | 32 |
 | 92.44 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 72 |
 | 91.69 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 144 |
+| 85.87 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 220 |
 | 85.83 | [Owidiusz Pryk](https://www.worldcubeassociation.org/persons/2008PRYK01) | 6 |
-| 85.46 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 219 |
 | 84.88 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 146 |
 | 84.85 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) | 34 |
 | 84.33 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 21 |

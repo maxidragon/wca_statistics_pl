@@ -1,17 +1,17 @@
 ## Most days potentially spent at competitions
 
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 | Days | Person | Competitions |
 | ---: | :--- | ---: |
-| 784 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 427 |
-| 743 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 433 |
+| 786 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 428 |
+| 745 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 434 |
 | 551 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 280 |
 | 542 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 286 |
 | 461 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 237 |
 | 457 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 232 |
 | 434 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 209 |
-| 423 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 207 |
+| 425 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 209 |
 | 411 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 241 |
 | 392 | [Maksymilian Majcher](https://www.worldcubeassociation.org/persons/2011MAJC01) | 201 |
 | 352 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | 175 |
@@ -43,7 +43,7 @@
 | 224 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) | 119 |
 | 223 | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) | 109 |
 | 221 | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) | 114 |
-| 216 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | 110 |
+| 218 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | 111 |
 | 214 | [Marcin Jakubowski](https://www.worldcubeassociation.org/persons/2007JAKU01) | 124 |
 | 214 | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) | 112 |
 | 213 | [Jakub Hamkało](https://www.worldcubeassociation.org/persons/2018HAMK01) | 114 |

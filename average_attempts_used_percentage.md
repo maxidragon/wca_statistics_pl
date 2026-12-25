@@ -1,7 +1,7 @@
 ## Highest average percentage of available attempts used
 
 *Note: For every competition, the available attempts are the sum of the expected solve counts of all its rounds, no matter which events the competitor signed up for. The used attempts are the ones they actually started (DNFs count, DNSs and attempts lost to a cutoff do not). The percentage is the average of those per-competition ratios, while the attempt counts are totals. Competitions abroad are included. Only Polish competitors with at least 20 competitions are included.*
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 | % | Person | Attempted | Available | Competitions |
 | ---: | :--- | ---: | ---: | ---: |
@@ -25,7 +25,7 @@
 | 76.16% | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) | 6710 | 9103 | 97 |
 | 75.98% | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) | 13638 | 18664 | 209 |
 | 75.69% | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 15114 | 20944 | 237 |
-| 75.07% | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 23262 | 33276 | 427 |
+| 75.13% | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 23265 | 33279 | 428 |
 | 74.94% | [Ryszard Kędziora](https://www.worldcubeassociation.org/persons/2022KEDZ01) | 2926 | 3963 | 47 |
 | 74.62% | [Gabriel Rejdych](https://www.worldcubeassociation.org/persons/2020REJD01) | 6372 | 8907 | 95 |
 | 74.61% | [Maciej Czapiewski](https://www.worldcubeassociation.org/persons/2014CZAP01) | 4262 | 6151 | 62 |

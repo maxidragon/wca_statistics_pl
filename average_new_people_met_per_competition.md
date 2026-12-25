@@ -1,7 +1,7 @@
 ## Highest average number of new people met per competition
 
 *Note: Divides all unique co-competitors met across a competitor's career by their number of competitions. A co-competitor is someone of any nationality who recorded a result at the same competition, and each person counts only once. Minimum 20 competitions required.*
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 | Avg. new people | Unique people | Competitions | Person |
 | ---: | ---: | ---: | :--- |
@@ -36,8 +36,8 @@
 | 75.12 | 2554 | 34 | [Marta Radziwanowska](https://www.worldcubeassociation.org/persons/2022RADZ01) |
 | 74.52 | 1714 | 23 | [Felix Rejent](https://www.worldcubeassociation.org/persons/2022REJE01) |
 | 74.52 | 1714 | 23 | [Gustaw Rejent](https://www.worldcubeassociation.org/persons/2022REJE02) |
+| 74.46 | 15563 | 209 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 74.14 | 2595 | 35 | [Cyprian Kalbarczyk](https://www.worldcubeassociation.org/persons/2016KALB01) |
-| 74.09 | 15337 | 207 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 73.97 | 5474 | 74 | [Jakub Kipa](https://www.worldcubeassociation.org/persons/2010KIPA01) |
 | 73.03 | 2337 | 32 | [Marcel Politowicz](https://www.worldcubeassociation.org/persons/2021POLI02) |
 | 72.77 | 2183 | 30 | [Maks Noska](https://www.worldcubeassociation.org/persons/2023NOSK01) |
@@ -86,6 +86,7 @@
 | 56.83 | 3296 | 58 | [Stanisław Dąbrowski](https://www.worldcubeassociation.org/persons/2016DABR03) |
 | 56.80 | 1988 | 35 | [Tomek Bogdanik](https://www.worldcubeassociation.org/persons/2013BOGD04) |
 | 56.78 | 1306 | 23 | [Wojciech Zachwatowicz](https://www.worldcubeassociation.org/persons/2022ZACH02) |
+| 56.69 | 2891 | 51 | [Krzysztof Pietrusiak](https://www.worldcubeassociation.org/persons/2019PIET01) |
 | 56.48 | 2485 | 44 | [Igor Kowalczyk](https://www.worldcubeassociation.org/persons/2013KOWA04) |
 | 56.44 | 2032 | 36 | [Paweł Dominiczak](https://www.worldcubeassociation.org/persons/2023DOMI21) |
 | 56.44 | 2822 | 50 | [Marek Dąbrowski](https://www.worldcubeassociation.org/persons/2016DABR02) |
@@ -95,7 +96,6 @@
 | 56.02 | 2241 | 40 | [Tobiasz Gładysz](https://www.worldcubeassociation.org/persons/2024GLAD02) |
 | 55.94 | 2909 | 52 | [Grzegorz Jałocha](https://www.worldcubeassociation.org/persons/2012JALO01) |
 | 55.86 | 1173 | 21 | [Cezary Rokita](https://www.worldcubeassociation.org/persons/2011ROKI01) |
-| 55.72 | 2786 | 50 | [Krzysztof Pietrusiak](https://www.worldcubeassociation.org/persons/2019PIET01) |
 | 55.59 | 1612 | 29 | [Marcin Karczmarz](https://www.worldcubeassociation.org/persons/2023KARC01) |
 | 55.30 | 8295 | 150 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) |
 | 55.30 | 2212 | 40 | [Tymon Sozański](https://www.worldcubeassociation.org/persons/2022SOZA01) |

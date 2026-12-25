@@ -1,6 +1,6 @@
 ## Shortest amount of time to reach a milestone in competitions count
 
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 
 ### 400 Competitions
@@ -77,6 +77,7 @@
 | Days | Person |
 | ---: | :--- |
 | 883 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
+| 1317 | [Antoni Szcześniak](https://www.worldcubeassociation.org/persons/2023SZCZ04) |
 | 1391 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) |
 | 1407 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) |
 | 1527 | [Majk Tomas](https://www.worldcubeassociation.org/persons/2022TOMA05) |
@@ -95,7 +96,6 @@
 | 2259 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 2416 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) |
 | 2480 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) |
-| 2514 | [Robert Ślesicki](https://www.worldcubeassociation.org/persons/2019SLES02) |
 
 ### 50 Competitions
 

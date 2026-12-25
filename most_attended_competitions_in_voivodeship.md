@@ -1,7 +1,7 @@
 ## Competitions per voivodeship
 
 *Note: Voivodeships are inferred from competition coordinates (approximate bounding box). *
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 
 ### Pomorskie

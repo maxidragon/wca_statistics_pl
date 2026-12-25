@@ -1,7 +1,7 @@
 ## Most % of successful solves in each event
 
 *Note: Counts individual attempt values. A successful attempt has value > 0 (not DNF). DNS attempts are excluded. Minimum 10 attempts required.*
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 
 ### 3x3x3 Cube
@@ -183,7 +183,7 @@
 
 | % | Successful | Total | Person |
 | ---: | ---: | ---: | :--- |
-| 100.00% | 323 | 323 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
+| 100.00% | 326 | 326 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
 | 100.00% | 56 | 56 | [Bartosz Karpiński](https://www.worldcubeassociation.org/persons/2019KARP03) |
 | 100.00% | 23 | 23 | [Wojciech Piórczyński](https://www.worldcubeassociation.org/persons/2021PIOR01) |
 | 100.00% | 15 | 15 | [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) |

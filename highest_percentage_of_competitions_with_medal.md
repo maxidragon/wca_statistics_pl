@@ -1,7 +1,7 @@
 ## Highest percentage of competitions with at least one medal
 
 *Note: A medal means a top 3 place in a final of any event. Only Polish competitors with at least 10 competitions are included.*
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 | Share | With a medal | Competitions | Person |
 | ---: | ---: | ---: | :--- |
@@ -14,7 +14,7 @@
 | 91.8% | 90 | 98 | [Przemysław Kaleta](https://www.worldcubeassociation.org/persons/2012KALE01) |
 | 91.0% | 91 | 100 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) |
 | 90.7% | 39 | 43 | [Marcin Zalewski](https://www.worldcubeassociation.org/persons/2011ZALE02) |
-| 90.3% | 187 | 207 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
+| 90.4% | 189 | 209 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 90.3% | 84 | 93 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) |
 | 90.3% | 65 | 72 | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) |
 | 90.2% | 101 | 112 | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) |
@@ -28,8 +28,8 @@
 | 86.0% | 43 | 50 | [Piotr Michał Padlewski](https://www.worldcubeassociation.org/persons/2008PADL01) |
 | 84.9% | 79 | 93 | [Adam Kędziorski](https://www.worldcubeassociation.org/persons/2019KEDZ01) |
 | 84.0% | 126 | 150 | [Jan Zych](https://www.worldcubeassociation.org/persons/2014ZYCH01) |
+| 83.8% | 93 | 111 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
 | 83.7% | 41 | 49 | [Jakub Wolniewicz](https://www.worldcubeassociation.org/persons/2012WOLN01) |
-| 83.6% | 92 | 110 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
 | 83.0% | 44 | 53 | [Szymon Zastawny](https://www.worldcubeassociation.org/persons/2023ZAST01) |
 | 82.9% | 58 | 70 | [Mateusz Szulik](https://www.worldcubeassociation.org/persons/2017SZUL01) |
 | 82.3% | 51 | 62 | [Maciej Czapiewski](https://www.worldcubeassociation.org/persons/2014CZAP01) |

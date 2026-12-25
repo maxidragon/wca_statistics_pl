@@ -1,17 +1,17 @@
 ## Most solves per year
 
 *Note: Only the 25 competitors with the most solves are listed for each year.*
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 
 ### 2026
 
 | Solves | Attempts | Person |
 | ---: | ---: | :--- |
-| **3201** | 3407 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
+| **3204** | 3410 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | **2606** | 2781 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | **2424** | 2455 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
-| **2337** | 2431 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
+| **2340** | 2434 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
 | **2162** | 2263 | [Konrad Matyszek](https://www.worldcubeassociation.org/persons/2022MATY02) |
 | **2118** | 2191 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
 | **1950** | 2003 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) |
@@ -31,8 +31,8 @@
 | **1485** | 1545 | [Szymon Gabara](https://www.worldcubeassociation.org/persons/2023GABA01) |
 | **1481** | 1565 | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) |
 | **1459** | 1497 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) |
+| **1422** | 1431 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | **1421** | 1450 | [Stefan Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD02) |
-| **1408** | 1466 | [Oliwier Szubert](https://www.worldcubeassociation.org/persons/2022SZUB01) |
 
 ### 2025
 

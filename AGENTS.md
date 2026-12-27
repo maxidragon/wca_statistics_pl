@@ -47,10 +47,12 @@ There is no test suite; running the statistic against real data is the check.
 
 `.github/workflows/build.yml` runs `bin/ci.sh`:
 
-- push to `master` — computes only the statistic files changed in the push
-  (every statistic when the push touches `statistics/abstract/`),
+- push to `master` — computes only the statistic files changed since the last deploy
+  (every statistic when `statistics/abstract/` changed too),
 - daily cron and manual dispatch — recomputes everything,
-- then regenerates the index and deploys `build/` to `gh-pages` (runs are queued, never cancelled).
+- then regenerates the index and deploys `build/` to `gh-pages`.
+  Runs never overlap, but GitHub keeps only one pending run: a newer push cancels it, and its run
+  computes the skipped statistics too. The last deployed commit is read from the `gh-pages` history.
   A push run keeps the other pages on `gh-pages`; a full run replaces them all, so pages of
   removed or renamed statistics disappear on the next daily run.
 

@@ -1,21 +1,22 @@
 #!/bin/bash
 
-# Diff against the state before the push, so every commit pushed together is covered.
-# Fall back to the parent commit when there is no usable before SHA (new branch, force push).
-diff_base="$GITHUB_BEFORE_SHA"
-if [[ -z "$diff_base" || "$diff_base" =~ ^0+$ ]] || ! git cat-file -e "$diff_base^{commit}" 2>/dev/null; then
-  diff_base="$GITHUB_SHA~1"
-fi
+# Diff against the commit published last, not the one before this push: GitHub keeps only one
+# pending run per concurrency group, so runs of earlier pushes may have been cancelled.
+# The deploy action names each gh-pages commit "deploy: <sha of the built commit>".
+deployed_sha=`git log -1 --grep='^deploy: ' --format=%s origin/gh-pages | cut -d' ' -f2`
 # Deleted files are skipped, as there is nothing left to compute for them.
 # Only top-level files are statistics; statistics/abstract/ holds base classes, not pages.
-changed_statistic_files=`git diff --name-only --diff-filter=d $diff_base..$GITHUB_SHA | grep -E '^statistics/[^/]+\.rb$' | grep -v '^statistics/index.rb$'`
+changed_statistic_files=`git diff --name-only --diff-filter=d $deployed_sha..$GITHUB_SHA | grep -E '^statistics/[^/]+\.rb$' | grep -v '^statistics/index.rb$'`
 
 # A base class in statistics/abstract/ feeds pages that may not be in the diff themselves,
-# so a push that touches one (deleted ones included) recomputes every page, like the cron run.
+# so a change to one (deleted ones included) recomputes every page, like the cron run.
 full_build=false
 if [[ "$GITHUB_EVENT_NAME" == "schedule" || "$GITHUB_EVENT_NAME" == "workflow_dispatch" ]]; then
   full_build=true
-elif git diff --name-only $diff_base..$GITHUB_SHA | grep -q '^statistics/abstract/'; then
+elif ! git cat-file -e "$deployed_sha^{commit}" 2>/dev/null; then
+  echo "The last deployed commit is unknown, computing all statistics."
+  full_build=true
+elif git diff --name-only $deployed_sha..$GITHUB_SHA | grep -q '^statistics/abstract/'; then
   echo "A base class in statistics/abstract/ has changed, computing all statistics."
   full_build=true
 fi

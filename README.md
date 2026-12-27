@@ -1,9 +1,13 @@
 All statistics are computed only for competitors from Poland/Polish competitions.
 
-[New](#new) (2) · [Results](#results) (29) · [Records](#records) (12) · [Podiums & medals](#podiums) (24) · [Milestones](#milestones) (8) · [Competing](#competing) (25) · [Travel](#travel) (9) · [Delegating](#delegating) (25) · [Organizing](#organizing) (8) · [Competitions](#competitions) (17)
+[New](#new) (6) · [Results](#results) (31) · [Records](#records) (12) · [Podiums & medals](#podiums) (25) · [Milestones](#milestones) (8) · [Competing](#competing) (26) · [Travel](#travel) (9) · [Delegating](#delegating) (25) · [Organizing](#organizing) (8) · [Competitions](#competitions) (17)
 
 ## New {#new}
 
+- [Biggest comebacks](biggest_comebacks)
+- [Most lost rounds before beating a rival](most_lost_rounds_before_beating_rival)
+- [Longest awaited personal record by days](longest_awaited_personal_record_by_days)
+- [Longest awaited personal record by rounds](longest_awaited_personal_record_by_rounds)
 - [Podiums in most voivodeships](podiums_in_most_voivodeships)
 - [Finals won with every solve better than the silver medalist's best](finals_won_with_every_solve_better_than_silver_medalist)
 
@@ -22,6 +26,8 @@ All statistics are computed only for competitors from Poland/Polish competitions
 - [Best single counting into an average of 5](best_single_counting_into_average)
 - [Delegates rankings](delegates_rankings)
 - [Highest average percentage of available attempts used](average_attempts_used_percentage)
+- [Longest awaited personal record by days](longest_awaited_personal_record_by_days) <span style="background: #1a7f37; color: #fff; border-radius: 1em; padding: 0.15em 0.6em; font-size: 0.75em; font-weight: 600;">New</span>
+- [Longest awaited personal record by rounds](longest_awaited_personal_record_by_rounds) <span style="background: #1a7f37; color: #fff; border-radius: 1em; padding: 0.15em 0.6em; font-size: 0.75em; font-weight: 600;">New</span>
 - [Longest streak of competitions with a personal record done](longest_streak_of_personal_records)
 - [Megaminx results compared to 3x3 (Poland)](minx_to_333)
 - [Most % of rounds competed in at one competition](most_competition_rounds_percentage)
@@ -61,6 +67,7 @@ All statistics are computed only for competitors from Poland/Polish competitions
 - [Best medal collection from abroad by person](best_medal_collection_from_abroad_by_person)
 - [Best podiums at Polish competitions](best_podiums_in_poland)
 - [Best result not providing a podium](best_result_off_podium)
+- [Biggest comebacks](biggest_comebacks) <span style="background: #1a7f37; color: #fff; border-radius: 1em; padding: 0.15em 0.6em; font-size: 0.75em; font-weight: 600;">New</span>
 - [Complete competition winners](complete_competition_winners)
 - [Finals won with every solve better than the silver medalist's best](finals_won_with_every_solve_better_than_silver_medalist) <span style="background: #1a7f37; color: #fff; border-radius: 1em; padding: 0.15em 0.6em; font-size: 0.75em; font-weight: 600;">New</span>
 - [Highest percentage of competitions with at least one medal](highest_percentage_of_competitions_with_medal)
@@ -117,6 +124,7 @@ All statistics are computed only for competitors from Poland/Polish competitions
 - [Most consecutive weeks with competitions](competed_in_most_consecutive_weeks)
 - [Most days potentially spent at competitions](most_days_potentially_spent_at_competitions)
 - [Most distinct dates competed on](most_distinct_dates_competed_on)
+- [Most lost rounds before beating a rival](most_lost_rounds_before_beating_rival) <span style="background: #1a7f37; color: #fff; border-radius: 1em; padding: 0.15em 0.6em; font-size: 0.75em; font-weight: 600;">New</span>
 - [Most unique people met at competitions](most_unique_people_met_at_competitions)
 - [Most years with competitions on the same calendar date](most_competitions_on_same_date)
 

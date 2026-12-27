@@ -1,6 +1,11 @@
 All statistics are computed only for competitors from Poland/Polish competitions.
 
-[Results](#results) (29) · [Records](#records) (12) · [Podiums & medals](#podiums) (23) · [Milestones](#milestones) (8) · [Competing](#competing) (25) · [Travel](#travel) (9) · [Delegating](#delegating) (25) · [Organizing](#organizing) (8) · [Competitions](#competitions) (17)
+[New](#new) (2) · [Results](#results) (29) · [Records](#records) (12) · [Podiums & medals](#podiums) (24) · [Milestones](#milestones) (8) · [Competing](#competing) (25) · [Travel](#travel) (9) · [Delegating](#delegating) (25) · [Organizing](#organizing) (8) · [Competitions](#competitions) (17)
+
+## New {#new}
+
+- [Podiums in most voivodeships](podiums_in_most_voivodeships)
+- [Finals won with every solve better than the silver medalist's best](finals_won_with_every_solve_better_than_silver_medalist)
 
 ## Results {#results}
 
@@ -57,7 +62,7 @@ All statistics are computed only for competitors from Poland/Polish competitions
 - [Best podiums at Polish competitions](best_podiums_in_poland)
 - [Best result not providing a podium](best_result_off_podium)
 - [Complete competition winners](complete_competition_winners)
-- [Finals won with every solve better than the silver medalist's best](finals_won_with_every_solve_better_than_silver_medalist)
+- [Finals won with every solve better than the silver medalist's best](finals_won_with_every_solve_better_than_silver_medalist) <span style="background: #1a7f37; color: #fff; border-radius: 1em; padding: 0.15em 0.6em; font-size: 0.75em; font-weight: 600;">New</span>
 - [Highest percentage of competitions with at least one medal](highest_percentage_of_competitions_with_medal)
 - [Longest streak of Polish Championship podiums](longest_streak_of_polish_championship_podiums)
 - [Longest streak of podiums](longest_streak_of_podiums)
@@ -67,6 +72,7 @@ All statistics are computed only for competitors from Poland/Polish competitions
 - [Most finals](most_finals)
 - [Most podiums at a single competition](most_podiums_at_single_competition)
 - [Most podiums together](most_podiums_together)
+- [Podiums in most voivodeships](podiums_in_most_voivodeships) <span style="background: #1a7f37; color: #fff; border-radius: 1em; padding: 0.15em 0.6em; font-size: 0.75em; font-weight: 600;">New</span>
 - [Polish Championship podiums by person](polish_championship_podiums_by_person)
 - [Winned week count](winned_week_count)
 - [World Championship podiums by person](world_championship_podiums_by_person)

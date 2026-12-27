@@ -7,11 +7,10 @@ class MostLostRoundsBeforeBeatingRival < GroupedStatistic
     @category = :competing
     @note = "Rounds of any kind in which the rival, of any nationality, placed higher, " \
             "counted until the person placed higher than the rival in a round for the first time. " \
-            "Ties count for neither side. Rivals who have not been beaten yet are listed separately. " \
+            "Ties count for neither side. Rivals who have not been beaten yet are marked as **not yet**. " \
             "With all events combined, a win in any event ends the count, " \
             "and rounds lost at the competition of the first win are not counted."
     @table_header = { "Lost rounds" => :right, "Person" => :left, "Rival" => :left, "First win" => :left }
-    @not_beaten_table_header = @table_header.reject { |column, _| column == "First win" }
   end
 
   # Uses pos, the place within the round: in dual rounds global_pos is
@@ -49,8 +48,8 @@ class MostLostRoundsBeforeBeatingRival < GroupedStatistic
     # The order of rounds of different events is unknown, so a competition is handled as a whole.
     competitions = rounds.chunk_while { |a, b| a[:competition] == b[:competition] }
 
-    rivals_groups("All events", competitions) + Events::ALL.flat_map do |event_id, event_name|
-      rivals_groups(event_name, rounds_by_event.fetch(event_id, []).each_slice(1))
+    [["All events", rivals_table(competitions)]] + Events::ALL.map do |event_id, event_name|
+      [event_name, rivals_table(rounds_by_event.fetch(event_id, []).each_slice(1))]
     end
   end
 
@@ -80,7 +79,7 @@ class MostLostRoundsBeforeBeatingRival < GroupedStatistic
   end
 
   # Takes groups of rounds in chronological order. Within a group wins go before losses.
-  def rivals_groups(name, round_groups)
+  def rivals_table(round_groups)
     lost_rounds = Hash.new(0) # pair => losses so far, nil once the rival has been beaten
     beaten = []
     round_groups.each do |rounds|
@@ -101,19 +100,12 @@ class MostLostRoundsBeforeBeatingRival < GroupedStatistic
 
     not_beaten = lost_rounds.filter_map { |pair, lost| [lost, pair] if lost && lost > 0 }
 
-    [
-      [name, top_rivalries(beaten)],
-      ["#{name} – not beaten yet", top_rivalries(not_beaten), @not_beaten_table_header],
-    ]
-  end
-
-  def top_rivalries(rivalries)
-    rivalries
+    (beaten + not_beaten)
       .sort_by.with_index { |(lost, _, _), index| [-lost, index] }
       .first(20)
       .map do |lost, pair, competition|
         person, rival = pair.divmod(@people.size).map { |index| person_link(index) }
-        [lost, person, rival, *(competition_link(*competition) if competition)]
+        [lost, person, rival, competition ? competition_link(*competition) : "**not yet**"]
       end
   end
 

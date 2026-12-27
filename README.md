@@ -27,7 +27,7 @@ Requirements: Ruby (see `.ruby-version`) and MySQL.
 | ------ | ----------- |
 | `compute.rb` | Computes a single statistic from the given statistic file path. |
 | `compute_all.rb` | Computes all the statistics. |
-| `compute_index.rb` | Generates the index page, which lists the statistics grouped by category. |
+| `compute_index.rb` | Generates the index page, which lists the statistics grouped by category and highlights the ones first committed in the last 7 days in a "New" section and with a badge. |
 | `list.rb` | Lists all the statistics. |
 | `init.rb` | Does basic initialization. |
 | `new_statistic.rb` | Generates a new statistic. Accepts a filename as an argument. When the `--grouped` flag is appended, generates so-called grouped statistics, which consist of a couple of tables (e.g. a list of top 10 competitors for each event). |

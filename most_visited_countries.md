@@ -1,6 +1,6 @@
 ## Most visited countries
 
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 | Countries | Person |
 | ---: | :--- |

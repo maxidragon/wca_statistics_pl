@@ -1,7 +1,7 @@
 ## Best medal collection by event
 
 *Note: All medals are taken into account, no matter where the competition was held.*
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 
 ### 3x3x3 Cube
@@ -38,7 +38,7 @@
 
 | Total | Person | Gold | Silver | Bronze |
 | :--: | :--- | :--: | :--: | :--: |
-| **136** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 120 | 13 | 3 |
+| **137** | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 121 | 13 | 3 |
 | **116** | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | 46 | 40 | 30 |
 | **92** | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 30 | 33 | 29 |
 | **83** | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 18 | 34 | 31 |

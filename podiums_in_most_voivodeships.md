@@ -1,7 +1,7 @@
 ## Podiums in most voivodeships
 
 *Note: Podiums in any event at competitions held in Poland, counted once per voivodeship. Places are taken from the final results, foreign competitors included. Results without any completed attempt are not eligible for podium. Voivodeships are inferred from competition coordinates. People with the same number of voivodeships are ordered by who reached it first.*
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 
 ### Podiums

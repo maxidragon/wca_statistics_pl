@@ -1,6 +1,6 @@
 ## Most competitions organized each year
 
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 
 ### 2026
@@ -19,8 +19,8 @@
 | 11 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) |
 | 11 | [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) |
 | 10 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) |
-| 10 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) |
 | 10 | Warszawska Liga Speedcuberów |
+| 10 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) |
 | 8 | [Julia Dąbrowska](https://www.worldcubeassociation.org/persons/2024DABR01) |
 | 8 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) |
 | 7 | [Szymon Grodzki](https://www.worldcubeassociation.org/persons/2020GROD01) |
@@ -50,23 +50,8 @@
 | 2 | [Aleksander Arefiew](https://www.worldcubeassociation.org/persons/2016AREF01) |
 | 1 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) |
 | 1 | [Robert Siniawski](https://www.worldcubeassociation.org/persons/2016SINI01) |
-| 1 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
-| 1 | [Stanisław Szyszka](https://www.worldcubeassociation.org/persons/2016SZYS02) |
-| 1 | [Michał Wachowiak](https://www.worldcubeassociation.org/persons/2015WACH01) |
-| 1 | [Felix Lewicki](https://www.worldcubeassociation.org/persons/2021LEWI03) |
-| 1 | [Adrian Pokojowczyk](https://www.worldcubeassociation.org/persons/2025POKO01) |
-| 1 | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) |
-| 1 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) |
-| 1 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) |
-| 1 | [Adam Brzana](https://www.worldcubeassociation.org/persons/2022BRZA01) |
-| 1 | [Krystian Fiołek](https://www.worldcubeassociation.org/persons/2022FIOL01) |
-| 1 | [Jan Jędrzej Kasprzak](https://www.worldcubeassociation.org/persons/2022KASP03) |
-| 1 | [Igor Marczak](https://www.worldcubeassociation.org/persons/2022MARC07) |
-| 1 | [Filip Śliwa](https://www.worldcubeassociation.org/persons/2022SLIW01) |
-| 1 | [Kamil Kiełkowski](https://www.worldcubeassociation.org/persons/2023KIEL02) |
-| 1 | [Kajtek Kwiatkowski](https://www.worldcubeassociation.org/persons/2023KWIA01) |
-| 1 | [Roksana Porucznik](https://www.worldcubeassociation.org/persons/2024PORU01) |
-| 1 | [Marcin Wawiórko](https://www.worldcubeassociation.org/persons/2023WAWI01) |
+| 1 | [Sylwester Jaroszewski](https://www.worldcubeassociation.org/persons/2014JARO01) |
+| 1 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
 | 1 | [Jan Wojcieszkiewicz](https://www.worldcubeassociation.org/persons/2023WOJC03) |
 | 1 | [Michał Selwesiuk](https://www.worldcubeassociation.org/persons/2023SELW01) |
 | 1 | [Hubert Seelieb](https://www.worldcubeassociation.org/persons/2023SEEL02) |
@@ -85,8 +70,23 @@
 | 1 | [Aleksander Okoń](https://www.worldcubeassociation.org/persons/2026OKON02) |
 | 1 | [Mateusz Rogowski](https://www.worldcubeassociation.org/persons/2026ROGO01) |
 | 1 | Polskie Stowarzyszenie Speedcubingu |
-| 1 | [Sylwester Jaroszewski](https://www.worldcubeassociation.org/persons/2014JARO01) |
-| 1 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
+| 1 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
+| 1 | [Stanisław Szyszka](https://www.worldcubeassociation.org/persons/2016SZYS02) |
+| 1 | [Michał Wachowiak](https://www.worldcubeassociation.org/persons/2015WACH01) |
+| 1 | [Felix Lewicki](https://www.worldcubeassociation.org/persons/2021LEWI03) |
+| 1 | [Adrian Pokojowczyk](https://www.worldcubeassociation.org/persons/2025POKO01) |
+| 1 | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) |
+| 1 | [Karol Kantor](https://www.worldcubeassociation.org/persons/2021KANT01) |
+| 1 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) |
+| 1 | [Adam Brzana](https://www.worldcubeassociation.org/persons/2022BRZA01) |
+| 1 | [Krystian Fiołek](https://www.worldcubeassociation.org/persons/2022FIOL01) |
+| 1 | [Jan Jędrzej Kasprzak](https://www.worldcubeassociation.org/persons/2022KASP03) |
+| 1 | [Igor Marczak](https://www.worldcubeassociation.org/persons/2022MARC07) |
+| 1 | [Filip Śliwa](https://www.worldcubeassociation.org/persons/2022SLIW01) |
+| 1 | [Kamil Kiełkowski](https://www.worldcubeassociation.org/persons/2023KIEL02) |
+| 1 | [Kajtek Kwiatkowski](https://www.worldcubeassociation.org/persons/2023KWIA01) |
+| 1 | [Roksana Porucznik](https://www.worldcubeassociation.org/persons/2024PORU01) |
+| 1 | [Marcin Wawiórko](https://www.worldcubeassociation.org/persons/2023WAWI01) |
 
 ### 2025
 

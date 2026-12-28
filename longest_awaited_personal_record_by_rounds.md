@@ -1,7 +1,7 @@
 ## Longest awaited personal record by rounds
 
 *Note: Counts the rounds of the event a competitor took part in between two consecutive improvements of their personal record, without the rounds in which those two records were set. Rounds with a missed cutoff count, but for averages the rounds in a format without an average do not. Singles and averages are counted separately, and equalling a record is not an improvement. Records which have not been improved yet are not listed.*
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 
 ### 3x3x3 Cube

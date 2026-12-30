@@ -418,9 +418,9 @@
 | 8 | [Arkadiusz Żynel](https://www.worldcubeassociation.org/persons/2018ZYNE01) | [Adrian Dębski](https://www.worldcubeassociation.org/persons/2017DEBS01) | [BrizZon Side Open II 2025](https://www.worldcubeassociation.org/competitions/BrizZonSideOpenII2025) |
 | 7 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) | [Blind Marathon in Rzeszów 2025](https://www.worldcubeassociation.org/competitions/BlindMarathoninRzeszow2025) |
 | 7 | [Piotr Janecki](https://www.worldcubeassociation.org/persons/2014JANE01) | [Witali Bułatow](https://www.worldcubeassociation.org/persons/2015BUAT01) | **not yet** |
-| 7 | [Kamil Michalak](https://www.worldcubeassociation.org/persons/2016MICH01) | [Witali Bułatow](https://www.worldcubeassociation.org/persons/2015BUAT01) | **not yet** |
 | 7 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | [Witali Bułatow](https://www.worldcubeassociation.org/persons/2015BUAT01) | **not yet** |
 | 7 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) | [Witali Bułatow](https://www.worldcubeassociation.org/persons/2015BUAT01) | **not yet** |
+| 7 | [Kamil Michalak](https://www.worldcubeassociation.org/persons/2016MICH01) | [Witali Bułatow](https://www.worldcubeassociation.org/persons/2015BUAT01) | **not yet** |
 | 7 | [Dominik Kobinski](https://www.worldcubeassociation.org/persons/2019KOBI01) | [Karol Piskorek](https://www.worldcubeassociation.org/persons/2021PISK01) | **not yet** |
 | 6 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | [Arkadiusz Żynel](https://www.worldcubeassociation.org/persons/2018ZYNE01) | **not yet** |
 | 6 | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) | [Karol Piskorek](https://www.worldcubeassociation.org/persons/2021PISK01) | **not yet** |

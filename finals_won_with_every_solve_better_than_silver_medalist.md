@@ -1,7 +1,7 @@
 ## Finals won with every solve better than the silver medalist's best
 
 *Note: In other words, the winner's worst solve was better than the silver medalist's best solve. The winner has to complete every attempt of the format, so finals with a DNF, as well as best of 1 and head-to-head finals, are not taken into account. The gap is the difference between these two solves: a time, or moves for Fewest Moves and points for Multi-Blind.*
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 
 ### Most finals by person

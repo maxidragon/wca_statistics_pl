@@ -1,6 +1,6 @@
 ## Most delegated competitions each year
 
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 
 ### 2026

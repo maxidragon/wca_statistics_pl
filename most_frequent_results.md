@@ -1,6 +1,6 @@
 ## Most frequent results
 
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 
 ### 3x3x3 Cube

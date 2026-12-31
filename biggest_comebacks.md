@@ -1,7 +1,7 @@
 ## Biggest comebacks
 
 *Note: Finals won by Polish competitors, anywhere in the world, with the winner's place in the round before the final. Finals without a preceding round are ignored. For Dual Rounds, the combined place from both rounds is used.*
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 
 ### Won as the lowest-ranked finalist

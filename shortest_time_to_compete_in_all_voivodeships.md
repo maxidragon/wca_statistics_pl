@@ -1,7 +1,7 @@
 ## Shortest time to compete in all voivodeships in Poland
 
 *Note: Voivodeships are inferred from competition coordinates. Approximate bounding box classification.*
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 | Person | Days | Completed At |
 | :--- | ---: | :--- |

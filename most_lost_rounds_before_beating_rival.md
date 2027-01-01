@@ -1,7 +1,7 @@
 ## Most lost rounds before beating a rival
 
 *Note: Rounds of any kind in which the rival, of any nationality, placed higher, counted until the person placed higher than the rival in a round for the first time. Ties count for neither side. Rivals who have not been beaten yet are marked as **not yet**. With all events combined, a win in any event ends the count, and rounds lost at the competition of the first win are not counted.*
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 
 ### All events

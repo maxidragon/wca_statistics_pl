@@ -1,7 +1,7 @@
 ## Longest awaited personal record by days
 
 *Note: Counts the days between two consecutive improvements of a personal record, from the start of one competition to the start of the other, including any breaks from competing. Singles and averages are counted separately, and equalling a record is not an improvement. Records which have not been improved yet are not listed.*
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 
 ### 3x3x3 Cube

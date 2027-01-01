@@ -1,19 +1,19 @@
 ## Most competitions organized each year
 
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 
 ### 2026
 
 | Organized | Person |
 | ---: | :--- |
-| 27 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
+| 28 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
 | 20 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) |
-| 16 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
-| 16 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
+| 17 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
+| 17 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
 | 15 | [Patryk Milewczyk](https://www.worldcubeassociation.org/persons/2014MILE01) |
 | 15 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
-| 13 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
+| 14 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
 | 12 | [Klaudia Milewczyk](https://www.worldcubeassociation.org/persons/2022MILE05) |
 | 11 | [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) |
 | 11 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) |
@@ -23,12 +23,12 @@
 | 10 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) |
 | 8 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) |
 | 8 | [Julia Dąbrowska](https://www.worldcubeassociation.org/persons/2024DABR01) |
+| 7 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) |
 | 7 | [Szymon Grodzki](https://www.worldcubeassociation.org/persons/2020GROD01) |
 | 6 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
-| 6 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) |
+| 6 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) |
 | 6 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) |
 | 5 | [Moli Spirydowicz](https://www.worldcubeassociation.org/persons/2020SPIR01) |
-| 5 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) |
 | 4 | [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) |
 | 3 | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) |
 | 3 | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) |
@@ -71,6 +71,7 @@
 | 1 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) |
 | 1 | [Robert Siniawski](https://www.worldcubeassociation.org/persons/2016SINI01) |
 | 1 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
+| 1 | [Mateusz Wasil](https://www.worldcubeassociation.org/persons/2018WASI02) |
 | 1 | [Stanisław Szyszka](https://www.worldcubeassociation.org/persons/2016SZYS02) |
 | 1 | [Michał Wachowiak](https://www.worldcubeassociation.org/persons/2015WACH01) |
 | 1 | [Felix Lewicki](https://www.worldcubeassociation.org/persons/2021LEWI03) |

@@ -1,6 +1,6 @@
 ## Most completed solves at one competition
 
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 | Person | Competition | Solves | Attempts |
 | :--- | ---: | ---: | ---: |

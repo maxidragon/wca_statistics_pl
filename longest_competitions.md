@@ -1,6 +1,6 @@
 ## Longest competitions in Poland
 
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 | Days | Competition |
 | ---: | :--- |

@@ -1,7 +1,7 @@
 ## Best medal collection by event
 
 *Note: All medals are taken into account, no matter where the competition was held.*
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 
 ### 3x3x3 Cube

@@ -1,7 +1,7 @@
 ## Voivodeships with the most competitions each year
 
 *Note: Voivodeship is inferred from competition coordinates.*
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 
 ### 2026
@@ -11,9 +11,9 @@
 | 17 | Mazowieckie |
 | 15 | Pomorskie |
 | 15 | Łódzkie |
+| 11 | Wielkopolskie |
+| 11 | Śląskie |
 | 10 | Podkarpackie |
-| 10 | Wielkopolskie |
-| 10 | Śląskie |
 | 8 | Lubelskie |
 | 4 | Małopolskie |
 | 3 | Dolnośląskie |

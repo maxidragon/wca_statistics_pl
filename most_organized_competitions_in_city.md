@@ -1,7 +1,7 @@
 ## Most organized competitions in a city
 
 *Note: Only Polish organizers and Polish competitions are included.*
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 
 ### Gdańsk
@@ -64,16 +64,16 @@ _Total competitions: 61_
 | [Kacper Szumigaj](https://www.worldcubeassociation.org/persons/2012SZUM01) | 1 |
 
 ### Poznań
-_Total competitions: 52_
+_Total competitions: 53_
 
 | Person | Competitions |
 | :--- | ---: |
-| [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) | 39 |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 35 |
-| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 34 |
+| [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) | 40 |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 36 |
+| [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 35 |
 | [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) | 23 |
-| [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 16 |
-| [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 16 |
+| [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 17 |
+| [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) | 17 |
 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | 13 |
 | [Wojciech Rogoziński](https://www.worldcubeassociation.org/persons/2019ROGO04) | 9 |
 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) | 7 |
@@ -484,6 +484,14 @@ _Total competitions: 5_
 | [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) | 2 |
 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) | 1 |
 
+### Katowice
+_Total competitions: 5_
+
+| Person | Competitions |
+| :--- | ---: |
+| [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 5 |
+| [Mateusz Wasil](https://www.worldcubeassociation.org/persons/2018WASI02) | 1 |
+
 ### Bełżyce
 _Total competitions: 5_
 
@@ -530,13 +538,6 @@ _Total competitions: 4_
 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) | 3 |
 | [Filip Brokos](https://www.worldcubeassociation.org/persons/2022BROK03) | 2 |
 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) | 1 |
-
-### Katowice
-_Total competitions: 4_
-
-| Person | Competitions |
-| :--- | ---: |
-| [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | 4 |
 
 ### Tylmanowa
 _Total competitions: 4_

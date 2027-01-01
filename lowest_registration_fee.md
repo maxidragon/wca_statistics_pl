@@ -1,7 +1,7 @@
 ## Lowest registration fee at Polish competitions
 
 *Note: Only competitions with a PLN base fee are included.*
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 
 ### 2026

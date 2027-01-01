@@ -1,7 +1,7 @@
 ## Medals to competitions ratio
 
 *Note: Only Polish competitors included*
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 | Person | Medals | Competitions | Ratio |
 | :--- | ---: | ---: | ---: |

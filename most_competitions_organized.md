@@ -1,16 +1,16 @@
 ## Most competitions organized
 
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 | Organized | Person |
 | ---: | :--- |
 | 150 | [Piotr Tokarski](https://www.worldcubeassociation.org/persons/2013TOKA01) |
-| 88 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
+| 89 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
 | 87 | [Adam Polkowski](https://www.worldcubeassociation.org/persons/2007POLK01) |
-| 82 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
-| 61 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
-| 43 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
-| 43 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) |
+| 83 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) |
+| 62 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
+| 44 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) |
+| 44 | [Kamil Przybylski](https://www.worldcubeassociation.org/persons/2016PRZY01) |
 | 37 | [Franciszek Fidos](https://www.worldcubeassociation.org/persons/2013FIDO01) |
 | 32 | [Michał Bogdan](https://www.worldcubeassociation.org/persons/2012BOGD01) |
 | 31 | [Mateusz Szwugier](https://www.worldcubeassociation.org/persons/2014SZWU01) |
@@ -26,7 +26,7 @@
 | 22 | [Radomił Baran](https://www.worldcubeassociation.org/persons/2020BARA02) |
 | 21 | [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) |
 | 21 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
-| 19 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) |
+| 20 | [Dominika Warchoł](https://www.worldcubeassociation.org/persons/2021WARC01) |
 | 19 | [Klaudia Milewczyk](https://www.worldcubeassociation.org/persons/2022MILE05) |
 | 18 | [Radosław Opoka](https://www.worldcubeassociation.org/persons/2013OPOK01) |
 | 14 | [Moli Spirydowicz](https://www.worldcubeassociation.org/persons/2020SPIR01) |

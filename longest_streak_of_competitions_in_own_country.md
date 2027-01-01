@@ -1,7 +1,7 @@
 ## Longest streak of competitions in Poland
 
 *Note: The streak ends whenever the person doesn't participate in a competition in Poland.*
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 | Competitions | Person | Started at | Missed |
 | ---: | :--- | :--- | :--- |

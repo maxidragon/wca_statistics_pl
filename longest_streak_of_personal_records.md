@@ -1,6 +1,6 @@
 ## Longest streak of competitions with a personal record done
 
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 | Competitions | Person | Started at | Ended at |
 | ---: | :--- | :--- | :--- |

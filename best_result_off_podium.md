@@ -1,7 +1,7 @@
 ## Best result not providing a podium
 
 *Note: Only finals at Polish competitions are taken into account.*
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 
 ### 3x3x3 Cube

@@ -1,7 +1,7 @@
 ## Best all-Polish podiums
 
 *Note: Podiums at any competition where all three podium places were taken by people representing Poland. Podium places with sum of best or average times depending on format.*
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 
 ### 3x3x3 Cube

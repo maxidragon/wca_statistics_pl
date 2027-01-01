@@ -1,6 +1,6 @@
 ## Most distinct dates competed on
 
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 | Dates | Person | List |
 | ---: | :--- | :--- |

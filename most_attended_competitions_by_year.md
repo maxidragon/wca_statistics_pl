@@ -1,7 +1,7 @@
 ## Most competitions each year
 
 *Note: Only the 25 competitors with the most competitions are listed for each year.*
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 
 ### 2026

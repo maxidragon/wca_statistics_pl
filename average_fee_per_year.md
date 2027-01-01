@@ -1,7 +1,7 @@
 ## Average registration fee per year
 
 *Note: Only competitions with a PLN base fee are included.*
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 | Year | Avg Fee | Competitions |
 | :--- | ---: | ---: |

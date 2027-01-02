@@ -18,8 +18,8 @@
 | [Maksymilian Majcher](https://www.worldcubeassociation.org/persons/2011MAJC01) | 49.83 | 12.53 | 3.98 |
 | [Zuzanna Bogusz](https://www.worldcubeassociation.org/persons/2022BOGU01) | 2:32.71 | 37.29 | 4.10 |
 | [Wiktor Gugulski](https://www.worldcubeassociation.org/persons/2023GUGU01) | 29.84 | 7.18 | 4.16 |
-| [Dominik Unijewski](https://www.worldcubeassociation.org/persons/2017UNIJ01) | 56.06 | 13.47 | 4.16 |
 | [Mikołaj Dorosiński](https://www.worldcubeassociation.org/persons/2016DORO01) | 53.95 | 12.91 | 4.18 |
+| [Dominik Unijewski](https://www.worldcubeassociation.org/persons/2017UNIJ01) | 56.06 | 13.32 | 4.21 |
 | [Bartosz Brudnicki](https://www.worldcubeassociation.org/persons/2023BRUD01) | 52.38 | 12.32 | 4.25 |
 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | 28.40 | 6.64 | 4.28 |
 | [Idan Bolesto](https://www.worldcubeassociation.org/persons/2022BOLE01) | 43.58 | 10.05 | 4.34 |
